@@ -1,0 +1,1501 @@
+Transaction_ID,Date,Product_Category,Material,Gemstone,Carat_Weight,Craftsmanship,Store_Location,Customer_Gender,Discount_Applied_Pct,Price_USD,Customer_Membership
+TXN-1000,2024-11-23,Bracelet,Platinum,Emerald,1.94,Machine-made,New York,Non-binary,20,6998.4,None
+TXN-1001,2024-02-27,Bracelet,Sterling Silver,None,4.76,Machine-made,New York,Male,5,5996.4,Gold
+TXN-1002,2024-01-13,Ring,14k Gold,Diamond,3.69,Handmade,Chicago,Male,0,22640.0,Gold
+TXN-1003,2024-05-20,Bracelet,18k Gold,Sapphire,3.03,Handmade,Chicago,Non-binary,5,9205.5,Gold
+TXN-1004,2024-05-05,Bracelet,14k Gold,Ruby,0.86,Machine-made,Los Angeles,Male,5,3511.2,None
+TXN-1005,2024-04-24,Ring,Sterling Silver,Ruby,0.86,Handmade,Miami,Male,20,2876.8,Gold
+TXN-1006,2024-03-12,Ring,Platinum,Diamond,0.38,Machine-made,Chicago,Female,0,2780.0,Silver
+TXN-1007,2024-02-22,Earrings,Sterling Silver,Ruby,4.34,Custom-ordered,Chicago,Female,15,13535.4,Gold
+TXN-1008,2024-12-12,Watch,Platinum,Ruby,3.05,Custom-ordered,Online,Male,10,11232.0,Silver
+TXN-1009,2024-10-06,Necklace,Sterling Silver,Diamond,3.57,Handmade,Miami,Non-binary,20,17776.0,Silver
+TXN-1010,2024-02-14,Ring,18k Gold,Diamond,0.2,Custom-ordered,New York,Male,5,1615.0,None
+TXN-1011,2024-10-29,Necklace,Platinum,Emerald,4.85,Machine-made,New York,Male,0,21170.0,Silver
+TXN-1012,2024-08-04,Earrings,Platinum,Emerald,4.18,Machine-made,New York,Non-binary,0,17856.0,Gold
+TXN-1013,2024-01-17,Watch,14k Gold,Diamond,1.14,Handmade,Online,Male,20,6672.0,Gold
+TXN-1014,2024-01-16,Watch,Sterling Silver,None,0.99,Machine-made,Los Angeles,Female,5,2553.6,None
+TXN-1015,2024-02-17,Watch,Rose Gold,None,1.0,Custom-ordered,Los Angeles,Female,5,2565.0,Silver
+TXN-1016,2024-04-21,Earrings,Rose Gold,None,1.59,Machine-made,New York,Female,0,2208.0,None
+TXN-1017,2024-04-29,Bracelet,14k Gold,Sapphire,2.67,Custom-ordered,Miami,Female,0,8610.0,Silver
+TXN-1018,2024-09-15,Watch,Sterling Silver,Emerald,2.22,Handmade,Online,Male,15,9200.4,Gold
+TXN-1019,2024-11-04,Watch,18k Gold,None,1.53,Handmade,New York,Non-binary,0,3336.0,Gold
+TXN-1020,2024-01-14,Earrings,14k Gold,None,3.1,Machine-made,New York,Female,20,3216.0,Silver
+TXN-1021,2024-10-14,Bracelet,Platinum,None,0.78,Custom-ordered,Los Angeles,Male,0,1536.0,Gold
+TXN-1022,2024-04-11,Watch,18k Gold,Diamond,1.53,Handmade,Miami,Non-binary,20,8544.0,Gold
+TXN-1023,2024-11-28,Watch,Sterling Silver,Ruby,1.9,Machine-made,Online,Non-binary,20,6672.0,Silver
+TXN-1024,2024-12-25,Bracelet,Platinum,Sapphire,2.33,Machine-made,Online,Non-binary,20,6072.0,Silver
+TXN-1025,2024-10-06,Ring,Rose Gold,Ruby,3.95,Custom-ordered,Chicago,Non-binary,0,14720.0,Silver
+TXN-1026,2024-08-02,Ring,Sterling Silver,Emerald,1.08,Custom-ordered,Miami,Male,15,4280.6,Silver
+TXN-1027,2024-04-22,Watch,Platinum,Ruby,2.62,Handmade,Los Angeles,Non-binary,10,9838.8,Silver
+TXN-1028,2024-08-17,Necklace,Sterling Silver,Sapphire,3.0,Custom-ordered,Chicago,Male,15,8330.0,Silver
+TXN-1029,2024-10-28,Bracelet,Platinum,None,0.33,Custom-ordered,Los Angeles,Female,5,946.2,None
+TXN-1030,2024-05-22,Bracelet,Sterling Silver,None,3.08,Custom-ordered,New York,Female,0,4296.0,Silver
+TXN-1031,2024-01-04,Necklace,Rose Gold,Diamond,0.94,Custom-ordered,Chicago,Male,10,5796.0,None
+TXN-1032,2024-03-22,Bracelet,14k Gold,Diamond,0.42,Handmade,Los Angeles,Male,20,2496.0,None
+TXN-1033,2024-12-23,Earrings,Platinum,Sapphire,4.75,Handmade,New York,Non-binary,0,14550.0,Silver
+TXN-1034,2024-08-04,Bracelet,Platinum,None,4.83,Handmade,Los Angeles,Non-binary,0,6396.0,Gold
+TXN-1035,2024-06-23,Bracelet,Rose Gold,Ruby,4.06,Machine-made,Miami,Male,10,13694.4,None
+TXN-1036,2024-05-22,Bracelet,14k Gold,Ruby,1.59,Machine-made,Los Angeles,Non-binary,0,6324.0,Gold
+TXN-1037,2024-03-20,Ring,Sterling Silver,Sapphire,0.58,Machine-made,Miami,Male,0,2240.0,Silver
+TXN-1038,2024-04-20,Earrings,Platinum,Diamond,3.45,Custom-ordered,Los Angeles,Non-binary,0,21000.0,Silver
+TXN-1039,2024-06-21,Bracelet,14k Gold,Ruby,2.26,Custom-ordered,New York,Male,20,6988.8,None
+TXN-1040,2024-02-22,Earrings,Sterling Silver,Emerald,0.7,Handmade,Miami,Male,0,3240.0,Silver
+TXN-1041,2024-02-17,Earrings,Platinum,Sapphire,2.53,Handmade,Online,Non-binary,0,7890.0,None
+TXN-1042,2024-07-13,Earrings,Platinum,Emerald,0.27,Custom-ordered,Miami,Male,0,1434.0,None
+TXN-1043,2024-02-19,Necklace,Sterling Silver,Emerald,4.56,Machine-made,New York,Male,0,19952.0,Silver
+TXN-1044,2024-07-02,Bracelet,Rose Gold,Diamond,1.37,Machine-made,Miami,Female,0,8820.0,None
+TXN-1045,2024-06-25,Ring,14k Gold,None,3.35,Machine-made,Los Angeles,Male,15,3842.0,None
+TXN-1046,2024-11-05,Ring,Platinum,Sapphire,1.63,Machine-made,Los Angeles,Non-binary,15,4581.5,Gold
+TXN-1047,2024-05-15,Ring,Sterling Silver,None,2.65,Handmade,Online,Female,0,3680.0,Silver
+TXN-1048,2024-01-23,Ring,Platinum,Ruby,2.78,Machine-made,Miami,Non-binary,0,10508.0,Gold
+TXN-1049,2024-08-23,Bracelet,Sterling Silver,Ruby,1.01,Machine-made,Los Angeles,Female,15,3600.6,None
+TXN-1050,2024-10-01,Ring,Platinum,Sapphire,4.85,Custom-ordered,Miami,Non-binary,0,15050.0,None
+TXN-1051,2024-03-04,Earrings,18k Gold,Diamond,3.9,Custom-ordered,Chicago,Female,10,21330.0,Silver
+TXN-1052,2024-07-12,Necklace,Rose Gold,Ruby,4.7,Handmade,Los Angeles,Non-binary,20,14176.0,None
+TXN-1053,2024-02-10,Watch,14k Gold,Ruby,4.48,Machine-made,Miami,Male,10,15865.2,None
+TXN-1054,2024-10-09,Ring,Rose Gold,None,3.03,Handmade,Los Angeles,Male,5,3929.2,None
+TXN-1055,2024-05-30,Watch,Rose Gold,Ruby,4.62,Machine-made,Chicago,Non-binary,0,18132.0,None
+TXN-1056,2024-11-17,Watch,14k Gold,Diamond,0.53,Custom-ordered,Chicago,Female,20,3744.0,Gold
+TXN-1057,2024-11-12,Watch,Rose Gold,Ruby,1.06,Machine-made,Los Angeles,Female,0,5316.0,None
+TXN-1058,2024-07-04,Earrings,18k Gold,Ruby,0.32,Custom-ordered,Chicago,Male,0,1452.0,Gold
+TXN-1059,2024-10-22,Ring,Sterling Silver,Emerald,1.69,Handmade,Los Angeles,Male,10,6838.2,Gold
+TXN-1060,2024-04-08,Bracelet,14k Gold,Diamond,2.0,Machine-made,New York,Male,0,12600.0,Silver
+TXN-1061,2024-12-26,Earrings,Sterling Silver,Ruby,1.43,Handmade,Online,Female,15,4630.8,Gold
+TXN-1062,2024-02-05,Bracelet,Platinum,Diamond,4.16,Handmade,New York,Female,0,25560.0,Gold
+TXN-1063,2024-01-24,Ring,18k Gold,Diamond,1.85,Handmade,Chicago,Male,5,11020.0,Gold
+TXN-1064,2024-12-04,Earrings,Sterling Silver,Ruby,1.48,Custom-ordered,Los Angeles,Male,5,5346.6,Silver
+TXN-1065,2024-04-26,Watch,Sterling Silver,Ruby,2.76,Machine-made,New York,Female,15,9720.6,None
+TXN-1066,2024-05-28,Earrings,14k Gold,Diamond,0.79,Handmade,Miami,Female,10,4536.0,Silver
+TXN-1067,2024-02-10,Earrings,Platinum,None,4.03,Custom-ordered,Miami,Female,20,4108.8,Gold
+TXN-1068,2024-04-29,Ring,14k Gold,None,0.47,Handmade,Miami,Non-binary,0,1064.0,Gold
+TXN-1069,2024-02-21,Watch,Platinum,Diamond,4.94,Handmade,Los Angeles,Male,5,29583.0,Gold
+TXN-1070,2024-07-13,Watch,14k Gold,Diamond,3.88,Custom-ordered,Chicago,Male,10,22302.0,Silver
+TXN-1071,2024-05-22,Necklace,Sterling Silver,None,1.07,Handmade,Los Angeles,Female,0,2084.0,Silver
+TXN-1072,2024-08-20,Necklace,Sterling Silver,None,0.13,Handmade,Chicago,Female,5,908.2,Gold
+TXN-1073,2024-11-21,Bracelet,18k Gold,Emerald,4.1,Custom-ordered,Online,Non-binary,10,16038.0,Silver
+TXN-1074,2024-07-05,Necklace,Sterling Silver,None,3.56,Handmade,Los Angeles,Female,10,4564.8,Silver
+TXN-1075,2024-03-24,Ring,Rose Gold,None,3.67,Machine-made,Online,Female,0,4904.0,Gold
+TXN-1076,2024-07-08,Earrings,Sterling Silver,Sapphire,3.88,Handmade,Los Angeles,Non-binary,10,10746.0,None
+TXN-1077,2024-06-30,Watch,Rose Gold,Ruby,0.46,Machine-made,Online,Non-binary,10,2840.4,Silver
+TXN-1078,2024-04-17,Earrings,Sterling Silver,Emerald,1.86,Custom-ordered,Online,Male,10,7300.8,Gold
+TXN-1079,2024-12-09,Ring,Rose Gold,Emerald,0.67,Handmade,Los Angeles,Male,15,2816.9,Gold
+TXN-1080,2024-05-16,Earrings,Rose Gold,Diamond,4.33,Machine-made,New York,Non-binary,15,22338.0,Gold
+TXN-1081,2024-12-25,Watch,Sterling Silver,Sapphire,3.15,Machine-made,Miami,Female,20,8760.0,Gold
+TXN-1082,2024-12-15,Necklace,Rose Gold,Ruby,1.72,Machine-made,Online,Male,10,6292.8,None
+TXN-1083,2024-11-27,Bracelet,18k Gold,Emerald,0.41,Handmade,Miami,Male,0,2322.0,Gold
+TXN-1084,2024-02-06,Watch,Platinum,None,1.62,Machine-made,Los Angeles,Female,10,3099.6,Gold
+TXN-1085,2024-11-07,Watch,Rose Gold,None,1.69,Handmade,Online,Female,0,3528.0,None
+TXN-1086,2024-11-21,Watch,Rose Gold,None,3.68,Custom-ordered,Miami,Female,10,5324.4,None
+TXN-1087,2024-03-28,Watch,18k Gold,Ruby,3.22,Custom-ordered,Miami,Female,10,11782.8,Gold
+TXN-1088,2024-09-30,Ring,18k Gold,Emerald,4.45,Handmade,Chicago,Non-binary,0,19190.0,Silver
+TXN-1089,2024-05-05,Watch,14k Gold,Ruby,2.41,Handmade,New York,Non-binary,5,9667.2,None
+TXN-1090,2024-03-24,Earrings,Platinum,Diamond,0.69,Custom-ordered,Miami,Female,15,3774.0,Gold
+TXN-1091,2024-08-24,Ring,14k Gold,Diamond,3.59,Custom-ordered,Los Angeles,Male,15,18734.0,None
+TXN-1092,2024-07-13,Necklace,Rose Gold,Sapphire,3.83,Machine-made,Los Angeles,Female,0,12290.0,Silver
+TXN-1093,2024-05-18,Earrings,18k Gold,Diamond,2.85,Custom-ordered,Chicago,Male,15,14790.0,Silver
+TXN-1094,2024-11-23,Earrings,Rose Gold,Emerald,3.88,Machine-made,Miami,Male,20,13276.8,Gold
+TXN-1095,2024-12-18,Earrings,Sterling Silver,Emerald,2.52,Custom-ordered,Online,Non-binary,0,10884.0,None
+TXN-1096,2024-10-12,Earrings,Platinum,Emerald,2.66,Custom-ordered,Los Angeles,Non-binary,5,10898.4,Gold
+TXN-1097,2024-04-22,Ring,Sterling Silver,None,2.19,Handmade,Online,Male,10,2815.2,None
+TXN-1098,2024-12-16,Necklace,18k Gold,None,0.22,Custom-ordered,Los Angeles,Male,10,957.6,None
+TXN-1099,2024-06-15,Necklace,18k Gold,Emerald,0.63,Custom-ordered,Online,Female,5,3273.7,Gold
+TXN-1100,2024-01-29,Watch,18k Gold,Diamond,0.25,Custom-ordered,New York,Female,10,2700.0,Silver
+TXN-1101,2024-04-27,Bracelet,Platinum,Diamond,3.22,Handmade,Miami,Female,5,18924.0,None
+TXN-1102,2024-01-17,Ring,14k Gold,Sapphire,1.64,Machine-made,New York,Male,10,4878.0,Gold
+TXN-1103,2024-06-10,Necklace,Rose Gold,Ruby,2.59,Custom-ordered,New York,Female,15,8605.4,Gold
+TXN-1104,2024-07-24,Ring,Rose Gold,Sapphire,4.55,Custom-ordered,Miami,Male,15,12027.5,Gold
+TXN-1105,2024-05-17,Ring,Rose Gold,Ruby,1.32,Custom-ordered,Online,Female,10,4726.8,Silver
+TXN-1106,2024-02-03,Watch,Rose Gold,Diamond,2.11,Handmade,New York,Male,0,14160.0,Gold
+TXN-1107,2024-04-18,Necklace,Rose Gold,Emerald,3.8,Machine-made,Miami,Non-binary,5,15922.0,Gold
+TXN-1108,2024-10-17,Bracelet,14k Gold,None,1.22,Handmade,Online,Non-binary,0,2064.0,Gold
+TXN-1109,2024-06-10,Bracelet,Sterling Silver,Sapphire,0.48,Handmade,Miami,Male,20,1632.0,Gold
+TXN-1110,2024-04-18,Bracelet,Platinum,Sapphire,1.52,Machine-made,Miami,Non-binary,10,4644.0,Gold
+TXN-1111,2024-12-01,Earrings,Sterling Silver,Diamond,0.89,Handmade,New York,Male,0,5640.0,None
+TXN-1112,2024-09-12,Necklace,Sterling Silver,Ruby,4.66,Custom-ordered,Miami,Non-binary,0,17576.0,Silver
+TXN-1113,2024-07-21,Earrings,Rose Gold,Sapphire,4.06,Custom-ordered,Miami,Non-binary,0,12480.0,Gold
+TXN-1114,2024-11-25,Earrings,Rose Gold,Ruby,3.2,Machine-made,Los Angeles,Non-binary,0,11820.0,Gold
+TXN-1115,2024-08-22,Earrings,14k Gold,Sapphire,4.37,Handmade,New York,Non-binary,0,13410.0,Silver
+TXN-1116,2024-03-14,Watch,Platinum,Emerald,4.04,Machine-made,Online,Female,15,15697.8,None
+TXN-1117,2024-05-15,Watch,18k Gold,Diamond,1.01,Custom-ordered,New York,Female,20,6048.0,Gold
+TXN-1118,2024-03-12,Ring,Sterling Silver,Ruby,4.47,Handmade,Miami,Female,20,13273.6,None
+TXN-1119,2024-05-06,Ring,18k Gold,Diamond,2.74,Handmade,Los Angeles,Non-binary,5,16093.0,None
+TXN-1120,2024-10-14,Necklace,Platinum,None,4.06,Machine-made,Los Angeles,Non-binary,10,5104.8,None
+TXN-1121,2024-10-02,Necklace,Sterling Silver,Diamond,4.49,Custom-ordered,Chicago,Non-binary,10,24966.0,Silver
+TXN-1122,2024-05-14,Watch,18k Gold,Ruby,1.66,Machine-made,Chicago,Female,10,6728.4,Silver
+TXN-1123,2024-10-26,Ring,18k Gold,Ruby,0.64,Custom-ordered,Los Angeles,Non-binary,10,2523.6,Silver
+TXN-1124,2024-08-07,Ring,14k Gold,None,1.22,Custom-ordered,New York,Non-binary,20,1571.2,None
+TXN-1125,2024-10-25,Earrings,Platinum,None,2.19,Machine-made,New York,Female,5,2781.6,Silver
+TXN-1126,2024-07-23,Bracelet,Platinum,Sapphire,4.11,Handmade,Miami,Female,10,11637.0,Silver
+TXN-1127,2024-07-04,Bracelet,Platinum,Ruby,4.32,Handmade,Chicago,Male,10,14536.8,None
+TXN-1128,2024-04-22,Bracelet,Sterling Silver,Diamond,0.13,Machine-made,Los Angeles,Female,5,1311.0,None
+TXN-1129,2024-03-11,Watch,14k Gold,None,2.6,Custom-ordered,Miami,Non-binary,20,3696.0,Gold
+TXN-1130,2024-09-17,Bracelet,Rose Gold,Diamond,2.15,Machine-made,Online,Non-binary,15,11475.0,Silver
+TXN-1131,2024-09-09,Bracelet,Sterling Silver,None,1.19,Handmade,Online,Male,0,2028.0,Gold
+TXN-1132,2024-02-16,Earrings,Platinum,Ruby,0.69,Machine-made,New York,Non-binary,10,2505.6,Gold
+TXN-1133,2024-01-25,Necklace,Sterling Silver,None,1.75,Custom-ordered,Miami,Female,0,2900.0,Gold
+TXN-1134,2024-02-26,Watch,18k Gold,Ruby,4.72,Custom-ordered,Miami,Female,0,18492.0,None
+TXN-1135,2024-03-19,Ring,Sterling Silver,None,1.68,Handmade,Los Angeles,Non-binary,10,2264.4,Gold
+TXN-1136,2024-11-17,Earrings,Sterling Silver,Sapphire,2.64,Machine-made,Miami,Male,15,6987.0,None
+TXN-1137,2024-03-22,Bracelet,Platinum,None,3.54,Machine-made,Los Angeles,Non-binary,0,4848.0,Gold
+TXN-1138,2024-12-14,Ring,18k Gold,Sapphire,1.88,Custom-ordered,Chicago,Non-binary,0,6140.0,None
+TXN-1139,2024-08-04,Earrings,Platinum,Sapphire,4.86,Custom-ordered,Miami,Non-binary,10,13392.0,Gold
+TXN-1140,2024-11-01,Watch,18k Gold,Diamond,4.82,Handmade,New York,Non-binary,5,28899.0,Gold
+TXN-1141,2024-02-02,Bracelet,18k Gold,Ruby,1.33,Handmade,New York,Female,20,4310.4,Silver
+TXN-1142,2024-07-16,Watch,18k Gold,None,2.54,Handmade,Miami,Non-binary,5,4320.6,Silver
+TXN-1143,2024-07-14,Earrings,Platinum,None,1.57,Custom-ordered,Chicago,Female,15,1856.4,None
+TXN-1144,2024-11-01,Ring,18k Gold,Emerald,1.5,Machine-made,Online,Non-binary,20,5440.0,Silver
+TXN-1145,2024-08-27,Necklace,14k Gold,None,0.28,Custom-ordered,New York,Female,10,1022.4,None
+TXN-1146,2024-09-27,Bracelet,14k Gold,Ruby,3.09,Custom-ordered,Chicago,Male,20,9379.2,None
+TXN-1147,2024-05-08,Watch,Rose Gold,Ruby,2.56,Handmade,Miami,Female,20,8572.8,Silver
+TXN-1148,2024-10-10,Ring,14k Gold,None,0.35,Handmade,Chicago,Male,5,874.0,None
+TXN-1149,2024-01-06,Ring,Rose Gold,Sapphire,1.47,Handmade,Online,Male,20,3928.0,None
+TXN-1150,2024-12-14,Necklace,14k Gold,Emerald,4.55,Custom-ordered,Online,Non-binary,0,19910.0,Silver
+TXN-1151,2024-02-28,Earrings,Platinum,Ruby,1.27,Machine-made,Online,Female,20,3897.6,None
+TXN-1152,2024-12-15,Necklace,Rose Gold,Emerald,0.81,Machine-made,Los Angeles,Female,10,3781.8,Gold
+TXN-1153,2024-10-01,Necklace,Sterling Silver,Emerald,2.5,Machine-made,New York,Non-binary,10,10170.0,Silver
+TXN-1154,2024-05-16,Earrings,Sterling Silver,Ruby,4.93,Machine-made,Online,Non-binary,20,14438.4,Gold
+TXN-1155,2024-11-24,Earrings,14k Gold,Sapphire,1.29,Custom-ordered,Chicago,Non-binary,0,4170.0,Silver
+TXN-1156,2024-06-23,Earrings,Sterling Silver,Sapphire,3.39,Handmade,New York,Male,0,10470.0,Gold
+TXN-1157,2024-02-27,Ring,14k Gold,Ruby,3.83,Handmade,Online,Non-binary,10,12859.2,None
+TXN-1158,2024-05-30,Ring,14k Gold,None,1.26,Machine-made,Chicago,Non-binary,0,2012.0,Silver
+TXN-1159,2024-08-10,Bracelet,Sterling Silver,None,3.67,Custom-ordered,New York,Female,5,4753.8,Gold
+TXN-1160,2024-03-21,Bracelet,Sterling Silver,Emerald,1.9,Machine-made,New York,Male,20,6864.0,None
+TXN-1161,2024-08-20,Necklace,18k Gold,None,3.2,Machine-made,Miami,Male,20,3712.0,Gold
+TXN-1162,2024-01-02,Necklace,Rose Gold,Emerald,3.2,Custom-ordered,Chicago,Non-binary,20,11392.0,Silver
+TXN-1163,2024-05-14,Bracelet,14k Gold,None,2.73,Machine-made,Miami,Non-binary,0,3876.0,None
+TXN-1164,2024-09-13,Watch,Sterling Silver,Sapphire,0.54,Handmade,Online,Female,20,2496.0,Gold
+TXN-1165,2024-04-01,Necklace,Rose Gold,Sapphire,4.19,Custom-ordered,New York,Non-binary,20,10696.0,Gold
+TXN-1166,2024-09-16,Watch,Sterling Silver,Sapphire,1.67,Machine-made,Chicago,Female,20,5208.0,Silver
+TXN-1167,2024-02-24,Watch,Sterling Silver,None,1.01,Handmade,Chicago,Non-binary,0,2712.0,Gold
+TXN-1168,2024-11-16,Earrings,18k Gold,Emerald,0.3,Custom-ordered,Los Angeles,Male,5,1482.0,None
+TXN-1169,2024-06-01,Ring,14k Gold,Emerald,3.0,Machine-made,Online,Male,15,11135.0,None
+TXN-1170,2024-11-23,Bracelet,14k Gold,Sapphire,3.42,Machine-made,New York,Male,10,9774.0,None
+TXN-1171,2024-09-16,Ring,Platinum,Sapphire,0.18,Handmade,Online,Non-binary,20,832.0,Gold
+TXN-1172,2024-11-07,Bracelet,18k Gold,None,2.61,Custom-ordered,Los Angeles,Non-binary,0,3732.0,None
+TXN-1173,2024-04-11,Ring,Rose Gold,None,1.21,Machine-made,Los Angeles,Female,5,1854.4,Silver
+TXN-1174,2024-03-19,Bracelet,18k Gold,Emerald,3.26,Handmade,Chicago,Male,0,14292.0,Silver
+TXN-1175,2024-07-10,Ring,Rose Gold,Diamond,0.95,Handmade,Los Angeles,Female,15,5270.0,Silver
+TXN-1176,2024-03-23,Earrings,14k Gold,Emerald,3.49,Machine-made,Online,Non-binary,15,12714.3,None
+TXN-1177,2024-10-03,Watch,Platinum,None,2.0,Machine-made,New York,Female,20,3120.0,None
+TXN-1178,2024-09-28,Bracelet,Platinum,Ruby,4.69,Custom-ordered,Miami,Non-binary,0,17484.0,Silver
+TXN-1179,2024-01-01,Watch,14k Gold,None,0.77,Handmade,Online,Male,0,2424.0,Silver
+TXN-1180,2024-11-02,Bracelet,Sterling Silver,None,1.77,Handmade,Los Angeles,Non-binary,0,2724.0,Gold
+TXN-1181,2024-06-14,Bracelet,18k Gold,Ruby,0.66,Custom-ordered,Los Angeles,Male,0,2976.0,Gold
+TXN-1182,2024-09-07,Earrings,Platinum,None,4.63,Machine-made,Chicago,Female,20,4684.8,Silver
+TXN-1183,2024-01-10,Ring,Sterling Silver,Emerald,4.4,Custom-ordered,Chicago,Female,20,15184.0,None
+TXN-1184,2024-02-27,Bracelet,Rose Gold,Ruby,1.36,Custom-ordered,Chicago,Non-binary,10,4946.4,Silver
+TXN-1185,2024-07-04,Ring,Platinum,Diamond,3.33,Custom-ordered,Online,Non-binary,10,18432.0,Gold
+TXN-1186,2024-06-06,Earrings,Rose Gold,None,4.1,Custom-ordered,Miami,Female,20,4176.0,Silver
+TXN-1187,2024-05-02,Necklace,Sterling Silver,Diamond,2.82,Custom-ordered,Chicago,Male,15,15062.0,Gold
+TXN-1188,2024-01-30,Watch,Rose Gold,Diamond,2.7,Handmade,New York,Male,0,17700.0,Gold
+TXN-1189,2024-05-03,Bracelet,Sterling Silver,Ruby,1.29,Machine-made,New York,Non-binary,15,4457.4,Gold
+TXN-1190,2024-10-17,Earrings,Rose Gold,Sapphire,0.56,Handmade,Chicago,Male,0,1980.0,Silver
+TXN-1191,2024-02-10,Ring,18k Gold,Diamond,4.5,Custom-ordered,Chicago,Female,10,24750.0,None
+TXN-1192,2024-02-13,Bracelet,Platinum,Diamond,4.51,Handmade,Miami,Female,0,27660.0,Silver
+TXN-1193,2024-09-05,Ring,Platinum,Sapphire,3.2,Machine-made,Miami,Non-binary,10,9090.0,Gold
+TXN-1194,2024-02-05,Necklace,Sterling Silver,Emerald,1.76,Machine-made,Online,Non-binary,5,7782.4,Gold
+TXN-1195,2024-09-29,Bracelet,Rose Gold,Sapphire,1.81,Custom-ordered,Online,Male,20,4824.0,Silver
+TXN-1196,2024-03-05,Watch,14k Gold,Emerald,3.66,Machine-made,New York,Female,5,16028.4,Gold
+TXN-1197,2024-03-06,Bracelet,Platinum,Emerald,4.5,Machine-made,Miami,Female,15,16575.0,None
+TXN-1198,2024-12-03,Watch,Rose Gold,Sapphire,4.45,Custom-ordered,Online,Male,15,12622.5,Gold
+TXN-1199,2024-08-31,Ring,Rose Gold,Diamond,3.92,Handmade,Online,Non-binary,20,19216.0,Gold
+TXN-1200,2024-10-08,Bracelet,18k Gold,Emerald,3.25,Handmade,Chicago,Non-binary,10,12825.0,Gold
+TXN-1201,2024-03-25,Earrings,14k Gold,Sapphire,0.51,Custom-ordered,Miami,Non-binary,15,1555.5,None
+TXN-1202,2024-05-15,Earrings,Platinum,None,0.89,Handmade,Online,Non-binary,5,1299.6,Gold
+TXN-1203,2024-09-27,Necklace,18k Gold,Diamond,4.5,Custom-ordered,Chicago,Non-binary,20,22240.0,Silver
+TXN-1204,2024-11-06,Earrings,14k Gold,Emerald,3.07,Custom-ordered,New York,Non-binary,10,11874.6,Gold
+TXN-1205,2024-08-04,Necklace,Platinum,Ruby,0.15,Custom-ordered,Los Angeles,Non-binary,20,1072.0,None
+TXN-1206,2024-04-18,Ring,18k Gold,Diamond,0.6,Handmade,Miami,Non-binary,0,4100.0,Gold
+TXN-1207,2024-10-03,Watch,14k Gold,None,3.35,Handmade,New York,Male,0,5520.0,None
+TXN-1208,2024-12-19,Ring,Platinum,None,0.12,Machine-made,New York,Female,20,515.2,Gold
+TXN-1209,2024-04-12,Watch,14k Gold,Sapphire,0.89,Custom-ordered,Miami,Female,15,3544.5,Gold
+TXN-1210,2024-12-31,Watch,Rose Gold,None,2.79,Custom-ordered,Los Angeles,Female,5,4605.6,Silver
+TXN-1211,2024-06-08,Necklace,Sterling Silver,Ruby,3.49,Custom-ordered,Chicago,Non-binary,0,13364.0,Gold
+TXN-1212,2024-07-23,Earrings,Sterling Silver,Sapphire,3.29,Handmade,New York,Non-binary,5,9661.5,None
+TXN-1213,2024-12-09,Earrings,Rose Gold,None,1.2,Machine-made,New York,Non-binary,20,1392.0,None
+TXN-1214,2024-11-28,Necklace,14k Gold,Emerald,3.59,Handmade,Los Angeles,Non-binary,0,15878.0,Gold
+TXN-1215,2024-07-10,Necklace,Rose Gold,Diamond,1.26,Custom-ordered,Chicago,Male,20,6688.0,None
+TXN-1216,2024-08-12,Ring,Sterling Silver,Ruby,1.69,Custom-ordered,New York,Non-binary,10,5925.6,Silver
+TXN-1217,2024-09-21,Necklace,Sterling Silver,Ruby,3.76,Handmade,Los Angeles,Female,20,11468.8,Gold
+TXN-1218,2024-08-19,Earrings,14k Gold,Ruby,3.28,Machine-made,Miami,Non-binary,5,11502.6,Gold
+TXN-1219,2024-03-02,Necklace,Sterling Silver,Emerald,4.26,Handmade,Los Angeles,Non-binary,0,18692.0,Silver
+TXN-1220,2024-05-06,Necklace,Rose Gold,None,3.32,Custom-ordered,Los Angeles,Male,0,4784.0,Gold
+TXN-1221,2024-04-25,Watch,14k Gold,Diamond,2.88,Custom-ordered,Online,Male,10,16902.0,Silver
+TXN-1222,2024-02-02,Necklace,Rose Gold,Diamond,0.56,Custom-ordered,New York,Female,0,4160.0,Gold
+TXN-1223,2024-06-22,Ring,14k Gold,Emerald,1.9,Handmade,Chicago,Non-binary,0,8480.0,Silver
+TXN-1224,2024-01-11,Necklace,Sterling Silver,Sapphire,1.4,Handmade,Miami,Non-binary,0,5000.0,Silver
+TXN-1225,2024-10-28,Bracelet,Platinum,None,1.3,Machine-made,Online,Male,20,1728.0,Silver
+TXN-1226,2024-10-10,Bracelet,14k Gold,Ruby,4.87,Handmade,Los Angeles,Female,10,16318.8,None
+TXN-1227,2024-04-27,Watch,14k Gold,Sapphire,2.03,Custom-ordered,Miami,Female,15,6451.5,Gold
+TXN-1228,2024-10-28,Watch,Platinum,Emerald,4.47,Handmade,Chicago,Male,10,18246.6,Silver
+TXN-1229,2024-04-22,Bracelet,Sterling Silver,None,3.19,Machine-made,Miami,Male,20,3542.4,Silver
+TXN-1230,2024-01-04,Watch,Rose Gold,None,3.99,Machine-made,Miami,Non-binary,5,5973.6,None
+TXN-1231,2024-02-06,Watch,18k Gold,None,2.56,Machine-made,New York,Female,20,3657.6,Silver
+TXN-1232,2024-12-28,Earrings,Platinum,Sapphire,2.93,Machine-made,Chicago,Female,10,8181.0,Gold
+TXN-1233,2024-11-19,Earrings,18k Gold,Sapphire,2.51,Machine-made,Los Angeles,Male,0,7830.0,None
+TXN-1234,2024-01-31,Necklace,Sterling Silver,Emerald,1.06,Custom-ordered,New York,Male,0,5252.0,None
+TXN-1235,2024-04-27,Bracelet,14k Gold,Ruby,3.64,Custom-ordered,New York,Male,5,13018.8,Gold
+TXN-1236,2024-02-04,Ring,14k Gold,Sapphire,1.48,Custom-ordered,Los Angeles,Female,0,4940.0,Silver
+TXN-1237,2024-01-17,Bracelet,Sterling Silver,Diamond,0.22,Machine-made,Online,Male,20,1536.0,Silver
+TXN-1238,2024-06-18,Bracelet,Rose Gold,Sapphire,3.26,Handmade,Chicago,Female,0,10380.0,None
+TXN-1239,2024-02-06,Earrings,Rose Gold,Sapphire,0.97,Handmade,Miami,Male,0,3210.0,None
+TXN-1240,2024-09-20,Earrings,Sterling Silver,None,4.71,Handmade,Online,Female,10,5356.8,Gold
+TXN-1241,2024-05-01,Watch,Sterling Silver,Diamond,4.77,Handmade,Chicago,Male,0,30120.0,None
+TXN-1242,2024-05-22,Ring,Sterling Silver,Ruby,4.58,Handmade,Chicago,Female,15,14439.8,Gold
+TXN-1243,2024-12-08,Earrings,Sterling Silver,Diamond,1.91,Handmade,Miami,Non-binary,0,11760.0,Gold
+TXN-1244,2024-09-05,Watch,Sterling Silver,Ruby,0.18,Custom-ordered,Online,Non-binary,10,1933.2,None
+TXN-1245,2024-04-19,Ring,Sterling Silver,Emerald,4.65,Custom-ordered,Online,Female,15,17025.5,Silver
+TXN-1246,2024-10-03,Earrings,14k Gold,None,2.2,Machine-made,Online,Non-binary,0,2940.0,Silver
+TXN-1247,2024-03-08,Bracelet,18k Gold,Emerald,4.84,Custom-ordered,Miami,Non-binary,0,20928.0,None
+TXN-1248,2024-10-19,Bracelet,Rose Gold,Sapphire,4.82,Custom-ordered,Miami,Non-binary,0,15060.0,Gold
+TXN-1249,2024-10-22,Ring,18k Gold,Sapphire,4.28,Custom-ordered,Chicago,Female,0,13340.0,Silver
+TXN-1250,2024-08-30,Ring,14k Gold,None,1.54,Handmade,Online,Female,20,1878.4,Gold
+TXN-1251,2024-05-04,Earrings,Platinum,Emerald,1.99,Custom-ordered,Los Angeles,Non-binary,0,8658.0,Gold
+TXN-1252,2024-08-30,Earrings,18k Gold,Diamond,4.27,Handmade,Chicago,Female,0,25920.0,None
+TXN-1253,2024-07-27,Ring,Platinum,Emerald,1.65,Handmade,Los Angeles,Non-binary,5,7058.5,Silver
+TXN-1254,2024-04-07,Ring,14k Gold,Ruby,0.93,Custom-ordered,Chicago,Female,10,3463.2,Gold
+TXN-1255,2024-02-18,Watch,Rose Gold,Sapphire,2.83,Handmade,Los Angeles,Female,10,8991.0,None
+TXN-1256,2024-02-19,Watch,Platinum,Diamond,4.69,Machine-made,Miami,Non-binary,20,23712.0,Gold
+TXN-1257,2024-12-03,Watch,14k Gold,Sapphire,3.51,Handmade,Chicago,Female,15,10225.5,None
+TXN-1258,2024-08-08,Bracelet,Sterling Silver,Emerald,2.89,Custom-ordered,Chicago,Non-binary,0,12738.0,Gold
+TXN-1259,2024-06-30,Bracelet,Rose Gold,None,0.58,Machine-made,New York,Female,20,1036.8,Gold
+TXN-1260,2024-08-04,Watch,Sterling Silver,Diamond,3.11,Handmade,Los Angeles,Male,0,20160.0,None
+TXN-1261,2024-07-29,Watch,Rose Gold,None,4.95,Custom-ordered,Chicago,Male,0,7440.0,None
+TXN-1262,2024-08-27,Ring,Rose Gold,Emerald,0.79,Custom-ordered,Chicago,Non-binary,5,3627.1,Gold
+TXN-1263,2024-01-28,Bracelet,18k Gold,Ruby,2.64,Machine-made,Miami,Male,0,10104.0,None
+TXN-1264,2024-12-10,Watch,Rose Gold,None,4.4,Custom-ordered,Los Angeles,Female,10,6102.0,Gold
+TXN-1265,2024-11-30,Necklace,18k Gold,None,3.73,Custom-ordered,Online,Non-binary,0,5276.0,None
+TXN-1266,2024-11-26,Earrings,Platinum,Emerald,3.52,Machine-made,Los Angeles,Female,5,14329.8,None
+TXN-1267,2024-02-20,Watch,Rose Gold,Diamond,3.54,Handmade,Online,Male,0,22740.0,None
+TXN-1268,2024-02-01,Bracelet,Platinum,Emerald,1.86,Machine-made,Chicago,Non-binary,5,7991.4,None
+TXN-1269,2024-07-25,Watch,Rose Gold,None,1.54,Machine-made,Los Angeles,Non-binary,0,3348.0,None
+TXN-1270,2024-06-22,Necklace,18k Gold,Sapphire,4.07,Machine-made,Los Angeles,Non-binary,15,11058.5,None
+TXN-1271,2024-02-25,Ring,Sterling Silver,Sapphire,4.07,Handmade,Los Angeles,Male,0,12710.0,Silver
+TXN-1272,2024-05-07,Bracelet,Rose Gold,None,4.35,Handmade,Los Angeles,Non-binary,10,5238.0,Silver
+TXN-1273,2024-04-08,Ring,14k Gold,Diamond,4.57,Handmade,Los Angeles,Male,10,25128.0,Gold
+TXN-1274,2024-04-07,Earrings,Sterling Silver,None,2.61,Handmade,New York,Female,20,2745.6,Silver
+TXN-1275,2024-10-01,Ring,18k Gold,Sapphire,2.56,Handmade,New York,Female,0,8180.0,Silver
+TXN-1276,2024-08-17,Watch,14k Gold,Ruby,4.01,Machine-made,Chicago,Male,0,15936.0,Silver
+TXN-1277,2024-03-12,Necklace,Platinum,None,3.28,Handmade,Online,Non-binary,0,4736.0,None
+TXN-1278,2024-08-04,Ring,18k Gold,None,3.54,Machine-made,Los Angeles,Male,5,4510.6,Silver
+TXN-1279,2024-04-03,Necklace,Sterling Silver,Ruby,4.0,Machine-made,Miami,Non-binary,0,15200.0,Gold
+TXN-1280,2024-05-22,Bracelet,Platinum,Diamond,4.46,Handmade,Chicago,Female,20,21888.0,None
+TXN-1281,2024-08-24,Bracelet,Platinum,Emerald,1.76,Custom-ordered,Chicago,Male,15,6793.2,None
+TXN-1282,2024-05-07,Watch,18k Gold,Sapphire,1.94,Custom-ordered,Los Angeles,Non-binary,0,7320.0,Silver
+TXN-1283,2024-02-08,Watch,Sterling Silver,Sapphire,0.56,Handmade,Los Angeles,Female,0,3180.0,Gold
+TXN-1284,2024-08-14,Watch,18k Gold,Emerald,2.93,Handmade,Online,Male,0,13806.0,Gold
+TXN-1285,2024-10-08,Necklace,14k Gold,Emerald,0.28,Handmade,New York,Male,15,1679.6,None
+TXN-1286,2024-02-20,Earrings,14k Gold,Emerald,2.38,Handmade,Chicago,Female,0,10296.0,None
+TXN-1287,2024-01-26,Earrings,Rose Gold,Emerald,2.76,Machine-made,Chicago,Non-binary,10,10702.8,Gold
+TXN-1288,2024-11-29,Earrings,Platinum,Sapphire,1.5,Custom-ordered,Los Angeles,Female,15,4080.0,Gold
+TXN-1289,2024-10-03,Bracelet,Rose Gold,None,3.0,Machine-made,Chicago,Male,15,3570.0,None
+TXN-1290,2024-01-08,Bracelet,Sterling Silver,None,0.25,Custom-ordered,Miami,Non-binary,5,855.0,None
+TXN-1291,2024-02-17,Earrings,14k Gold,Ruby,0.28,Machine-made,Online,Male,10,1177.2,Silver
+TXN-1292,2024-05-01,Watch,Rose Gold,None,4.13,Machine-made,Los Angeles,Male,10,5810.4,Gold
+TXN-1293,2024-03-26,Ring,14k Gold,Diamond,1.86,Handmade,Online,Female,5,11077.0,Gold
+TXN-1294,2024-07-27,Earrings,14k Gold,Diamond,0.72,Machine-made,Chicago,Female,15,3927.0,Gold
+TXN-1295,2024-09-05,Ring,14k Gold,Emerald,2.66,Machine-made,New York,Female,10,10504.8,Silver
+TXN-1296,2024-09-03,Earrings,18k Gold,Ruby,3.87,Handmade,New York,Female,5,13520.4,None
+TXN-1297,2024-04-19,Ring,Rose Gold,Sapphire,1.16,Custom-ordered,Miami,Female,5,3781.0,Gold
+TXN-1298,2024-07-24,Watch,Platinum,None,3.15,Custom-ordered,Miami,Female,20,4224.0,Silver
+TXN-1299,2024-01-31,Bracelet,Rose Gold,None,0.52,Machine-made,Los Angeles,Male,5,1162.8,Gold
+TXN-1300,2024-03-25,Earrings,Platinum,Sapphire,0.35,Custom-ordered,Miami,Male,5,1282.5,Silver
+TXN-1301,2024-07-13,Earrings,Rose Gold,Diamond,2.7,Machine-made,Chicago,Male,0,16500.0,Silver
+TXN-1302,2024-01-02,Watch,Rose Gold,Emerald,2.75,Machine-made,Los Angeles,Non-binary,5,12397.5,Gold
+TXN-1303,2024-07-18,Necklace,14k Gold,Ruby,3.22,Custom-ordered,New York,Female,20,9913.6,Silver
+TXN-1304,2024-05-15,Earrings,Platinum,Diamond,3.66,Custom-ordered,Online,Male,10,20034.0,Gold
+TXN-1305,2024-08-20,Ring,Platinum,Ruby,4.88,Custom-ordered,Online,Female,10,16261.2,Gold
+TXN-1306,2024-05-26,Watch,Platinum,Emerald,2.63,Custom-ordered,Chicago,Female,15,10664.1,Silver
+TXN-1307,2024-08-04,Necklace,Rose Gold,None,1.68,Custom-ordered,Chicago,Male,0,2816.0,None
+TXN-1308,2024-12-22,Earrings,Platinum,Emerald,4.0,Custom-ordered,Miami,Male,5,16245.0,Silver
+TXN-1309,2024-10-11,Earrings,Rose Gold,Diamond,1.43,Custom-ordered,Chicago,Non-binary,5,8436.0,Silver
+TXN-1310,2024-12-04,Bracelet,18k Gold,None,2.25,Custom-ordered,Online,Female,0,3300.0,Gold
+TXN-1311,2024-09-06,Necklace,14k Gold,Emerald,0.48,Handmade,Los Angeles,Male,0,2816.0,Gold
+TXN-1312,2024-03-20,Watch,Sterling Silver,None,0.22,Custom-ordered,Online,Male,10,1587.6,Gold
+TXN-1313,2024-04-07,Ring,18k Gold,None,4.82,Handmade,Miami,Non-binary,20,5027.2,None
+TXN-1314,2024-05-31,Earrings,Platinum,Ruby,4.2,Machine-made,Chicago,Female,10,13878.0,Silver
+TXN-1315,2024-04-21,Watch,14k Gold,Ruby,3.51,Machine-made,New York,Male,20,11308.8,Silver
+TXN-1316,2024-01-30,Bracelet,14k Gold,Diamond,2.1,Handmade,Miami,Male,0,13200.0,Silver
+TXN-1317,2024-10-23,Earrings,14k Gold,Emerald,0.95,Handmade,New York,Female,0,4290.0,Silver
+TXN-1318,2024-10-04,Necklace,14k Gold,Sapphire,0.87,Custom-ordered,Los Angeles,Female,15,2898.5,Silver
+TXN-1319,2024-02-01,Watch,Platinum,Emerald,1.33,Custom-ordered,Online,Non-binary,0,7086.0,None
+TXN-1320,2024-06-09,Ring,14k Gold,None,2.79,Machine-made,New York,Female,15,3270.8,Gold
+TXN-1321,2024-01-30,Bracelet,Sterling Silver,Diamond,3.6,Custom-ordered,Chicago,Non-binary,5,21090.0,Gold
+TXN-1322,2024-01-26,Watch,Sterling Silver,Diamond,3.33,Handmade,New York,Female,20,17184.0,None
+TXN-1323,2024-10-26,Earrings,14k Gold,Sapphire,1.47,Custom-ordered,Miami,Female,0,4710.0,Silver
+TXN-1324,2024-09-01,Ring,Rose Gold,None,4.78,Machine-made,Online,Female,5,5924.2,Gold
+TXN-1325,2024-09-14,Earrings,Platinum,None,3.72,Custom-ordered,Los Angeles,Female,10,4287.6,Silver
+TXN-1326,2024-09-28,Earrings,Sterling Silver,Diamond,2.82,Custom-ordered,Miami,Non-binary,15,14637.0,Silver
+TXN-1327,2024-03-21,Necklace,Sterling Silver,Diamond,3.1,Handmade,Chicago,Non-binary,20,15520.0,Silver
+TXN-1328,2024-01-30,Necklace,Sterling Silver,Sapphire,2.16,Handmade,New York,Male,20,5824.0,Silver
+TXN-1329,2024-09-17,Earrings,18k Gold,Sapphire,1.31,Machine-made,Chicago,Male,10,3807.0,None
+TXN-1330,2024-02-11,Bracelet,18k Gold,Ruby,1.84,Machine-made,New York,Non-binary,15,6140.4,None
+TXN-1331,2024-04-05,Necklace,Sterling Silver,Diamond,3.81,Machine-made,Online,Non-binary,10,21294.0,Gold
+TXN-1332,2024-02-05,Necklace,Rose Gold,Sapphire,0.17,Machine-made,Los Angeles,Female,20,1048.0,Silver
+TXN-1333,2024-10-31,Necklace,Platinum,None,0.67,Machine-made,Online,Female,0,1604.0,Silver
+TXN-1334,2024-02-04,Necklace,Platinum,Ruby,0.33,Machine-made,Online,Non-binary,0,1988.0,None
+TXN-1335,2024-12-11,Ring,Sterling Silver,Diamond,0.3,Handmade,Los Angeles,Female,20,1840.0,None
+TXN-1336,2024-04-30,Earrings,Sterling Silver,Sapphire,4.29,Machine-made,Chicago,Male,5,12511.5,Silver
+TXN-1337,2024-07-25,Ring,Platinum,Diamond,3.55,Machine-made,Los Angeles,Non-binary,0,21800.0,Silver
+TXN-1338,2024-03-02,Watch,Rose Gold,Ruby,2.42,Custom-ordered,New York,Female,20,8169.6,Gold
+TXN-1339,2024-10-18,Watch,18k Gold,Emerald,0.58,Handmade,New York,Male,5,3739.2,None
+TXN-1340,2024-05-06,Watch,18k Gold,Diamond,2.51,Custom-ordered,Online,Non-binary,0,16560.0,Silver
+TXN-1341,2024-10-23,Ring,Sterling Silver,Diamond,2.42,Custom-ordered,Miami,Non-binary,20,12016.0,None
+TXN-1342,2024-10-31,Earrings,Platinum,Diamond,0.95,Handmade,New York,Non-binary,5,5700.0,Silver
+TXN-1343,2024-01-21,Watch,18k Gold,Diamond,2.23,Machine-made,Online,Female,20,11904.0,Silver
+TXN-1344,2024-11-13,Necklace,Rose Gold,Sapphire,2.05,Custom-ordered,Miami,Female,10,6255.0,None
+TXN-1345,2024-02-11,Watch,Sterling Silver,Emerald,3.12,Machine-made,Los Angeles,Male,0,14604.0,Gold
+TXN-1346,2024-08-02,Bracelet,14k Gold,None,3.21,Handmade,Miami,Female,15,3784.2,None
+TXN-1347,2024-12-02,Necklace,Sterling Silver,Diamond,0.32,Custom-ordered,Chicago,Female,10,2448.0,None
+TXN-1348,2024-10-25,Necklace,14k Gold,None,1.94,Custom-ordered,Online,Non-binary,10,2815.2,Gold
+TXN-1349,2024-10-16,Necklace,Sterling Silver,Sapphire,3.17,Handmade,Online,Male,20,8248.0,None
+TXN-1350,2024-09-24,Watch,Platinum,Emerald,2.57,Handmade,Online,Non-binary,15,10449.9,Gold
+TXN-1351,2024-06-10,Necklace,Platinum,Ruby,4.3,Custom-ordered,New York,Female,0,16280.0,None
+TXN-1352,2024-05-13,Bracelet,Platinum,Ruby,3.33,Custom-ordered,Chicago,Non-binary,5,11958.6,None
+TXN-1353,2024-04-14,Ring,Platinum,Ruby,0.9,Custom-ordered,Miami,Female,10,3366.0,Gold
+TXN-1354,2024-12-08,Bracelet,Rose Gold,Ruby,0.45,Handmade,Los Angeles,Non-binary,10,1998.0,Gold
+TXN-1355,2024-06-09,Earrings,Rose Gold,Ruby,3.25,Machine-made,Miami,Male,20,9600.0,Gold
+TXN-1356,2024-05-02,Necklace,14k Gold,Emerald,0.23,Machine-made,Chicago,Male,20,1412.8,Silver
+TXN-1357,2024-05-15,Bracelet,Rose Gold,Diamond,2.97,Machine-made,Miami,Non-binary,0,18420.0,Silver
+TXN-1358,2024-07-21,Watch,Sterling Silver,Ruby,4.71,Machine-made,Chicago,Male,20,14764.8,Gold
+TXN-1359,2024-03-08,Earrings,Platinum,Diamond,2.92,Handmade,New York,Non-binary,10,16038.0,None
+TXN-1360,2024-12-09,Bracelet,18k Gold,None,2.0,Handmade,Chicago,Non-binary,5,2850.0,Silver
+TXN-1361,2024-11-26,Necklace,18k Gold,Diamond,3.25,Machine-made,Chicago,Non-binary,15,17255.0,Gold
+TXN-1362,2024-06-02,Watch,18k Gold,None,2.35,Custom-ordered,Chicago,Female,0,4320.0,Gold
+TXN-1363,2024-08-22,Necklace,Sterling Silver,Diamond,2.77,Custom-ordered,Chicago,Non-binary,20,13936.0,Silver
+TXN-1364,2024-06-10,Earrings,18k Gold,None,4.71,Handmade,Miami,Non-binary,0,5952.0,Silver
+TXN-1365,2024-02-07,Bracelet,18k Gold,Diamond,1.99,Machine-made,Online,Male,15,10659.0,None
+TXN-1366,2024-01-05,Necklace,14k Gold,Diamond,4.81,Handmade,New York,Non-binary,15,25211.0,Gold
+TXN-1367,2024-08-22,Earrings,Sterling Silver,Emerald,4.54,Machine-made,Los Angeles,Non-binary,20,15494.4,Silver
+TXN-1368,2024-11-14,Watch,Sterling Silver,None,1.06,Machine-made,Miami,Male,15,2356.2,Silver
+TXN-1369,2024-10-15,Bracelet,18k Gold,Diamond,0.44,Custom-ordered,Miami,Male,0,3240.0,Silver
+TXN-1370,2024-02-21,Bracelet,Sterling Silver,Emerald,0.59,Custom-ordered,Miami,Non-binary,0,3078.0,None
+TXN-1371,2024-02-07,Earrings,14k Gold,Emerald,0.19,Custom-ordered,Chicago,Non-binary,10,988.2,None
+TXN-1372,2024-10-02,Bracelet,14k Gold,None,0.56,Handmade,Los Angeles,Non-binary,0,1272.0,Silver
+TXN-1373,2024-04-19,Watch,Platinum,Diamond,3.45,Custom-ordered,Miami,Male,5,21090.0,Gold
+TXN-1374,2024-09-16,Watch,14k Gold,Emerald,0.45,Custom-ordered,Miami,Non-binary,20,2712.0,Gold
+TXN-1375,2024-05-15,Bracelet,Platinum,Ruby,1.66,Handmade,Los Angeles,Non-binary,15,5589.6,Gold
+TXN-1376,2024-03-08,Necklace,18k Gold,Ruby,4.24,Handmade,Online,Male,10,14457.6,None
+TXN-1377,2024-06-27,Necklace,Platinum,Ruby,0.21,Handmade,Online,Female,0,1556.0,Gold
+TXN-1378,2024-02-05,Watch,Platinum,Diamond,4.09,Custom-ordered,New York,Non-binary,10,23436.0,Silver
+TXN-1379,2024-05-05,Necklace,18k Gold,Ruby,1.48,Machine-made,Los Angeles,Male,0,6128.0,Silver
+TXN-1380,2024-07-08,Earrings,Platinum,Sapphire,0.68,Custom-ordered,Los Angeles,Male,10,2106.0,Gold
+TXN-1381,2024-05-25,Ring,14k Gold,None,3.51,Machine-made,Chicago,Non-binary,20,3769.6,Silver
+TXN-1382,2024-03-21,Bracelet,18k Gold,Sapphire,3.18,Handmade,Miami,Non-binary,15,8619.0,Silver
+TXN-1383,2024-08-12,Earrings,Sterling Silver,Sapphire,4.4,Custom-ordered,Online,Male,0,13500.0,Gold
+TXN-1384,2024-10-05,Watch,Platinum,Ruby,3.7,Custom-ordered,Chicago,Male,0,14820.0,Silver
+TXN-1385,2024-12-26,Ring,14k Gold,None,4.04,Machine-made,New York,Female,0,5348.0,Silver
+TXN-1386,2024-06-03,Watch,Sterling Silver,Emerald,1.48,Custom-ordered,Online,Male,0,7716.0,None
+TXN-1387,2024-11-09,Ring,18k Gold,Sapphire,0.97,Custom-ordered,Miami,Male,20,2728.0,Silver
+TXN-1388,2024-11-30,Earrings,18k Gold,Emerald,3.78,Custom-ordered,New York,Non-binary,20,12940.8,Gold
+TXN-1389,2024-09-27,Ring,18k Gold,Emerald,4.05,Handmade,New York,Non-binary,0,17510.0,None
+TXN-1390,2024-01-05,Necklace,14k Gold,Diamond,4.95,Machine-made,Miami,Female,0,30500.0,None
+TXN-1391,2024-12-07,Earrings,Sterling Silver,None,2.12,Custom-ordered,Chicago,Male,10,2559.6,Silver
+TXN-1392,2024-10-10,Bracelet,18k Gold,None,1.92,Machine-made,Miami,Non-binary,20,2323.2,Gold
+TXN-1393,2024-06-02,Watch,14k Gold,Sapphire,3.9,Handmade,Los Angeles,Non-binary,0,13200.0,Silver
+TXN-1394,2024-12-05,Necklace,Rose Gold,Diamond,1.77,Handmade,Online,Female,0,11420.0,Silver
+TXN-1395,2024-02-23,Bracelet,14k Gold,Diamond,4.66,Machine-made,Miami,Female,5,27132.0,Gold
+TXN-1396,2024-03-09,Ring,Rose Gold,Diamond,4.31,Custom-ordered,Online,Non-binary,10,23724.0,None
+TXN-1397,2024-05-15,Necklace,Sterling Silver,None,2.2,Custom-ordered,Los Angeles,Male,5,3268.0,Gold
+TXN-1398,2024-02-29,Bracelet,18k Gold,None,3.78,Handmade,Los Angeles,Female,0,5136.0,Silver
+TXN-1399,2024-02-24,Earrings,18k Gold,Ruby,3.8,Handmade,Los Angeles,Male,20,11184.0,Gold
+TXN-1400,2024-10-10,Ring,Platinum,None,0.61,Handmade,Miami,Female,5,1170.4,None
+TXN-1401,2024-03-20,Bracelet,18k Gold,None,4.52,Handmade,Chicago,Female,20,4819.2,Gold
+TXN-1402,2024-05-19,Ring,Sterling Silver,Diamond,2.58,Custom-ordered,Online,Male,10,14382.0,Silver
+TXN-1403,2024-05-24,Bracelet,14k Gold,Emerald,4.15,Handmade,Miami,Female,20,14424.0,None
+TXN-1404,2024-11-05,Watch,Sterling Silver,Sapphire,1.67,Machine-made,New York,Male,0,6510.0,Gold
+TXN-1405,2024-04-17,Earrings,18k Gold,Emerald,4.49,Machine-made,Chicago,Non-binary,20,15326.4,None
+TXN-1406,2024-06-24,Necklace,14k Gold,Sapphire,2.01,Machine-made,Online,Female,0,6830.0,Silver
+TXN-1407,2024-04-14,Bracelet,Sterling Silver,Ruby,0.15,Custom-ordered,Chicago,Female,15,969.0,Gold
+TXN-1408,2024-12-17,Ring,18k Gold,None,4.54,Machine-made,Miami,Female,20,4758.4,Silver
+TXN-1409,2024-11-20,Earrings,18k Gold,Sapphire,0.55,Machine-made,Online,Male,20,1560.0,Silver
+TXN-1410,2024-05-15,Necklace,18k Gold,Sapphire,1.66,Custom-ordered,Miami,Male,10,5202.0,Silver
+TXN-1411,2024-09-15,Ring,Platinum,Sapphire,4.76,Handmade,Los Angeles,Male,0,14780.0,Gold
+TXN-1412,2024-09-07,Earrings,Platinum,Sapphire,4.76,Handmade,New York,Non-binary,20,11664.0,Gold
+TXN-1413,2024-05-08,Ring,Platinum,None,2.91,Handmade,New York,Male,5,3792.4,Gold
+TXN-1414,2024-01-27,Earrings,14k Gold,Emerald,3.2,Handmade,Los Angeles,Female,0,13740.0,Gold
+TXN-1415,2024-02-17,Necklace,Sterling Silver,Sapphire,2.3,Handmade,Chicago,Male,15,6545.0,None
+TXN-1416,2024-11-20,Necklace,14k Gold,Diamond,1.54,Custom-ordered,Chicago,Male,15,8534.0,Silver
+TXN-1417,2024-08-04,Ring,14k Gold,Sapphire,1.71,Machine-made,Miami,Female,0,5630.0,Silver
+TXN-1418,2024-05-21,Earrings,18k Gold,None,3.4,Handmade,New York,Male,20,3504.0,Silver
+TXN-1419,2024-01-23,Bracelet,Rose Gold,Diamond,3.79,Machine-made,Chicago,Male,5,22173.0,None
+TXN-1420,2024-01-02,Necklace,Rose Gold,None,3.98,Machine-made,Miami,Female,10,5018.4,Gold
+TXN-1421,2024-06-19,Bracelet,18k Gold,Ruby,3.97,Machine-made,Los Angeles,Female,20,11913.6,Gold
+TXN-1422,2024-03-07,Bracelet,Rose Gold,None,0.55,Custom-ordered,Miami,Non-binary,20,1008.0,Gold
+TXN-1423,2024-11-22,Watch,14k Gold,Diamond,2.52,Handmade,Los Angeles,Male,20,13296.0,Gold
+TXN-1424,2024-05-14,Ring,Sterling Silver,Emerald,0.38,Custom-ordered,New York,Male,20,1676.8,Silver
+TXN-1425,2024-03-23,Ring,Platinum,Diamond,2.79,Machine-made,New York,Non-binary,10,15516.0,Silver
+TXN-1426,2024-08-14,Ring,14k Gold,Emerald,2.26,Handmade,Chicago,Female,20,7993.6,Gold
+TXN-1427,2024-10-09,Earrings,14k Gold,Diamond,4.45,Handmade,Miami,Male,20,21600.0,Silver
+TXN-1428,2024-12-27,Necklace,Sterling Silver,Sapphire,1.82,Custom-ordered,New York,Male,15,5321.0,None
+TXN-1429,2024-08-06,Necklace,Rose Gold,None,0.67,Custom-ordered,Online,Non-binary,10,1443.6,Silver
+TXN-1430,2024-10-14,Watch,Sterling Silver,Ruby,0.8,Machine-made,Chicago,Male,0,4380.0,Silver
+TXN-1431,2024-01-05,Watch,14k Gold,Emerald,3.83,Machine-made,Online,Female,0,17586.0,None
+TXN-1432,2024-02-27,Watch,18k Gold,Emerald,3.13,Machine-made,Miami,Female,5,13913.7,Gold
+TXN-1433,2024-02-08,Bracelet,18k Gold,Sapphire,0.6,Machine-made,Online,Male,0,2400.0,None
+TXN-1434,2024-12-19,Ring,14k Gold,Sapphire,0.51,Handmade,Miami,Female,5,1928.5,Silver
+TXN-1435,2024-03-17,Earrings,18k Gold,Diamond,3.53,Custom-ordered,Chicago,Male,0,21480.0,Gold
+TXN-1436,2024-10-06,Necklace,Rose Gold,Emerald,0.46,Custom-ordered,Miami,Female,0,2732.0,Gold
+TXN-1437,2024-01-19,Earrings,Sterling Silver,None,4.13,Handmade,New York,Female,0,5256.0,Gold
+TXN-1438,2024-07-08,Ring,Platinum,Diamond,3.56,Handmade,Chicago,Female,5,20767.0,Silver
+TXN-1439,2024-10-25,Ring,Sterling Silver,Sapphire,0.5,Custom-ordered,Online,Female,20,1600.0,Silver
+TXN-1440,2024-10-09,Necklace,Platinum,Emerald,0.52,Machine-made,Online,Male,15,2536.4,Silver
+TXN-1441,2024-03-16,Bracelet,14k Gold,Ruby,4.93,Custom-ordered,New York,Male,0,18348.0,Gold
+TXN-1442,2024-08-08,Watch,14k Gold,Ruby,1.93,Custom-ordered,Chicago,Male,20,6758.4,Gold
+TXN-1443,2024-03-06,Bracelet,Platinum,Emerald,1.92,Custom-ordered,Los Angeles,Male,0,8664.0,Silver
+TXN-1444,2024-01-22,Ring,18k Gold,None,4.08,Handmade,Online,Non-binary,15,4586.6,Silver
+TXN-1445,2024-06-06,Ring,14k Gold,Emerald,4.74,Handmade,New York,Non-binary,5,19387.6,Silver
+TXN-1446,2024-07-05,Bracelet,Rose Gold,None,4.93,Handmade,Los Angeles,Male,0,6516.0,Silver
+TXN-1447,2024-01-21,Watch,Rose Gold,Sapphire,3.79,Handmade,Chicago,Female,5,12226.5,None
+TXN-1448,2024-07-02,Watch,Rose Gold,None,1.94,Handmade,Miami,Non-binary,10,3445.2,None
+TXN-1449,2024-04-17,Ring,Rose Gold,None,0.51,Custom-ordered,Los Angeles,Non-binary,15,945.2,Gold
+TXN-1450,2024-12-15,Watch,Platinum,Emerald,3.91,Machine-made,Chicago,Female,20,14337.6,None
+TXN-1451,2024-05-07,Watch,18k Gold,Emerald,2.84,Handmade,Los Angeles,Male,0,13428.0,Silver
+TXN-1452,2024-12-07,Necklace,Platinum,Ruby,2.18,Handmade,New York,Female,5,8215.6,Silver
+TXN-1453,2024-02-22,Necklace,14k Gold,Sapphire,4.54,Handmade,Chicago,Male,0,14420.0,None
+TXN-1454,2024-06-30,Earrings,Rose Gold,Diamond,0.64,Custom-ordered,Chicago,Female,15,3519.0,None
+TXN-1455,2024-10-13,Bracelet,Rose Gold,Emerald,2.51,Custom-ordered,Miami,Female,15,9470.7,Silver
+TXN-1456,2024-07-27,Ring,Rose Gold,Sapphire,0.16,Custom-ordered,Chicago,Non-binary,0,980.0,Gold
+TXN-1457,2024-11-13,Watch,14k Gold,Sapphire,2.4,Machine-made,New York,Female,10,7830.0,None
+TXN-1458,2024-03-20,Earrings,Sterling Silver,Ruby,0.38,Machine-made,Chicago,Male,10,1501.2,None
+TXN-1459,2024-05-01,Necklace,Platinum,Emerald,0.68,Handmade,Chicago,Female,5,3473.2,Gold
+TXN-1460,2024-03-24,Watch,18k Gold,Emerald,0.68,Handmade,Online,Male,5,4138.2,Gold
+TXN-1461,2024-03-31,Bracelet,14k Gold,Sapphire,3.28,Handmade,New York,Female,20,8352.0,None
+TXN-1462,2024-07-30,Necklace,Sterling Silver,Emerald,3.76,Machine-made,Online,Non-binary,0,16592.0,None
+TXN-1463,2024-01-13,Ring,Sterling Silver,Ruby,2.96,Handmade,Los Angeles,Male,15,9482.6,None
+TXN-1464,2024-04-01,Watch,18k Gold,Ruby,4.81,Handmade,Los Angeles,Male,20,15052.8,None
+TXN-1465,2024-06-19,Earrings,14k Gold,Ruby,1.94,Custom-ordered,New York,Female,15,6191.4,Gold
+TXN-1466,2024-07-29,Ring,Sterling Silver,Emerald,1.5,Machine-made,Online,Non-binary,15,5780.0,Silver
+TXN-1467,2024-12-08,Watch,Rose Gold,Emerald,4.36,Custom-ordered,Los Angeles,Non-binary,0,19812.0,None
+TXN-1468,2024-05-07,Watch,18k Gold,Ruby,1.2,Custom-ordered,Online,Non-binary,0,5820.0,None
+TXN-1469,2024-05-16,Watch,Rose Gold,None,4.82,Custom-ordered,Chicago,Male,10,6555.6,None
+TXN-1470,2024-03-22,Watch,18k Gold,Diamond,0.16,Custom-ordered,Chicago,Male,0,2460.0,None
+TXN-1471,2024-12-25,Watch,Platinum,Sapphire,4.85,Custom-ordered,Chicago,Non-binary,15,13642.5,None
+TXN-1472,2024-02-25,Ring,Platinum,None,0.31,Custom-ordered,Chicago,Non-binary,10,784.8,Silver
+TXN-1473,2024-07-14,Bracelet,14k Gold,Diamond,4.47,Custom-ordered,Chicago,Male,5,26049.0,Gold
+TXN-1474,2024-01-20,Bracelet,Sterling Silver,Emerald,2.69,Handmade,New York,Female,0,11898.0,Gold
+TXN-1475,2024-08-28,Ring,Rose Gold,Sapphire,4.97,Machine-made,Online,Non-binary,5,14639.5,Silver
+TXN-1476,2024-04-23,Bracelet,Sterling Silver,None,0.46,Custom-ordered,Online,Female,0,1152.0,Gold
+TXN-1477,2024-04-12,Earrings,Platinum,Sapphire,2.81,Custom-ordered,Chicago,Female,10,7857.0,Silver
+TXN-1478,2024-08-23,Earrings,Rose Gold,Emerald,4.85,Machine-made,Los Angeles,Male,20,16536.0,Silver
+TXN-1479,2024-06-28,Ring,14k Gold,Diamond,2.66,Handmade,New York,Non-binary,10,14814.0,Gold
+TXN-1480,2024-06-05,Earrings,Sterling Silver,Diamond,3.18,Handmade,Los Angeles,Non-binary,0,19380.0,None
+TXN-1481,2024-04-26,Ring,18k Gold,Diamond,3.51,Machine-made,Online,Male,15,18326.0,Silver
+TXN-1482,2024-04-24,Earrings,18k Gold,None,2.33,Machine-made,Chicago,Male,5,2941.2,Silver
+TXN-1483,2024-01-13,Necklace,Rose Gold,Diamond,3.18,Machine-made,Chicago,Female,0,19880.0,None
+TXN-1484,2024-12-03,Ring,18k Gold,None,2.96,Machine-made,Miami,Non-binary,20,3241.6,None
+TXN-1485,2024-04-08,Watch,18k Gold,None,4.52,Handmade,Miami,Male,20,5539.2,Gold
+TXN-1486,2024-07-23,Earrings,Platinum,Ruby,0.32,Machine-made,Chicago,Male,20,1161.6,Silver
+TXN-1487,2024-06-17,Necklace,14k Gold,None,1.48,Custom-ordered,Los Angeles,Non-binary,0,2576.0,Gold
+TXN-1488,2024-05-22,Ring,18k Gold,Sapphire,4.76,Handmade,New York,Female,15,12563.0,None
+TXN-1489,2024-02-05,Earrings,18k Gold,Diamond,4.46,Machine-made,Los Angeles,Non-binary,5,25707.0,Silver
+TXN-1490,2024-05-22,Watch,Sterling Silver,None,2.33,Machine-made,Los Angeles,Female,5,4081.2,None
+TXN-1491,2024-06-28,Earrings,Rose Gold,Emerald,3.14,Handmade,Online,Male,15,11464.8,None
+TXN-1492,2024-11-24,Necklace,Platinum,None,1.46,Handmade,Los Angeles,Male,20,2041.6,Gold
+TXN-1493,2024-09-17,Bracelet,Rose Gold,None,1.02,Custom-ordered,Los Angeles,Female,0,1824.0,Gold
+TXN-1494,2024-07-23,Bracelet,Sterling Silver,Ruby,2.37,Machine-made,Online,Non-binary,5,8675.4,Gold
+TXN-1495,2024-12-13,Necklace,Sterling Silver,Sapphire,1.83,Machine-made,Online,Female,20,5032.0,None
+TXN-1496,2024-10-01,Necklace,Sterling Silver,Emerald,2.96,Custom-ordered,Online,Non-binary,15,11247.2,Gold
+TXN-1497,2024-06-18,Ring,18k Gold,Ruby,0.48,Machine-made,Online,Male,10,2005.2,Silver
+TXN-1498,2024-01-15,Bracelet,Rose Gold,Sapphire,4.87,Custom-ordered,Online,Male,20,12168.0,None
+TXN-1499,2024-02-29,Ring,Rose Gold,None,4.93,Handmade,New York,Male,0,6416.0,None
+TXN-1500,2024-05-13,Earrings,Rose Gold,Emerald,3.52,Custom-ordered,Miami,Female,10,13575.6,Gold
+TXN-1501,2024-04-01,Necklace,14k Gold,Sapphire,2.73,Handmade,Miami,Female,5,8540.5,None
+TXN-1502,2024-10-24,Ring,Platinum,Ruby,1.62,Custom-ordered,New York,Non-binary,20,5065.6,Silver
+TXN-1503,2024-05-15,Necklace,18k Gold,None,4.09,Handmade,New York,Female,10,5137.2,Gold
+TXN-1504,2024-01-20,Ring,Platinum,None,3.46,Handmade,Los Angeles,Non-binary,0,4652.0,Silver
+TXN-1505,2024-02-25,Earrings,18k Gold,Diamond,0.9,Custom-ordered,New York,Female,5,5415.0,Gold
+TXN-1506,2024-11-01,Earrings,Rose Gold,Ruby,4.56,Custom-ordered,Miami,Female,0,16716.0,Gold
+TXN-1507,2024-08-10,Watch,14k Gold,Emerald,4.13,Custom-ordered,Chicago,Non-binary,20,15076.8,None
+TXN-1508,2024-06-25,Bracelet,14k Gold,None,4.75,Custom-ordered,Chicago,Male,0,6300.0,None
+TXN-1509,2024-06-09,Watch,Rose Gold,Diamond,3.66,Handmade,Chicago,Non-binary,20,18768.0,Gold
+TXN-1510,2024-08-11,Bracelet,Platinum,Sapphire,3.11,Machine-made,Los Angeles,Non-binary,0,9930.0,Silver
+TXN-1511,2024-11-06,Earrings,Sterling Silver,None,2.15,Custom-ordered,Miami,Female,20,2304.0,Silver
+TXN-1512,2024-09-18,Ring,Rose Gold,Sapphire,4.67,Custom-ordered,Online,Male,20,11608.0,Gold
+TXN-1513,2024-02-29,Necklace,18k Gold,None,4.34,Custom-ordered,Online,Male,0,6008.0,Silver
+TXN-1514,2024-07-16,Earrings,Platinum,Sapphire,0.32,Custom-ordered,Chicago,Non-binary,0,1260.0,Silver
+TXN-1515,2024-10-22,Earrings,Sterling Silver,Ruby,0.23,Machine-made,Los Angeles,Non-binary,10,1015.2,None
+TXN-1516,2024-04-07,Ring,14k Gold,Sapphire,1.94,Machine-made,Chicago,Non-binary,20,5056.0,Gold
+TXN-1517,2024-05-10,Earrings,18k Gold,Sapphire,4.07,Custom-ordered,New York,Male,10,11259.0,None
+TXN-1518,2024-01-23,Earrings,14k Gold,None,4.94,Machine-made,New York,Female,5,5916.6,Silver
+TXN-1519,2024-12-28,Ring,18k Gold,None,0.84,Machine-made,Los Angeles,Male,20,1206.4,None
+TXN-1520,2024-08-11,Earrings,Sterling Silver,Sapphire,3.01,Custom-ordered,Los Angeles,Female,0,9330.0,Silver
+TXN-1521,2024-01-01,Bracelet,18k Gold,Ruby,1.97,Custom-ordered,Los Angeles,Non-binary,0,7692.0,Silver
+TXN-1522,2024-09-23,Bracelet,Sterling Silver,Emerald,4.85,Custom-ordered,Los Angeles,Male,15,17824.5,Silver
+TXN-1523,2024-10-02,Bracelet,Rose Gold,Diamond,4.23,Machine-made,Chicago,Male,10,23382.0,Silver
+TXN-1524,2024-12-17,Bracelet,Rose Gold,Sapphire,4.21,Handmade,Los Angeles,Non-binary,5,12568.5,Silver
+TXN-1525,2024-12-09,Earrings,18k Gold,Ruby,2.4,Custom-ordered,Los Angeles,Non-binary,10,8046.0,None
+TXN-1526,2024-04-10,Necklace,Platinum,Sapphire,2.13,Custom-ordered,Los Angeles,Female,20,5752.0,Silver
+TXN-1527,2024-07-05,Bracelet,14k Gold,Diamond,1.44,Machine-made,New York,Female,10,8316.0,None
+TXN-1528,2024-08-08,Bracelet,18k Gold,Emerald,0.38,Custom-ordered,Miami,Male,5,2086.2,Silver
+TXN-1529,2024-02-05,Earrings,18k Gold,Emerald,4.34,Custom-ordered,New York,Non-binary,10,16675.2,Gold
+TXN-1530,2024-12-06,Watch,14k Gold,Sapphire,4.08,Custom-ordered,New York,Non-binary,10,12366.0,Gold
+TXN-1531,2024-06-18,Earrings,18k Gold,Diamond,5.0,Machine-made,New York,Female,0,30300.0,Silver
+TXN-1532,2024-11-15,Ring,14k Gold,Sapphire,4.98,Machine-made,Miami,Non-binary,15,13124.0,Silver
+TXN-1533,2024-06-09,Bracelet,Sterling Silver,None,2.82,Handmade,Miami,Female,20,3187.2,Silver
+TXN-1534,2024-12-05,Ring,Platinum,Emerald,3.87,Custom-ordered,New York,Non-binary,5,15916.3,Gold
+TXN-1535,2024-03-04,Bracelet,Rose Gold,Ruby,4.73,Handmade,Los Angeles,Female,5,16746.6,None
+TXN-1536,2024-06-02,Watch,Rose Gold,Ruby,4.26,Custom-ordered,New York,Non-binary,20,13468.8,None
+TXN-1537,2024-09-16,Necklace,Platinum,Ruby,1.31,Machine-made,New York,Female,0,5516.0,Gold
+TXN-1538,2024-06-07,Watch,14k Gold,Diamond,2.31,Handmade,Online,Female,20,12288.0,None
+TXN-1539,2024-12-07,Earrings,Platinum,Diamond,0.73,Handmade,Online,Male,15,3978.0,Silver
+TXN-1540,2024-07-28,Earrings,14k Gold,Emerald,4.77,Handmade,New York,Non-binary,10,18300.6,Silver
+TXN-1541,2024-06-16,Ring,Platinum,Diamond,3.07,Handmade,Miami,Female,0,18920.0,Silver
+TXN-1542,2024-07-25,Ring,18k Gold,None,1.22,Machine-made,New York,Female,0,1964.0,None
+TXN-1543,2024-12-22,Earrings,18k Gold,Emerald,3.39,Custom-ordered,Chicago,Male,5,13811.1,None
+TXN-1544,2024-05-31,Earrings,Platinum,Emerald,3.13,Handmade,New York,Female,15,11429.1,None
+TXN-1545,2024-10-10,Earrings,Sterling Silver,None,1.85,Custom-ordered,New York,Non-binary,0,2520.0,Silver
+TXN-1546,2024-03-06,Bracelet,Platinum,None,0.66,Handmade,Chicago,Female,20,1113.6,None
+TXN-1547,2024-04-08,Watch,Rose Gold,None,3.39,Custom-ordered,New York,Male,5,5289.6,Silver
+TXN-1548,2024-08-03,Bracelet,18k Gold,Sapphire,2.65,Machine-made,New York,Non-binary,10,7695.0,None
+TXN-1549,2024-12-06,Necklace,Platinum,Ruby,3.88,Machine-made,New York,Male,20,11814.4,None
+TXN-1550,2024-07-13,Bracelet,Rose Gold,Ruby,2.65,Handmade,Online,Non-binary,0,10140.0,Gold
+TXN-1551,2024-12-12,Earrings,18k Gold,Emerald,4.28,Machine-made,Los Angeles,Male,15,15534.6,Gold
+TXN-1552,2024-03-30,Bracelet,Sterling Silver,None,2.8,Machine-made,Online,Non-binary,0,3960.0,Gold
+TXN-1553,2024-11-11,Ring,Sterling Silver,Diamond,2.85,Custom-ordered,Los Angeles,Female,10,15840.0,Gold
+TXN-1554,2024-10-18,Earrings,Rose Gold,None,4.4,Custom-ordered,Los Angeles,Male,20,4464.0,None
+TXN-1555,2024-06-03,Watch,Platinum,Emerald,2.08,Handmade,Chicago,Male,10,9212.4,Gold
+TXN-1556,2024-07-26,Bracelet,18k Gold,Ruby,0.76,Handmade,New York,Non-binary,5,3169.2,None
+TXN-1557,2024-10-07,Earrings,Sterling Silver,Sapphire,0.24,Custom-ordered,New York,Male,0,1020.0,Silver
+TXN-1558,2024-01-01,Ring,Rose Gold,None,3.8,Handmade,Los Angeles,Female,0,5060.0,Gold
+TXN-1559,2024-06-04,Ring,14k Gold,Ruby,3.14,Custom-ordered,Chicago,Non-binary,0,11804.0,Silver
+TXN-1560,2024-05-26,Bracelet,Platinum,Emerald,3.55,Machine-made,Online,Non-binary,20,12408.0,None
+TXN-1561,2024-04-17,Earrings,14k Gold,Emerald,1.14,Machine-made,Chicago,Non-binary,0,5088.0,None
+TXN-1562,2024-08-08,Watch,Platinum,Ruby,0.77,Handmade,Chicago,Female,20,3417.6,None
+TXN-1563,2024-10-23,Necklace,18k Gold,Ruby,0.17,Machine-made,Los Angeles,Female,20,1129.6,Gold
+TXN-1564,2024-11-06,Ring,Rose Gold,None,1.82,Machine-made,Online,Non-binary,0,2684.0,None
+TXN-1565,2024-12-01,Necklace,18k Gold,Diamond,2.99,Custom-ordered,Online,Male,5,17803.0,Silver
+TXN-1566,2024-06-13,Watch,14k Gold,None,2.02,Custom-ordered,Los Angeles,Non-binary,20,3139.2,None
+TXN-1567,2024-08-26,Bracelet,Rose Gold,Sapphire,2.24,Machine-made,Online,Non-binary,15,6222.0,None
+TXN-1568,2024-08-14,Ring,18k Gold,Ruby,4.53,Handmade,Online,Male,0,16808.0,Gold
+TXN-1569,2024-08-14,Necklace,18k Gold,Sapphire,1.81,Handmade,New York,Non-binary,20,4984.0,None
+TXN-1570,2024-12-11,Ring,18k Gold,Sapphire,2.62,Custom-ordered,New York,Male,0,8360.0,Silver
+TXN-1571,2024-04-19,Necklace,14k Gold,Diamond,3.94,Machine-made,Online,Non-binary,10,21996.0,Silver
+TXN-1572,2024-09-18,Earrings,18k Gold,None,2.04,Machine-made,New York,Female,10,2473.2,Gold
+TXN-1573,2024-08-30,Earrings,Sterling Silver,Emerald,3.15,Machine-made,Online,Non-binary,20,10824.0,Gold
+TXN-1574,2024-03-27,Bracelet,Platinum,Sapphire,4.33,Custom-ordered,Los Angeles,Male,0,13590.0,Silver
+TXN-1575,2024-12-03,Watch,Sterling Silver,Sapphire,4.75,Custom-ordered,Los Angeles,Female,0,15750.0,None
+TXN-1576,2024-02-13,Ring,14k Gold,Sapphire,0.82,Custom-ordered,Chicago,Female,0,2960.0,Silver
+TXN-1577,2024-05-25,Watch,14k Gold,Sapphire,4.64,Handmade,Los Angeles,Non-binary,5,14649.0,Gold
+TXN-1578,2024-09-20,Necklace,18k Gold,Emerald,2.51,Handmade,Online,Female,10,10207.8,Gold
+TXN-1579,2024-12-05,Bracelet,Rose Gold,None,1.37,Handmade,New York,Female,0,2244.0,Silver
+TXN-1580,2024-11-20,Earrings,Sterling Silver,Diamond,2.35,Machine-made,New York,Male,0,14400.0,Gold
+TXN-1581,2024-11-13,Earrings,14k Gold,Sapphire,4.9,Machine-made,Los Angeles,Non-binary,0,15000.0,Silver
+TXN-1582,2024-06-20,Bracelet,Platinum,Ruby,2.51,Custom-ordered,Online,Male,15,8190.6,Silver
+TXN-1583,2024-02-17,Ring,14k Gold,Emerald,1.71,Machine-made,Miami,Male,20,6145.6,Silver
+TXN-1584,2024-04-30,Watch,Sterling Silver,Diamond,3.2,Machine-made,Chicago,Female,5,19665.0,None
+TXN-1585,2024-12-10,Necklace,Platinum,Ruby,1.28,Handmade,Online,Female,15,4596.8,None
+TXN-1586,2024-06-07,Watch,Platinum,Ruby,0.47,Custom-ordered,Los Angeles,Male,10,2872.8,None
+TXN-1587,2024-04-25,Earrings,18k Gold,Ruby,0.73,Handmade,Miami,Female,0,2928.0,Silver
+TXN-1588,2024-04-11,Bracelet,Rose Gold,Sapphire,0.73,Machine-made,New York,Male,20,2232.0,Gold
+TXN-1589,2024-03-16,Earrings,Platinum,None,0.84,Handmade,Los Angeles,Male,20,1046.4,Silver
+TXN-1590,2024-01-13,Earrings,18k Gold,Sapphire,0.78,Custom-ordered,Chicago,Non-binary,10,2376.0,Gold
+TXN-1591,2024-01-24,Necklace,Rose Gold,Ruby,3.24,Machine-made,Miami,Male,0,12464.0,None
+TXN-1592,2024-05-05,Ring,18k Gold,Diamond,0.99,Custom-ordered,Miami,Female,0,6440.0,Silver
+TXN-1593,2024-08-31,Ring,14k Gold,Sapphire,1.79,Machine-made,Los Angeles,Non-binary,0,5870.0,Silver
+TXN-1594,2024-11-08,Necklace,14k Gold,Diamond,4.49,Machine-made,Online,Non-binary,0,27740.0,None
+TXN-1595,2024-02-07,Bracelet,Rose Gold,Sapphire,2.42,Machine-made,Los Angeles,Female,10,7074.0,Silver
+TXN-1596,2024-08-21,Watch,18k Gold,None,3.37,Custom-ordered,Miami,Male,10,4989.6,Silver
+TXN-1597,2024-07-31,Bracelet,Sterling Silver,None,0.94,Handmade,New York,Male,5,1641.6,Silver
+TXN-1598,2024-11-18,Watch,18k Gold,Sapphire,1.04,Custom-ordered,Chicago,Non-binary,20,3696.0,None
+TXN-1599,2024-10-21,Ring,Sterling Silver,Sapphire,0.3,Machine-made,New York,Non-binary,15,1190.0,Gold
+TXN-1600,2024-04-09,Earrings,Platinum,None,0.93,Custom-ordered,Miami,Female,0,1416.0,Gold
+TXN-1601,2024-12-22,Earrings,Platinum,Diamond,1.47,Custom-ordered,New York,Non-binary,20,7296.0,Silver
+TXN-1602,2024-07-15,Bracelet,Platinum,None,0.97,Custom-ordered,Online,Male,20,1411.2,Gold
+TXN-1603,2024-09-10,Necklace,18k Gold,Sapphire,0.53,Machine-made,Los Angeles,Male,10,2151.0,Gold
+TXN-1604,2024-07-23,Watch,Rose Gold,Diamond,0.69,Custom-ordered,Miami,Female,20,4512.0,Gold
+TXN-1605,2024-05-04,Earrings,Sterling Silver,Sapphire,2.36,Custom-ordered,Chicago,Female,20,5904.0,Gold
+TXN-1606,2024-03-16,Bracelet,18k Gold,Emerald,1.11,Handmade,Chicago,Male,20,4209.6,Silver
+TXN-1607,2024-12-01,Necklace,Platinum,Sapphire,1.88,Handmade,Online,Female,0,6440.0,None
+TXN-1608,2024-12-18,Ring,14k Gold,None,2.57,Custom-ordered,New York,Female,10,3225.6,None
+TXN-1609,2024-01-03,Necklace,Platinum,Ruby,3.48,Custom-ordered,New York,Non-binary,20,10662.4,None
+TXN-1610,2024-02-24,Ring,Rose Gold,None,0.29,Machine-made,Chicago,Non-binary,10,763.2,Silver
+TXN-1611,2024-08-05,Bracelet,Platinum,None,4.02,Machine-made,Miami,Non-binary,5,5152.8,Silver
+TXN-1612,2024-04-22,Necklace,Rose Gold,Diamond,3.18,Handmade,New York,Male,20,15904.0,Gold
+TXN-1613,2024-03-31,Bracelet,14k Gold,Emerald,0.5,Handmade,Miami,Male,20,2160.0,None
+TXN-1614,2024-12-22,Ring,Sterling Silver,Diamond,4.38,Machine-made,Chicago,Male,10,24102.0,Silver
+TXN-1615,2024-09-22,Earrings,Platinum,Sapphire,4.61,Handmade,Miami,Non-binary,5,13423.5,Gold
+TXN-1616,2024-08-25,Earrings,Rose Gold,Ruby,0.4,Machine-made,Online,Female,0,1740.0,None
+TXN-1617,2024-01-26,Ring,Sterling Silver,None,1.46,Machine-made,Chicago,Male,0,2252.0,Silver
+TXN-1618,2024-10-12,Watch,14k Gold,Ruby,4.05,Custom-ordered,Miami,Female,0,16080.0,Gold
+TXN-1619,2024-05-07,Watch,Rose Gold,Ruby,3.77,Custom-ordered,Los Angeles,Non-binary,0,15072.0,None
+TXN-1620,2024-03-03,Earrings,14k Gold,Sapphire,1.0,Handmade,Online,Non-binary,0,3300.0,None
+TXN-1621,2024-08-21,Earrings,14k Gold,Sapphire,1.13,Custom-ordered,Miami,Female,10,3321.0,Silver
+TXN-1622,2024-03-09,Necklace,18k Gold,Ruby,1.92,Custom-ordered,Chicago,Male,20,6169.6,Gold
+TXN-1623,2024-08-25,Necklace,Sterling Silver,None,2.47,Machine-made,Miami,Non-binary,20,3011.2,None
+TXN-1624,2024-12-07,Earrings,18k Gold,Sapphire,3.13,Handmade,Los Angeles,Male,15,8236.5,Silver
+TXN-1625,2024-09-28,Watch,14k Gold,None,1.91,Custom-ordered,New York,Non-binary,0,3792.0,Gold
+TXN-1626,2024-10-13,Necklace,Rose Gold,Sapphire,2.37,Handmade,Miami,Non-binary,0,7910.0,None
+TXN-1627,2024-10-31,Ring,Platinum,None,3.76,Machine-made,Chicago,Non-binary,15,4260.2,Silver
+TXN-1628,2024-06-11,Necklace,18k Gold,None,0.28,Custom-ordered,Los Angeles,Non-binary,15,965.6,None
+TXN-1629,2024-08-14,Necklace,Platinum,Emerald,1.34,Machine-made,New York,Non-binary,15,5463.8,Gold
+TXN-1630,2024-11-09,Necklace,18k Gold,Sapphire,3.6,Custom-ordered,Miami,Non-binary,10,10440.0,Silver
+TXN-1631,2024-09-15,Bracelet,Sterling Silver,Emerald,4.49,Handmade,New York,Non-binary,5,18485.1,Silver
+TXN-1632,2024-08-06,Ring,Platinum,Ruby,2.61,Machine-made,Miami,Male,20,7916.8,None
+TXN-1633,2024-10-07,Earrings,18k Gold,None,2.71,Machine-made,Miami,Male,20,2841.6,Gold
+TXN-1634,2024-08-16,Watch,14k Gold,None,0.63,Handmade,Online,Non-binary,0,2256.0,Silver
+TXN-1635,2024-03-22,Watch,Rose Gold,Diamond,2.29,Machine-made,New York,Male,15,12954.0,Gold
+TXN-1636,2024-08-31,Earrings,14k Gold,Sapphire,2.71,Handmade,New York,Non-binary,0,8430.0,Gold
+TXN-1637,2024-08-18,Bracelet,Sterling Silver,Ruby,1.29,Machine-made,Los Angeles,Male,10,4719.6,None
+TXN-1638,2024-05-12,Watch,Sterling Silver,Ruby,1.42,Machine-made,Miami,Male,10,5950.8,Gold
+TXN-1639,2024-05-06,Necklace,18k Gold,Sapphire,1.95,Machine-made,Miami,Female,20,5320.0,None
+TXN-1640,2024-11-22,Watch,14k Gold,Diamond,0.2,Handmade,Online,Non-binary,20,2160.0,Gold
+TXN-1641,2024-05-21,Ring,Platinum,Diamond,1.68,Custom-ordered,New York,Male,10,9522.0,None
+TXN-1642,2024-09-23,Ring,18k Gold,Sapphire,1.14,Machine-made,Los Angeles,Non-binary,5,3724.0,None
+TXN-1643,2024-09-05,Earrings,18k Gold,None,1.7,Handmade,New York,Non-binary,15,1989.0,Silver
+TXN-1644,2024-11-16,Bracelet,14k Gold,None,0.69,Handmade,Chicago,Female,0,1428.0,None
+TXN-1645,2024-05-02,Bracelet,Rose Gold,Ruby,4.46,Machine-made,Los Angeles,Male,0,16656.0,Silver
+TXN-1646,2024-05-20,Watch,Sterling Silver,Sapphire,3.01,Handmade,Chicago,Non-binary,5,10003.5,None
+TXN-1647,2024-08-13,Bracelet,Platinum,None,3.43,Handmade,Los Angeles,Male,0,4716.0,Gold
+TXN-1648,2024-02-09,Bracelet,Sterling Silver,Diamond,3.97,Handmade,Online,Non-binary,20,19536.0,Silver
+TXN-1649,2024-12-31,Watch,18k Gold,Sapphire,2.54,Machine-made,Miami,Non-binary,15,7752.0,Gold
+TXN-1650,2024-05-26,Ring,Rose Gold,Ruby,0.53,Custom-ordered,New York,Non-binary,0,2408.0,Gold
+TXN-1651,2024-04-30,Necklace,18k Gold,None,2.73,Handmade,Los Angeles,Non-binary,10,3668.4,Gold
+TXN-1652,2024-05-19,Earrings,Rose Gold,None,2.98,Machine-made,Miami,Female,20,3100.8,Gold
+TXN-1653,2024-06-20,Ring,14k Gold,Diamond,3.75,Custom-ordered,Miami,Non-binary,0,23000.0,Silver
+TXN-1654,2024-06-12,Bracelet,Sterling Silver,None,2.22,Handmade,Chicago,Non-binary,10,2937.6,Gold
+TXN-1655,2024-10-03,Bracelet,18k Gold,None,0.73,Handmade,Online,Female,15,1254.6,None
+TXN-1656,2024-02-11,Watch,Rose Gold,Diamond,1.49,Machine-made,Online,Male,15,8874.0,None
+TXN-1657,2024-03-11,Earrings,Rose Gold,Diamond,1.88,Machine-made,Chicago,Female,15,9843.0,Gold
+TXN-1658,2024-03-18,Necklace,18k Gold,Ruby,3.26,Custom-ordered,Miami,Non-binary,10,11282.4,Gold
+TXN-1659,2024-04-28,Watch,Sterling Silver,Sapphire,2.9,Custom-ordered,Chicago,Non-binary,0,10200.0,None
+TXN-1660,2024-07-15,Watch,14k Gold,None,1.84,Machine-made,Miami,Non-binary,15,3151.8,None
+TXN-1661,2024-12-21,Necklace,14k Gold,None,4.93,Machine-made,Online,Male,15,5708.6,None
+TXN-1662,2024-03-19,Necklace,Platinum,Diamond,3.07,Handmade,Miami,Female,15,16337.0,Gold
+TXN-1663,2024-12-27,Bracelet,Platinum,Ruby,1.26,Handmade,Miami,Female,20,4108.8,None
+TXN-1664,2024-04-19,Watch,Platinum,None,0.6,Custom-ordered,Online,Female,20,1776.0,Silver
+TXN-1665,2024-02-02,Ring,Sterling Silver,Ruby,0.85,Custom-ordered,Chicago,Female,0,3560.0,Gold
+TXN-1666,2024-07-31,Ring,Platinum,Emerald,1.31,Handmade,Los Angeles,Male,0,6002.0,None
+TXN-1667,2024-07-27,Watch,Platinum,Diamond,0.89,Handmade,Miami,Non-binary,20,5472.0,None
+TXN-1668,2024-06-18,Necklace,Sterling Silver,None,1.01,Custom-ordered,New York,Non-binary,0,2012.0,Gold
+TXN-1669,2024-10-04,Earrings,Platinum,Ruby,1.5,Handmade,New York,Female,0,5700.0,Silver
+TXN-1670,2024-08-26,Necklace,14k Gold,Sapphire,0.95,Machine-made,Chicago,Female,15,3102.5,None
+TXN-1671,2024-07-31,Necklace,18k Gold,Ruby,4.49,Machine-made,Miami,Female,20,13571.2,None
+TXN-1672,2024-02-01,Earrings,14k Gold,Ruby,0.49,Custom-ordered,Miami,Non-binary,0,2064.0,Silver
+TXN-1673,2024-04-15,Necklace,14k Gold,Emerald,2.67,Custom-ordered,Los Angeles,Male,0,12014.0,Gold
+TXN-1674,2024-08-03,Earrings,Rose Gold,None,2.11,Handmade,Los Angeles,Non-binary,15,2407.2,Gold
+TXN-1675,2024-07-18,Watch,18k Gold,None,4.91,Handmade,New York,Male,10,6652.8,None
+TXN-1676,2024-10-26,Earrings,14k Gold,Diamond,0.65,Machine-made,New York,Male,5,3990.0,Gold
+TXN-1677,2024-12-22,Ring,18k Gold,Ruby,2.05,Handmade,New York,Female,0,7880.0,Silver
+TXN-1678,2024-01-11,Earrings,14k Gold,Sapphire,4.85,Custom-ordered,New York,Female,0,14850.0,Gold
+TXN-1679,2024-10-21,Necklace,Sterling Silver,Emerald,4.34,Custom-ordered,Miami,Non-binary,0,19028.0,None
+TXN-1680,2024-07-13,Watch,Sterling Silver,Ruby,4.1,Handmade,New York,Female,15,13821.0,Gold
+TXN-1681,2024-09-01,Earrings,Platinum,Sapphire,1.36,Machine-made,Los Angeles,Female,0,4380.0,None
+TXN-1682,2024-01-04,Necklace,Sterling Silver,Diamond,0.94,Machine-made,Miami,Male,20,5152.0,Silver
+TXN-1683,2024-06-29,Earrings,18k Gold,Emerald,3.38,Handmade,Online,Female,0,14496.0,Silver
+TXN-1684,2024-06-01,Watch,Rose Gold,None,4.65,Handmade,Chicago,Male,0,7080.0,None
+TXN-1685,2024-07-18,Watch,Platinum,None,2.83,Custom-ordered,Los Angeles,Female,15,4161.6,Gold
+TXN-1686,2024-08-02,Ring,14k Gold,Ruby,2.9,Custom-ordered,Chicago,Male,5,10393.0,Silver
+TXN-1687,2024-10-02,Watch,Sterling Silver,Emerald,1.47,Custom-ordered,Online,Non-binary,0,7674.0,Gold
+TXN-1688,2024-10-06,Necklace,Platinum,Sapphire,3.87,Machine-made,Online,Male,0,12410.0,Gold
+TXN-1689,2024-11-04,Watch,Sterling Silver,Diamond,1.02,Handmade,New York,Non-binary,0,7620.0,None
+TXN-1690,2024-04-22,Watch,Platinum,Diamond,1.69,Custom-ordered,New York,Male,15,9894.0,Gold
+TXN-1691,2024-09-06,Necklace,18k Gold,None,2.18,Machine-made,Online,Non-binary,5,3245.2,None
+TXN-1692,2024-04-22,Necklace,18k Gold,None,2.59,Custom-ordered,Miami,Female,5,3712.6,None
+TXN-1693,2024-05-19,Watch,14k Gold,Diamond,1.29,Handmade,Miami,Male,15,7854.0,Gold
+TXN-1694,2024-08-11,Watch,Platinum,None,0.66,Machine-made,Los Angeles,Male,0,2292.0,Gold
+TXN-1695,2024-09-05,Earrings,Rose Gold,Diamond,3.09,Handmade,Chicago,Male,10,16956.0,Silver
+TXN-1696,2024-01-15,Watch,18k Gold,Ruby,1.51,Handmade,Miami,Male,20,5548.8,None
+TXN-1697,2024-07-18,Ring,14k Gold,Sapphire,2.95,Machine-made,Miami,Female,0,9350.0,Gold
+TXN-1698,2024-06-21,Ring,Platinum,Emerald,0.86,Machine-made,Online,Female,0,4112.0,Gold
+TXN-1699,2024-12-08,Ring,14k Gold,Ruby,2.46,Custom-ordered,Chicago,Male,5,8888.2,Gold
+TXN-1700,2024-12-13,Ring,18k Gold,Emerald,2.71,Machine-made,Online,Non-binary,0,11882.0,Silver
+TXN-1701,2024-07-26,Watch,14k Gold,Diamond,0.35,Machine-made,Chicago,Non-binary,15,3060.0,Silver
+TXN-1702,2024-03-25,Earrings,Platinum,Sapphire,1.75,Custom-ordered,Online,Male,5,5272.5,Gold
+TXN-1703,2024-08-27,Necklace,Sterling Silver,Ruby,0.76,Handmade,Online,Male,20,2828.8,Gold
+TXN-1704,2024-03-06,Watch,Rose Gold,None,0.41,Machine-made,New York,Female,15,1693.2,Gold
+TXN-1705,2024-11-14,Bracelet,18k Gold,Emerald,4.95,Handmade,New York,Female,10,19251.0,Silver
+TXN-1706,2024-09-30,Watch,Platinum,Emerald,1.68,Handmade,Miami,Male,0,8556.0,Silver
+TXN-1707,2024-01-14,Ring,Platinum,None,4.07,Machine-made,New York,Non-binary,15,4576.4,Gold
+TXN-1708,2024-07-20,Bracelet,14k Gold,Ruby,1.35,Handmade,Miami,Non-binary,10,4914.0,Silver
+TXN-1709,2024-10-30,Watch,18k Gold,None,3.44,Handmade,Miami,Female,20,4502.4,Gold
+TXN-1710,2024-10-15,Earrings,Sterling Silver,Emerald,3.83,Custom-ordered,Chicago,Female,5,15566.7,Silver
+TXN-1711,2024-12-05,Earrings,Sterling Silver,None,3.02,Custom-ordered,Miami,Male,15,3335.4,Gold
+TXN-1712,2024-01-14,Bracelet,Rose Gold,Emerald,2.41,Custom-ordered,Miami,Male,5,10185.9,Silver
+TXN-1713,2024-02-12,Necklace,Rose Gold,Ruby,2.12,Handmade,Miami,Female,15,7167.2,Gold
+TXN-1714,2024-11-25,Bracelet,14k Gold,Sapphire,1.81,Handmade,New York,Male,15,5125.5,Silver
+TXN-1715,2024-08-07,Earrings,18k Gold,Ruby,4.65,Custom-ordered,New York,Female,15,14484.0,None
+TXN-1716,2024-03-10,Bracelet,Sterling Silver,None,4.17,Machine-made,Los Angeles,Male,0,5604.0,Gold
+TXN-1717,2024-08-24,Ring,18k Gold,None,4.83,Custom-ordered,Online,Female,20,5036.8,Gold
+TXN-1718,2024-04-03,Ring,14k Gold,Ruby,0.71,Machine-made,Chicago,Non-binary,0,3056.0,None
+TXN-1719,2024-01-26,Necklace,18k Gold,Sapphire,3.68,Machine-made,Los Angeles,Male,20,9472.0,Silver
+TXN-1720,2024-05-13,Bracelet,18k Gold,Emerald,4.7,Handmade,Miami,Male,0,20340.0,Silver
+TXN-1721,2024-07-13,Bracelet,18k Gold,None,0.99,Custom-ordered,Miami,Non-binary,0,1788.0,Silver
+TXN-1722,2024-06-16,Bracelet,14k Gold,None,0.43,Machine-made,Los Angeles,Non-binary,0,1116.0,None
+TXN-1723,2024-04-18,Bracelet,14k Gold,Ruby,3.73,Custom-ordered,Chicago,Female,0,14028.0,Silver
+TXN-1724,2024-08-20,Necklace,14k Gold,Emerald,2.91,Handmade,Miami,Male,0,13022.0,Gold
+TXN-1725,2024-06-16,Earrings,Sterling Silver,Emerald,4.22,Handmade,Miami,Non-binary,5,17122.8,Gold
+TXN-1726,2024-06-21,Watch,Platinum,None,0.78,Handmade,New York,Female,0,2436.0,Silver
+TXN-1727,2024-07-13,Necklace,18k Gold,Emerald,4.0,Machine-made,Online,Non-binary,0,17600.0,Gold
+TXN-1728,2024-05-22,Earrings,Rose Gold,Ruby,1.09,Custom-ordered,Miami,Male,15,3590.4,Gold
+TXN-1729,2024-08-03,Earrings,Rose Gold,Sapphire,0.9,Machine-made,Online,Male,15,2550.0,None
+TXN-1730,2024-05-09,Earrings,Platinum,Diamond,0.9,Custom-ordered,Online,Male,0,5700.0,None
+TXN-1731,2024-02-11,Bracelet,18k Gold,Sapphire,4.09,Machine-made,Online,Male,15,10939.5,None
+TXN-1732,2024-08-28,Necklace,18k Gold,Ruby,3.36,Handmade,Miami,Female,5,12251.2,None
+TXN-1733,2024-01-10,Earrings,18k Gold,Sapphire,2.66,Handmade,Miami,Female,5,7866.0,Gold
+TXN-1734,2024-10-03,Watch,14k Gold,Diamond,1.86,Handmade,Online,Non-binary,0,12660.0,Gold
+TXN-1735,2024-01-27,Watch,Sterling Silver,Sapphire,4.4,Machine-made,Los Angeles,Male,20,11760.0,Silver
+TXN-1736,2024-06-28,Ring,14k Gold,None,2.02,Custom-ordered,Online,Male,15,2485.4,Silver
+TXN-1737,2024-04-24,Earrings,18k Gold,Ruby,4.1,Handmade,New York,Male,10,13554.0,Silver
+TXN-1738,2024-11-28,Necklace,Platinum,Emerald,2.25,Handmade,Miami,Female,0,10250.0,None
+TXN-1739,2024-02-05,Bracelet,18k Gold,None,1.95,Machine-made,Chicago,Male,15,2499.0,None
+TXN-1740,2024-11-29,Ring,18k Gold,None,2.37,Handmade,Miami,Female,5,3176.8,None
+TXN-1741,2024-01-21,Earrings,Sterling Silver,Diamond,1.58,Handmade,Online,Non-binary,5,9291.0,Gold
+TXN-1742,2024-01-16,Bracelet,18k Gold,Sapphire,3.76,Machine-made,Miami,Non-binary,10,10692.0,Gold
+TXN-1743,2024-05-06,Necklace,14k Gold,Ruby,2.56,Machine-made,Online,Female,20,8012.8,None
+TXN-1744,2024-04-12,Necklace,Rose Gold,Diamond,1.24,Handmade,Chicago,Male,0,8240.0,None
+TXN-1745,2024-01-11,Ring,Sterling Silver,Diamond,4.51,Custom-ordered,Chicago,Male,10,24804.0,Silver
+TXN-1746,2024-11-14,Ring,Sterling Silver,Sapphire,1.98,Custom-ordered,Chicago,Non-binary,10,5796.0,Gold
+TXN-1747,2024-03-19,Earrings,Sterling Silver,Ruby,2.76,Custom-ordered,New York,Male,0,10236.0,Gold
+TXN-1748,2024-05-02,Bracelet,18k Gold,None,4.54,Custom-ordered,New York,Non-binary,5,5745.6,None
+TXN-1749,2024-03-05,Watch,Sterling Silver,Ruby,3.16,Custom-ordered,Online,Male,20,10300.8,Gold
+TXN-1750,2024-08-30,Bracelet,Sterling Silver,Diamond,0.67,Custom-ordered,New York,Female,10,4158.0,None
+TXN-1751,2024-12-08,Necklace,14k Gold,Diamond,4.71,Machine-made,Los Angeles,Female,20,23248.0,Gold
+TXN-1752,2024-02-28,Necklace,Platinum,Emerald,3.18,Custom-ordered,Chicago,Female,0,14156.0,None
+TXN-1753,2024-10-15,Earrings,14k Gold,Sapphire,1.74,Machine-made,Chicago,Male,15,4692.0,None
+TXN-1754,2024-04-21,Watch,14k Gold,Emerald,0.78,Machine-made,Online,Non-binary,0,4776.0,Gold
+TXN-1755,2024-08-26,Earrings,Platinum,Diamond,3.99,Machine-made,New York,Female,0,24240.0,Gold
+TXN-1756,2024-12-24,Necklace,Platinum,None,3.14,Handmade,Chicago,Male,20,3654.4,Silver
+TXN-1757,2024-05-11,Necklace,Sterling Silver,Diamond,2.71,Custom-ordered,Miami,Non-binary,20,13648.0,Gold
+TXN-1758,2024-07-07,Bracelet,14k Gold,Ruby,4.48,Custom-ordered,New York,Non-binary,5,15891.6,Gold
+TXN-1759,2024-03-26,Watch,18k Gold,Ruby,3.96,Custom-ordered,Miami,Non-binary,20,12604.8,Gold
+TXN-1760,2024-11-06,Bracelet,Rose Gold,None,0.84,Handmade,Chicago,Male,20,1286.4,Silver
+TXN-1761,2024-11-06,Bracelet,Rose Gold,None,1.63,Machine-made,Chicago,Female,20,2044.8,Gold
+TXN-1762,2024-02-28,Earrings,Rose Gold,Emerald,1.32,Custom-ordered,Miami,Female,0,5844.0,Gold
+TXN-1763,2024-03-24,Bracelet,14k Gold,None,3.75,Handmade,Chicago,Female,20,4080.0,Gold
+TXN-1764,2024-06-08,Ring,Platinum,Diamond,0.26,Handmade,New York,Female,5,1957.0,None
+TXN-1765,2024-02-25,Ring,Sterling Silver,Sapphire,2.89,Custom-ordered,Los Angeles,Non-binary,15,7794.5,None
+TXN-1766,2024-10-23,Bracelet,Sterling Silver,Ruby,3.84,Machine-made,Los Angeles,Non-binary,20,11539.2,Gold
+TXN-1767,2024-01-14,Watch,Rose Gold,Ruby,4.4,Handmade,Los Angeles,Male,20,13872.0,Silver
+TXN-1768,2024-06-08,Bracelet,Sterling Silver,Diamond,1.78,Machine-made,Chicago,Female,15,9588.0,Silver
+TXN-1769,2024-10-21,Necklace,18k Gold,Sapphire,4.12,Machine-made,Online,Non-binary,15,11186.0,Silver
+TXN-1770,2024-12-12,Necklace,18k Gold,None,0.64,Custom-ordered,New York,Non-binary,0,1568.0,Gold
+TXN-1771,2024-07-11,Watch,Platinum,Emerald,4.25,Custom-ordered,New York,Male,10,17415.0,Gold
+TXN-1772,2024-07-22,Earrings,Sterling Silver,Sapphire,0.72,Custom-ordered,Chicago,Female,0,2460.0,Silver
+TXN-1773,2024-04-11,Ring,14k Gold,Diamond,2.05,Machine-made,New York,Non-binary,5,12160.0,None
+TXN-1774,2024-02-08,Ring,Sterling Silver,None,4.01,Machine-made,Chicago,Female,10,4780.8,None
+TXN-1775,2024-10-30,Earrings,14k Gold,None,0.83,Handmade,Los Angeles,Non-binary,10,1166.4,None
+TXN-1776,2024-12-19,Bracelet,Rose Gold,None,1.22,Handmade,New York,Male,0,2064.0,Silver
+TXN-1777,2024-11-17,Watch,14k Gold,Sapphire,3.64,Handmade,Online,Male,15,10557.0,Silver
+TXN-1778,2024-05-04,Bracelet,Rose Gold,None,3.63,Custom-ordered,Chicago,Male,0,4956.0,None
+TXN-1779,2024-02-22,Earrings,18k Gold,Sapphire,3.24,Machine-made,New York,Male,0,10020.0,Silver
+TXN-1780,2024-12-22,Watch,Sterling Silver,Diamond,3.5,Machine-made,Miami,Non-binary,5,21375.0,Silver
+TXN-1781,2024-06-03,Ring,Platinum,Emerald,2.76,Machine-made,Miami,Non-binary,0,12092.0,None
+TXN-1782,2024-12-16,Ring,Sterling Silver,Sapphire,1.33,Handmade,Online,Male,15,3816.5,Silver
+TXN-1783,2024-11-03,Bracelet,Rose Gold,Diamond,1.79,Custom-ordered,Online,Non-binary,0,11340.0,Gold
+TXN-1784,2024-03-02,Necklace,Sterling Silver,Sapphire,0.99,Custom-ordered,Miami,Male,20,3016.0,Silver
+TXN-1785,2024-10-16,Earrings,Platinum,Diamond,4.55,Machine-made,Chicago,Non-binary,15,23460.0,Gold
+TXN-1786,2024-01-22,Earrings,Rose Gold,Emerald,2.96,Machine-made,New York,Male,10,11458.8,Gold
+TXN-1787,2024-06-26,Bracelet,Rose Gold,Ruby,2.06,Machine-made,Miami,Non-binary,0,8016.0,None
+TXN-1788,2024-09-29,Earrings,Platinum,Emerald,2.36,Machine-made,Online,Non-binary,5,9701.4,None
+TXN-1789,2024-08-07,Ring,Sterling Silver,Ruby,4.74,Handmade,New York,Female,20,14051.2,Silver
+TXN-1790,2024-12-04,Bracelet,Platinum,Ruby,0.85,Handmade,Chicago,Female,0,3660.0,Silver
+TXN-1791,2024-07-08,Ring,14k Gold,None,2.97,Machine-made,Miami,Female,5,3860.8,Gold
+TXN-1792,2024-02-05,Watch,18k Gold,Sapphire,2.58,Handmade,Online,Female,5,8778.0,None
+TXN-1793,2024-09-16,Watch,Platinum,None,3.1,Machine-made,Miami,Non-binary,5,4959.0,None
+TXN-1794,2024-11-27,Necklace,Rose Gold,Diamond,0.19,Machine-made,Chicago,Non-binary,0,1940.0,Silver
+TXN-1795,2024-06-23,Earrings,14k Gold,Diamond,4.37,Machine-made,Online,Female,0,26520.0,Gold
+TXN-1796,2024-01-07,Watch,18k Gold,Diamond,4.67,Handmade,New York,Male,5,28044.0,Gold
+TXN-1797,2024-08-03,Earrings,Platinum,None,2.87,Machine-made,Miami,Male,0,3744.0,None
+TXN-1798,2024-09-07,Ring,18k Gold,Emerald,3.51,Machine-made,New York,Male,0,15242.0,Silver
+TXN-1799,2024-02-24,Bracelet,Sterling Silver,None,4.62,Custom-ordered,Los Angeles,Male,10,5529.6,Silver
+TXN-1800,2024-08-09,Watch,Rose Gold,None,3.57,Custom-ordered,Chicago,Male,0,5784.0,Silver
+TXN-1801,2024-07-04,Bracelet,Platinum,Emerald,0.85,Handmade,Miami,Male,10,3753.0,Silver
+TXN-1802,2024-11-21,Watch,Rose Gold,Emerald,2.92,Custom-ordered,Online,Female,0,13764.0,None
+TXN-1803,2024-08-23,Earrings,14k Gold,Emerald,3.07,Handmade,Chicago,Non-binary,0,13194.0,None
+TXN-1804,2024-12-28,Watch,14k Gold,Sapphire,2.18,Machine-made,Los Angeles,Female,0,8040.0,Silver
+TXN-1805,2024-03-19,Watch,18k Gold,None,3.71,Custom-ordered,Online,Non-binary,15,5059.2,Silver
+TXN-1806,2024-08-10,Ring,14k Gold,Sapphire,4.68,Handmade,Chicago,Non-binary,20,11632.0,None
+TXN-1807,2024-03-31,Necklace,14k Gold,Ruby,4.64,Machine-made,Chicago,Female,5,16628.8,Gold
+TXN-1808,2024-09-24,Ring,Platinum,Ruby,2.31,Custom-ordered,Miami,Female,15,7493.6,None
+TXN-1809,2024-11-29,Bracelet,Rose Gold,None,0.65,Custom-ordered,Los Angeles,Non-binary,10,1242.0,Silver
+TXN-1810,2024-05-18,Earrings,18k Gold,Diamond,4.93,Handmade,Miami,Non-binary,0,29880.0,Silver
+TXN-1811,2024-11-11,Earrings,14k Gold,Emerald,4.21,Machine-made,New York,Male,15,15284.7,Gold
+TXN-1812,2024-10-02,Watch,Rose Gold,Sapphire,0.71,Custom-ordered,Online,Male,5,3448.5,None
+TXN-1813,2024-09-04,Earrings,Sterling Silver,Ruby,4.61,Machine-made,Los Angeles,Female,20,13516.8,Silver
+TXN-1814,2024-08-26,Necklace,Platinum,None,4.36,Machine-made,Chicago,Female,15,5127.2,Silver
+TXN-1815,2024-08-11,Necklace,14k Gold,Diamond,2.64,Custom-ordered,Chicago,Non-binary,5,15808.0,None
+TXN-1816,2024-10-30,Watch,14k Gold,None,3.0,Machine-made,New York,Female,15,4335.0,Gold
+TXN-1817,2024-05-17,Watch,14k Gold,Diamond,2.06,Handmade,Chicago,Female,5,13167.0,Silver
+TXN-1818,2024-06-14,Bracelet,Rose Gold,None,0.37,Custom-ordered,Online,Female,15,887.4,Gold
+TXN-1819,2024-05-05,Watch,Platinum,Emerald,1.74,Handmade,Miami,Male,0,8808.0,Gold
+TXN-1820,2024-02-14,Ring,Platinum,Emerald,4.03,Custom-ordered,Los Angeles,Non-binary,0,17426.0,None
+TXN-1821,2024-05-22,Ring,Rose Gold,Diamond,0.12,Handmade,Online,Non-binary,0,1220.0,Silver
+TXN-1822,2024-08-18,Ring,18k Gold,None,1.73,Machine-made,New York,Non-binary,5,2447.2,None
+TXN-1823,2024-05-04,Necklace,Platinum,Emerald,2.05,Machine-made,Online,Non-binary,10,8469.0,Silver
+TXN-1824,2024-08-25,Earrings,Rose Gold,None,2.73,Handmade,New York,Male,0,3576.0,Silver
+TXN-1825,2024-10-18,Bracelet,Rose Gold,None,4.61,Machine-made,Online,Male,5,5825.4,None
+TXN-1826,2024-11-08,Watch,14k Gold,Emerald,1.8,Handmade,Chicago,Male,20,7248.0,None
+TXN-1827,2024-12-08,Bracelet,Rose Gold,Ruby,1.8,Custom-ordered,Chicago,Non-binary,20,5664.0,None
+TXN-1828,2024-07-13,Necklace,14k Gold,Ruby,3.71,Custom-ordered,New York,Non-binary,15,12032.6,Silver
+TXN-1829,2024-06-21,Watch,Sterling Silver,None,2.32,Machine-made,Online,Male,15,3641.4,Silver
+TXN-1830,2024-01-15,Watch,Rose Gold,Ruby,1.2,Machine-made,Online,Female,15,4947.0,Gold
+TXN-1831,2024-09-10,Necklace,Platinum,Sapphire,2.32,Custom-ordered,Miami,Female,10,6984.0,Gold
+TXN-1832,2024-06-15,Earrings,14k Gold,Emerald,0.79,Machine-made,Miami,Male,10,3256.2,Gold
+TXN-1833,2024-04-03,Watch,Sterling Silver,Ruby,0.96,Custom-ordered,Los Angeles,Male,15,4212.6,Silver
+TXN-1834,2024-09-06,Earrings,18k Gold,Ruby,2.54,Custom-ordered,Chicago,Non-binary,0,9444.0,Silver
+TXN-1835,2024-04-18,Necklace,18k Gold,None,2.15,Handmade,New York,Male,5,3211.0,Gold
+TXN-1836,2024-06-30,Bracelet,18k Gold,Diamond,4.58,Handmade,Chicago,Male,0,28080.0,Silver
+TXN-1837,2024-05-12,Watch,14k Gold,Ruby,1.88,Custom-ordered,Online,Female,20,6614.4,Gold
+TXN-1838,2024-06-23,Earrings,Rose Gold,Diamond,2.94,Custom-ordered,Chicago,Male,15,15249.0,Gold
+TXN-1839,2024-05-23,Watch,14k Gold,Emerald,3.2,Handmade,Miami,Non-binary,20,11952.0,Gold
+TXN-1840,2024-11-01,Earrings,18k Gold,Diamond,0.16,Custom-ordered,Online,Female,0,1260.0,None
+TXN-1841,2024-12-25,Watch,Rose Gold,Ruby,3.35,Custom-ordered,Chicago,Non-binary,20,10848.0,Silver
+TXN-1842,2024-05-21,Watch,Sterling Silver,Sapphire,0.97,Custom-ordered,Los Angeles,Non-binary,0,4410.0,Silver
+TXN-1843,2024-10-11,Watch,18k Gold,Sapphire,4.81,Machine-made,Miami,Female,0,15930.0,Gold
+TXN-1844,2024-01-06,Bracelet,Platinum,Emerald,0.83,Handmade,Miami,Non-binary,10,3677.4,Silver
+TXN-1845,2024-09-21,Watch,Rose Gold,Ruby,2.13,Custom-ordered,Chicago,Non-binary,15,7792.8,Gold
+TXN-1846,2024-04-07,Earrings,14k Gold,Emerald,0.52,Custom-ordered,Online,Female,20,1987.2,Gold
+TXN-1847,2024-02-13,Bracelet,14k Gold,None,4.98,Machine-made,Online,Non-binary,5,6247.2,Silver
+TXN-1848,2024-05-03,Ring,Platinum,None,2.56,Machine-made,Miami,Non-binary,0,3572.0,None
+TXN-1849,2024-07-27,Earrings,14k Gold,Diamond,3.02,Custom-ordered,Online,Female,20,14736.0,Gold
+TXN-1850,2024-09-07,Earrings,Platinum,Emerald,0.43,Handmade,Los Angeles,Non-binary,20,1684.8,None
+TXN-1851,2024-10-11,Ring,18k Gold,Sapphire,3.77,Machine-made,New York,Female,5,11219.5,Silver
+TXN-1852,2024-05-03,Bracelet,18k Gold,Emerald,1.13,Handmade,Online,Female,20,4276.8,Gold
+TXN-1853,2024-12-19,Watch,14k Gold,Diamond,4.5,Machine-made,Los Angeles,Female,0,28500.0,Silver
+TXN-1854,2024-08-31,Earrings,Rose Gold,Ruby,1.11,Machine-made,Online,Male,20,3436.8,None
+TXN-1855,2024-11-26,Ring,14k Gold,Emerald,1.03,Handmade,Miami,Male,15,4102.1,Silver
+TXN-1856,2024-12-30,Watch,18k Gold,Diamond,0.28,Custom-ordered,Los Angeles,Female,10,2862.0,Gold
+TXN-1857,2024-09-08,Bracelet,Rose Gold,None,2.41,Handmade,Miami,Male,20,2793.6,None
+TXN-1858,2024-08-17,Earrings,Platinum,Sapphire,2.87,Custom-ordered,Chicago,Female,10,8019.0,Gold
+TXN-1859,2024-01-09,Watch,18k Gold,Ruby,0.42,Custom-ordered,Online,Male,0,3012.0,Silver
+TXN-1860,2024-02-17,Watch,Platinum,Emerald,3.9,Machine-made,Online,Male,10,16092.0,Silver
+TXN-1861,2024-05-30,Necklace,Sterling Silver,Emerald,2.32,Machine-made,Miami,Non-binary,5,10016.8,None
+TXN-1862,2024-04-23,Ring,Rose Gold,Sapphire,2.67,Machine-made,Online,Male,10,7659.0,Gold
+TXN-1863,2024-07-26,Watch,18k Gold,None,2.26,Custom-ordered,New York,Non-binary,15,3580.2,None
+TXN-1864,2024-12-20,Bracelet,Platinum,Emerald,2.06,Custom-ordered,Online,Male,5,8789.4,Gold
+TXN-1865,2024-05-04,Necklace,Platinum,Sapphire,2.84,Handmade,Los Angeles,Female,5,8854.0,Gold
+TXN-1866,2024-06-05,Watch,Platinum,Sapphire,0.86,Handmade,Chicago,Non-binary,10,3672.0,None
+TXN-1867,2024-12-05,Watch,14k Gold,Ruby,0.99,Handmade,Miami,Male,15,4304.4,Silver
+TXN-1868,2024-10-24,Bracelet,14k Gold,Sapphire,4.32,Handmade,Los Angeles,Male,20,10848.0,None
+TXN-1869,2024-07-07,Necklace,Sterling Silver,Sapphire,4.74,Custom-ordered,Los Angeles,Female,0,15020.0,None
+TXN-1870,2024-08-30,Necklace,Sterling Silver,Sapphire,1.93,Custom-ordered,Los Angeles,Non-binary,5,6260.5,None
+TXN-1871,2024-10-10,Ring,Platinum,Emerald,1.43,Handmade,Chicago,Female,20,5204.8,Gold
+TXN-1872,2024-09-28,Watch,14k Gold,Sapphire,3.26,Handmade,Miami,Non-binary,0,11280.0,None
+TXN-1873,2024-06-25,Ring,Rose Gold,Sapphire,2.1,Custom-ordered,Miami,Female,5,6460.0,None
+TXN-1874,2024-08-05,Necklace,Rose Gold,Sapphire,0.22,Handmade,Chicago,Male,10,1314.0,Silver
+TXN-1875,2024-10-08,Ring,Platinum,Sapphire,0.87,Machine-made,New York,Female,5,2954.5,None
+TXN-1876,2024-06-18,Bracelet,14k Gold,None,3.61,Custom-ordered,Los Angeles,Male,0,4932.0,Silver
+TXN-1877,2024-06-29,Earrings,Rose Gold,Emerald,3.33,Machine-made,Miami,Male,20,11428.8,Silver
+TXN-1878,2024-12-25,Bracelet,14k Gold,Sapphire,0.23,Machine-made,Chicago,Female,0,1290.0,Silver
+TXN-1879,2024-08-20,Necklace,Sterling Silver,Diamond,1.19,Custom-ordered,Chicago,Male,0,7940.0,Gold
+TXN-1880,2024-05-18,Bracelet,Platinum,Diamond,1.23,Custom-ordered,Los Angeles,Male,20,6384.0,Gold
+TXN-1881,2024-06-05,Necklace,Platinum,Diamond,3.39,Machine-made,Chicago,Female,0,21140.0,Gold
+TXN-1882,2024-05-08,Bracelet,14k Gold,Ruby,0.2,Handmade,Online,Male,0,1320.0,Silver
+TXN-1883,2024-04-28,Watch,14k Gold,None,0.61,Handmade,Los Angeles,Non-binary,0,2232.0,Silver
+TXN-1884,2024-03-02,Watch,18k Gold,Diamond,4.02,Custom-ordered,Miami,Male,15,21777.0,Gold
+TXN-1885,2024-04-08,Bracelet,Rose Gold,None,0.97,Machine-made,Los Angeles,Male,0,1764.0,Silver
+TXN-1886,2024-06-10,Ring,Sterling Silver,Diamond,3.3,Machine-made,New York,Female,0,20300.0,Silver
+TXN-1887,2024-03-02,Necklace,Rose Gold,Ruby,1.27,Custom-ordered,Los Angeles,Female,20,4297.6,Gold
+TXN-1888,2024-10-01,Watch,18k Gold,Emerald,0.59,Custom-ordered,Los Angeles,Male,5,3779.1,Gold
+TXN-1889,2024-12-19,Necklace,14k Gold,None,1.29,Machine-made,New York,Non-binary,15,1995.8,Silver
+TXN-1890,2024-04-04,Watch,Rose Gold,Emerald,3.64,Machine-made,Los Angeles,Non-binary,10,15109.2,Gold
+TXN-1891,2024-04-08,Earrings,Platinum,Ruby,4.29,Custom-ordered,Chicago,Female,0,15744.0,None
+TXN-1892,2024-04-20,Bracelet,Rose Gold,None,4.17,Machine-made,Miami,Male,10,5043.6,Silver
+TXN-1893,2024-09-04,Watch,14k Gold,Emerald,2.05,Handmade,Miami,Male,20,8088.0,None
+TXN-1894,2024-05-21,Bracelet,Rose Gold,Ruby,3.37,Custom-ordered,Online,Male,15,10822.2,Silver
+TXN-1895,2024-10-28,Earrings,18k Gold,Sapphire,1.1,Handmade,Miami,Male,20,2880.0,Gold
+TXN-1896,2024-09-25,Necklace,Sterling Silver,None,1.54,Custom-ordered,Miami,Female,0,2648.0,None
+TXN-1897,2024-11-01,Bracelet,14k Gold,Emerald,4.49,Custom-ordered,New York,Male,10,17512.2,Gold
+TXN-1898,2024-05-24,Watch,Platinum,Ruby,0.16,Machine-made,Los Angeles,Male,10,1868.4,Silver
+TXN-1899,2024-02-21,Earrings,18k Gold,Sapphire,0.52,Handmade,Los Angeles,Female,15,1581.0,Gold
+TXN-1900,2024-04-09,Watch,14k Gold,None,1.12,Machine-made,Chicago,Non-binary,20,2275.2,None
+TXN-1901,2024-05-31,Earrings,Platinum,Sapphire,0.23,Handmade,Los Angeles,Male,20,792.0,None
+TXN-1902,2024-04-26,Earrings,Platinum,Diamond,0.99,Machine-made,New York,Female,15,5304.0,Gold
+TXN-1903,2024-07-03,Watch,14k Gold,None,2.96,Custom-ordered,Chicago,Non-binary,20,4041.6,Silver
+TXN-1904,2024-04-01,Bracelet,18k Gold,Ruby,2.16,Handmade,Chicago,Male,0,8376.0,Silver
+TXN-1905,2024-06-03,Necklace,Platinum,Ruby,4.47,Handmade,Online,Male,10,15202.8,Gold
+TXN-1906,2024-01-08,Necklace,Sterling Silver,None,4.11,Custom-ordered,Los Angeles,Male,0,5732.0,Silver
+TXN-1907,2024-12-28,Earrings,18k Gold,Diamond,1.77,Custom-ordered,New York,Male,15,9282.0,Gold
+TXN-1908,2024-09-30,Watch,Platinum,None,1.37,Machine-made,Miami,Male,0,3144.0,None
+TXN-1909,2024-03-05,Earrings,14k Gold,Emerald,1.96,Handmade,New York,Female,20,6825.6,None
+TXN-1910,2024-05-20,Necklace,14k Gold,Ruby,2.99,Machine-made,New York,Male,0,11564.0,Gold
+TXN-1911,2024-01-24,Earrings,18k Gold,Sapphire,1.41,Handmade,New York,Male,20,3624.0,Silver
+TXN-1912,2024-01-28,Earrings,Platinum,Ruby,3.16,Handmade,Chicago,Non-binary,10,10508.4,None
+TXN-1913,2024-10-10,Necklace,Platinum,Diamond,2.11,Machine-made,Online,Male,20,10768.0,Gold
+TXN-1914,2024-05-29,Bracelet,18k Gold,None,2.81,Custom-ordered,Chicago,Female,15,3376.2,Gold
+TXN-1915,2024-12-23,Earrings,18k Gold,Ruby,2.24,Custom-ordered,New York,Non-binary,20,6691.2,Silver
+TXN-1916,2024-03-05,Bracelet,18k Gold,Emerald,1.54,Machine-made,Miami,Male,5,6714.6,Gold
+TXN-1917,2024-11-22,Earrings,Sterling Silver,Diamond,4.75,Custom-ordered,Chicago,Female,0,28800.0,Silver
+TXN-1918,2024-09-08,Watch,Sterling Silver,Diamond,3.84,Machine-made,New York,Male,20,19632.0,None
+TXN-1919,2024-02-22,Earrings,Sterling Silver,Sapphire,0.79,Custom-ordered,Miami,Female,20,2136.0,Silver
+TXN-1920,2024-01-07,Earrings,14k Gold,Ruby,4.36,Machine-made,Los Angeles,Female,15,13596.6,Silver
+TXN-1921,2024-10-20,Ring,Sterling Silver,None,2.49,Machine-made,Los Angeles,Male,20,2790.4,Silver
+TXN-1922,2024-05-25,Watch,Sterling Silver,Diamond,4.48,Machine-made,New York,Female,15,24123.0,Silver
+TXN-1923,2024-08-28,Watch,Sterling Silver,Emerald,4.02,Machine-made,Online,Female,0,18384.0,Silver
+TXN-1924,2024-09-02,Bracelet,Platinum,Emerald,2.18,Custom-ordered,Online,Non-binary,15,8292.6,Gold
+TXN-1925,2024-08-13,Bracelet,Rose Gold,None,0.21,Handmade,New York,Male,10,766.8,None
+TXN-1926,2024-06-23,Earrings,Sterling Silver,Emerald,1.42,Custom-ordered,Online,Non-binary,0,6264.0,Silver
+TXN-1927,2024-04-04,Necklace,18k Gold,Sapphire,2.75,Handmade,Online,Non-binary,20,7240.0,Silver
+TXN-1928,2024-01-27,Earrings,Sterling Silver,None,3.2,Machine-made,Online,Female,15,3519.0,None
+TXN-1929,2024-05-09,Ring,Rose Gold,Emerald,1.36,Handmade,Chicago,Non-binary,0,6212.0,Gold
+TXN-1930,2024-09-01,Earrings,14k Gold,Sapphire,0.78,Handmade,Miami,Male,0,2640.0,Silver
+TXN-1931,2024-02-28,Ring,14k Gold,Emerald,4.19,Custom-ordered,New York,Male,0,18098.0,Silver
+TXN-1932,2024-02-03,Earrings,Sterling Silver,Ruby,4.92,Machine-made,Los Angeles,Male,5,17111.4,None
+TXN-1933,2024-07-24,Bracelet,18k Gold,None,2.68,Machine-made,Online,Male,0,3816.0,Silver
+TXN-1934,2024-09-08,Earrings,18k Gold,Emerald,0.94,Machine-made,New York,Male,15,3610.8,Silver
+TXN-1935,2024-02-07,Bracelet,Platinum,Emerald,1.43,Handmade,Chicago,Male,5,6275.7,None
+TXN-1936,2024-10-22,Necklace,18k Gold,Sapphire,0.19,Machine-made,Chicago,Non-binary,0,1370.0,Gold
+TXN-1937,2024-11-18,Necklace,Platinum,Ruby,4.58,Custom-ordered,Online,Female,10,15559.2,Silver
+TXN-1938,2024-12-17,Watch,Platinum,Ruby,0.68,Handmade,Miami,Non-binary,10,3553.2,None
+TXN-1939,2024-01-28,Earrings,18k Gold,Sapphire,2.92,Handmade,Los Angeles,Female,10,8154.0,Gold
+TXN-1940,2024-03-18,Watch,18k Gold,Ruby,1.44,Handmade,Miami,Female,0,6684.0,Gold
+TXN-1941,2024-03-17,Earrings,Platinum,Emerald,2.82,Handmade,Los Angeles,Non-binary,5,11536.8,Gold
+TXN-1942,2024-10-15,Necklace,14k Gold,Emerald,3.29,Custom-ordered,Los Angeles,Female,0,14618.0,Gold
+TXN-1943,2024-06-04,Ring,Sterling Silver,Ruby,4.17,Handmade,New York,Non-binary,5,14736.4,Gold
+TXN-1944,2024-02-13,Watch,14k Gold,Emerald,1.11,Handmade,Los Angeles,Male,20,4929.6,Gold
+TXN-1945,2024-05-07,Watch,18k Gold,Ruby,0.15,Custom-ordered,Los Angeles,Male,0,2040.0,Gold
+TXN-1946,2024-03-01,Necklace,Rose Gold,Sapphire,0.77,Machine-made,Chicago,Non-binary,15,2643.5,Silver
+TXN-1947,2024-10-12,Necklace,18k Gold,None,4.51,Custom-ordered,Miami,Non-binary,0,6212.0,None
+TXN-1948,2024-08-01,Ring,Platinum,Sapphire,4.38,Machine-made,Miami,Male,5,12958.0,None
+TXN-1949,2024-11-06,Watch,Rose Gold,None,3.03,Handmade,Chicago,Non-binary,5,4879.2,Silver
+TXN-1950,2024-11-01,Necklace,Rose Gold,Sapphire,3.04,Handmade,Online,Female,10,8928.0,Gold
+TXN-1951,2024-11-12,Necklace,Sterling Silver,Diamond,3.36,Handmade,New York,Male,5,19912.0,Gold
+TXN-1952,2024-04-25,Ring,18k Gold,Emerald,0.96,Custom-ordered,Miami,Female,5,4305.4,Gold
+TXN-1953,2024-09-24,Ring,Sterling Silver,Sapphire,4.58,Machine-made,Online,Male,0,14240.0,Gold
+TXN-1954,2024-07-13,Bracelet,14k Gold,None,2.15,Machine-made,Chicago,Male,0,3180.0,None
+TXN-1955,2024-08-18,Earrings,Rose Gold,Ruby,1.98,Custom-ordered,New York,Non-binary,20,5942.4,Silver
+TXN-1956,2024-08-14,Bracelet,Sterling Silver,Ruby,2.64,Custom-ordered,Chicago,Female,20,8083.2,None
+TXN-1957,2024-06-01,Ring,14k Gold,Sapphire,0.33,Machine-made,Online,Male,15,1266.5,Gold
+TXN-1958,2024-10-28,Necklace,18k Gold,Sapphire,0.91,Custom-ordered,Miami,Non-binary,10,3177.0,None
+TXN-1959,2024-08-07,Ring,18k Gold,Sapphire,3.72,Handmade,Miami,Non-binary,0,11660.0,Gold
+TXN-1960,2024-06-05,Watch,Platinum,Ruby,0.51,Machine-made,Los Angeles,Female,5,3169.2,Silver
+TXN-1961,2024-10-18,Necklace,14k Gold,Diamond,3.06,Custom-ordered,Chicago,Male,20,15328.0,Gold
+TXN-1962,2024-11-13,Bracelet,14k Gold,Sapphire,1.3,Machine-made,Los Angeles,Non-binary,15,3825.0,Gold
+TXN-1963,2024-01-31,Bracelet,Sterling Silver,Ruby,2.01,Custom-ordered,Chicago,Male,0,7836.0,Gold
+TXN-1964,2024-11-08,Bracelet,Rose Gold,Ruby,1.51,Machine-made,Miami,Female,10,5432.4,Silver
+TXN-1965,2024-02-20,Necklace,Rose Gold,Sapphire,1.84,Machine-made,Chicago,Non-binary,15,5372.0,Gold
+TXN-1966,2024-04-16,Earrings,Platinum,None,3.62,Machine-made,Chicago,Non-binary,10,4179.6,Silver
+TXN-1967,2024-11-16,Earrings,Platinum,None,1.56,Handmade,New York,Male,0,2172.0,Silver
+TXN-1968,2024-04-18,Earrings,Platinum,Emerald,2.88,Handmade,Online,Male,5,11776.2,None
+TXN-1969,2024-05-15,Ring,14k Gold,Ruby,2.43,Machine-made,New York,Non-binary,0,9248.0,None
+TXN-1970,2024-12-04,Ring,18k Gold,Emerald,3.35,Custom-ordered,New York,Female,15,12384.5,Silver
+TXN-1971,2024-02-11,Watch,18k Gold,Emerald,4.69,Handmade,Los Angeles,Non-binary,10,19078.2,Silver
+TXN-1972,2024-03-21,Necklace,Sterling Silver,None,3.69,Custom-ordered,Chicago,Non-binary,5,4966.6,None
+TXN-1973,2024-05-02,Watch,Rose Gold,None,1.15,Machine-made,Online,Female,5,2736.0,Gold
+TXN-1974,2024-03-29,Ring,Rose Gold,Diamond,0.25,Custom-ordered,Miami,Female,5,1900.0,Gold
+TXN-1975,2024-10-09,Necklace,Sterling Silver,Ruby,1.39,Handmade,Chicago,Non-binary,0,5804.0,None
+TXN-1976,2024-02-08,Bracelet,14k Gold,Diamond,3.02,Custom-ordered,Chicago,Female,0,18720.0,Silver
+TXN-1977,2024-03-21,Necklace,18k Gold,Sapphire,0.35,Custom-ordered,New York,Male,5,1757.5,Gold
+TXN-1978,2024-01-02,Ring,Platinum,Diamond,2.53,Machine-made,Online,Female,20,12544.0,Gold
+TXN-1979,2024-07-28,Bracelet,18k Gold,Sapphire,3.02,Machine-made,Los Angeles,Non-binary,0,9660.0,Silver
+TXN-1980,2024-08-18,Bracelet,Sterling Silver,Emerald,1.74,Custom-ordered,Miami,Female,10,7117.2,Gold
+TXN-1981,2024-12-18,Necklace,18k Gold,Ruby,3.88,Custom-ordered,Miami,Non-binary,5,14029.6,None
+TXN-1982,2024-10-31,Earrings,Platinum,Diamond,0.62,Machine-made,New York,Non-binary,0,4020.0,Silver
+TXN-1983,2024-08-28,Ring,Rose Gold,Ruby,0.47,Handmade,Miami,Female,0,2192.0,None
+TXN-1984,2024-05-29,Ring,Sterling Silver,Emerald,3.67,Handmade,Chicago,Non-binary,10,14322.6,Silver
+TXN-1985,2024-01-17,Earrings,14k Gold,Emerald,2.53,Custom-ordered,Chicago,Female,10,9833.4,None
+TXN-1986,2024-04-28,Watch,18k Gold,Emerald,3.47,Machine-made,New York,Female,0,16074.0,Gold
+TXN-1987,2024-05-27,Watch,18k Gold,Emerald,2.23,Custom-ordered,Los Angeles,Female,0,10866.0,None
+TXN-1988,2024-12-27,Ring,14k Gold,None,1.31,Machine-made,Chicago,Non-binary,15,1761.2,None
+TXN-1989,2024-05-24,Earrings,14k Gold,None,4.11,Handmade,Los Angeles,Female,15,4447.2,Gold
+TXN-1990,2024-12-25,Earrings,Platinum,Emerald,4.02,Custom-ordered,Los Angeles,Non-binary,0,17184.0,None
+TXN-1991,2024-08-20,Bracelet,18k Gold,Emerald,3.5,Machine-made,Miami,Non-binary,10,13770.0,Silver
+TXN-1992,2024-02-06,Watch,Sterling Silver,Diamond,1.43,Custom-ordered,Chicago,Non-binary,0,10080.0,None
+TXN-1993,2024-12-17,Watch,18k Gold,Ruby,2.99,Handmade,Miami,Male,10,11037.6,Silver
+TXN-1994,2024-04-29,Bracelet,Platinum,Diamond,1.87,Handmade,New York,Male,0,11820.0,Silver
+TXN-1995,2024-05-15,Necklace,Sterling Silver,Emerald,0.55,Custom-ordered,Chicago,Male,0,3110.0,Silver
+TXN-1996,2024-11-16,Watch,Sterling Silver,None,4.59,Custom-ordered,New York,Male,20,5606.4,None
+TXN-1997,2024-10-28,Bracelet,Sterling Silver,Sapphire,0.77,Custom-ordered,Miami,Female,5,2764.5,Silver
+TXN-1998,2024-12-04,Earrings,Platinum,None,4.76,Machine-made,Miami,Male,0,6012.0,Gold
+TXN-1999,2024-04-11,Necklace,18k Gold,None,2.29,Machine-made,Miami,Female,10,3193.2,Gold
+TXN-2000,2024-08-05,Ring,Rose Gold,None,1.01,Custom-ordered,Chicago,Male,10,1540.8,Silver
+TXN-2001,2024-02-28,Earrings,Sterling Silver,Sapphire,2.76,Handmade,Miami,Female,5,8151.0,Silver
+TXN-2002,2024-10-05,Necklace,14k Gold,Emerald,4.38,Custom-ordered,New York,Female,5,18236.2,None
+TXN-2003,2024-04-25,Bracelet,Platinum,Emerald,3.69,Custom-ordered,Los Angeles,Female,5,15293.1,Gold
+TXN-2004,2024-11-27,Earrings,Sterling Silver,Emerald,4.05,Handmade,Chicago,Non-binary,10,15579.0,Silver
+TXN-2005,2024-03-17,Necklace,Platinum,None,3.33,Handmade,Online,Male,0,4796.0,None
+TXN-2006,2024-05-16,Ring,14k Gold,Ruby,3.49,Machine-made,New York,Female,15,11104.4,Gold
+TXN-2007,2024-03-13,Earrings,Sterling Silver,Ruby,4.26,Custom-ordered,Chicago,Female,5,14854.2,None
+TXN-2008,2024-02-06,Earrings,18k Gold,Diamond,1.32,Custom-ordered,Miami,Non-binary,0,8220.0,None
+TXN-2009,2024-01-31,Watch,Platinum,Ruby,2.5,Custom-ordered,Online,Male,10,9450.0,None
+TXN-2010,2024-03-25,Necklace,Sterling Silver,None,1.18,Custom-ordered,Online,Male,20,1772.8,Gold
+TXN-2011,2024-06-06,Necklace,Sterling Silver,Emerald,4.94,Handmade,Chicago,Male,10,19393.2,None
+TXN-2012,2024-10-31,Watch,Platinum,Ruby,4.73,Custom-ordered,Miami,Female,0,18528.0,Gold
+TXN-2013,2024-10-18,Bracelet,14k Gold,Sapphire,0.29,Custom-ordered,New York,Female,0,1470.0,Gold
+TXN-2014,2024-05-27,Bracelet,Platinum,Sapphire,3.56,Custom-ordered,New York,Non-binary,5,10716.0,Silver
+TXN-2015,2024-08-12,Watch,Rose Gold,Emerald,4.63,Custom-ordered,Los Angeles,Female,20,16756.8,Gold
+TXN-2016,2024-03-04,Earrings,18k Gold,Ruby,0.98,Machine-made,Miami,Male,10,3445.2,Gold
+TXN-2017,2024-08-27,Ring,14k Gold,None,2.88,Custom-ordered,Los Angeles,Non-binary,0,3956.0,Gold
+TXN-2018,2024-12-18,Bracelet,18k Gold,None,4.59,Handmade,New York,Male,5,5802.6,None
+TXN-2019,2024-06-04,Ring,18k Gold,Ruby,0.27,Machine-made,Miami,Female,20,1177.6,Gold
+TXN-2020,2024-12-24,Necklace,Platinum,Diamond,3.52,Custom-ordered,Los Angeles,Non-binary,0,21920.0,Silver
+TXN-2021,2024-07-25,Necklace,Rose Gold,Diamond,1.56,Handmade,Chicago,Non-binary,0,10160.0,Silver
+TXN-2022,2024-05-19,Bracelet,Sterling Silver,Sapphire,4.63,Machine-made,Chicago,Female,0,14490.0,Gold
+TXN-2023,2024-09-13,Earrings,Rose Gold,Emerald,4.86,Machine-made,Online,Female,5,19676.4,Silver
+TXN-2024,2024-10-03,Necklace,14k Gold,Sapphire,4.73,Custom-ordered,New York,Female,0,14990.0,Gold
+TXN-2025,2024-09-09,Ring,Rose Gold,Emerald,2.42,Machine-made,New York,Female,0,10664.0,Silver
+TXN-2026,2024-08-12,Earrings,18k Gold,Emerald,4.32,Custom-ordered,Los Angeles,Female,10,16599.6,Gold
+TXN-2027,2024-02-11,Bracelet,Sterling Silver,Emerald,4.24,Custom-ordered,Los Angeles,Female,10,16567.2,None
+TXN-2028,2024-11-02,Necklace,Rose Gold,Emerald,1.66,Machine-made,Online,Female,20,6217.6,None
+TXN-2029,2024-01-21,Bracelet,Sterling Silver,None,4.16,Machine-made,Los Angeles,Female,5,5312.4,None
+TXN-2030,2024-08-09,Earrings,Rose Gold,Ruby,0.28,Machine-made,Online,Female,0,1308.0,Silver
+TXN-2031,2024-06-14,Earrings,Sterling Silver,Emerald,3.02,Machine-made,Miami,Female,0,12984.0,Silver
+TXN-2032,2024-11-05,Earrings,Rose Gold,Ruby,1.23,Machine-made,Chicago,Female,20,3782.4,None
+TXN-2033,2024-05-08,Watch,14k Gold,Emerald,0.69,Handmade,Miami,Male,0,4398.0,Silver
+TXN-2034,2024-01-14,Watch,Sterling Silver,None,0.48,Handmade,Miami,Male,10,1868.4,None
+TXN-2035,2024-02-16,Ring,Platinum,None,3.51,Custom-ordered,Los Angeles,Female,20,3769.6,Gold
+TXN-2036,2024-04-27,Earrings,18k Gold,Ruby,1.77,Custom-ordered,Chicago,Male,5,6338.4,None
+TXN-2037,2024-12-11,Earrings,Sterling Silver,Ruby,3.65,Custom-ordered,Los Angeles,Female,0,13440.0,Gold
+TXN-2038,2024-10-21,Necklace,18k Gold,Sapphire,0.42,Machine-made,Online,Non-binary,10,1854.0,Gold
+TXN-2039,2024-10-27,Ring,Rose Gold,Sapphire,1.64,Custom-ordered,Chicago,Male,10,4878.0,Gold
+TXN-2040,2024-01-11,Ring,Rose Gold,Diamond,2.74,Custom-ordered,Chicago,Female,15,14399.0,Silver
+TXN-2041,2024-12-10,Bracelet,Rose Gold,Sapphire,3.97,Machine-made,Los Angeles,Male,10,11259.0,Silver
+TXN-2042,2024-05-17,Earrings,Rose Gold,Sapphire,1.66,Handmade,New York,Female,20,4224.0,Silver
+TXN-2043,2024-10-22,Necklace,Rose Gold,Emerald,3.17,Custom-ordered,Miami,Non-binary,20,11291.2,None
+TXN-2044,2024-01-21,Bracelet,14k Gold,Diamond,4.44,Machine-made,Chicago,Non-binary,0,27240.0,None
+TXN-2045,2024-03-30,Watch,18k Gold,Sapphire,3.12,Custom-ordered,Los Angeles,Non-binary,5,10317.0,Gold
+TXN-2046,2024-08-28,Earrings,Sterling Silver,Sapphire,1.24,Handmade,Miami,Non-binary,10,3618.0,Silver
+TXN-2047,2024-09-22,Ring,14k Gold,Ruby,0.22,Custom-ordered,Miami,Male,15,1098.2,Gold
+TXN-2048,2024-11-29,Earrings,14k Gold,Diamond,4.36,Handmade,Online,Female,20,21168.0,Gold
+TXN-2049,2024-08-14,Earrings,14k Gold,Diamond,0.2,Custom-ordered,Los Angeles,Male,20,1200.0,Silver
+TXN-2050,2024-05-22,Watch,14k Gold,Diamond,4.39,Machine-made,New York,Male,10,25056.0,Silver
+TXN-2051,2024-04-02,Necklace,14k Gold,Ruby,2.69,Custom-ordered,New York,Male,0,10484.0,Gold
+TXN-2052,2024-10-26,Necklace,18k Gold,None,4.7,Custom-ordered,Online,Male,0,6440.0,None
+TXN-2053,2024-08-11,Necklace,Sterling Silver,Diamond,4.01,Handmade,Online,Female,0,24860.0,Silver
+TXN-2054,2024-11-21,Bracelet,18k Gold,Diamond,4.99,Machine-made,Los Angeles,Male,0,30540.0,None
+TXN-2055,2024-09-08,Necklace,Sterling Silver,Ruby,1.82,Machine-made,New York,Non-binary,0,7352.0,None
+TXN-2056,2024-02-16,Bracelet,14k Gold,None,3.86,Handmade,Miami,Male,0,5232.0,Gold
+TXN-2057,2024-08-28,Watch,14k Gold,Diamond,2.07,Handmade,Los Angeles,Female,5,13224.0,Gold
+TXN-2058,2024-06-27,Earrings,Rose Gold,Diamond,2.45,Custom-ordered,Chicago,Male,15,12750.0,Silver
+TXN-2059,2024-07-28,Bracelet,Platinum,Emerald,3.17,Handmade,Los Angeles,Non-binary,0,13914.0,Gold
+TXN-2060,2024-06-19,Watch,Platinum,None,4.38,Machine-made,New York,Female,20,5404.8,None
+TXN-2061,2024-06-13,Bracelet,18k Gold,Sapphire,4.92,Machine-made,Miami,Female,0,15360.0,Gold
+TXN-2062,2024-12-09,Watch,18k Gold,Diamond,3.86,Handmade,Online,Female,0,24660.0,Gold
+TXN-2063,2024-02-23,Necklace,Sterling Silver,Ruby,2.15,Custom-ordered,Miami,Non-binary,20,6832.0,Gold
+TXN-2064,2024-03-23,Necklace,Rose Gold,Emerald,2.16,Machine-made,Online,Non-binary,5,9378.4,Silver
+TXN-2065,2024-06-17,Watch,Sterling Silver,Sapphire,3.71,Machine-made,Chicago,Female,10,11367.0,Gold
+TXN-2066,2024-07-29,Ring,Rose Gold,Sapphire,1.27,Machine-made,Los Angeles,Male,15,3663.5,Silver
+TXN-2067,2024-12-21,Watch,Platinum,Emerald,0.64,Handmade,New York,Non-binary,20,3350.4,Gold
+TXN-2068,2024-09-10,Bracelet,Platinum,Ruby,1.84,Custom-ordered,Chicago,Non-binary,0,7224.0,Silver
+TXN-2069,2024-05-27,Watch,Rose Gold,Sapphire,1.51,Handmade,Los Angeles,Male,10,5427.0,None
+TXN-2070,2024-12-05,Earrings,Sterling Silver,Sapphire,1.55,Custom-ordered,Online,Non-binary,10,4455.0,None
+TXN-2071,2024-07-24,Ring,18k Gold,None,1.24,Handmade,New York,Non-binary,5,1888.6,Silver
+TXN-2072,2024-10-08,Watch,Rose Gold,Sapphire,0.31,Custom-ordered,New York,Non-binary,5,2308.5,Silver
+TXN-2073,2024-01-19,Ring,Rose Gold,Diamond,0.19,Custom-ordered,Online,Female,10,1476.0,Silver
+TXN-2074,2024-08-20,Ring,Rose Gold,Diamond,4.94,Handmade,Miami,Male,0,30140.0,Gold
+TXN-2075,2024-02-15,Watch,Sterling Silver,Emerald,2.2,Custom-ordered,Miami,Female,10,9666.0,None
+TXN-2076,2024-06-10,Watch,18k Gold,Emerald,1.98,Machine-made,Miami,Female,0,9816.0,Gold
+TXN-2077,2024-05-09,Necklace,Sterling Silver,Ruby,3.43,Machine-made,New York,Female,15,11175.8,Silver
+TXN-2078,2024-06-14,Watch,14k Gold,Ruby,1.17,Handmade,Los Angeles,Female,0,5712.0,Silver
+TXN-2079,2024-02-29,Watch,14k Gold,None,4.75,Machine-made,Los Angeles,Female,20,5760.0,Gold
+TXN-2080,2024-07-25,Necklace,Rose Gold,Emerald,3.95,Custom-ordered,Los Angeles,Non-binary,15,14781.5,Gold
+TXN-2081,2024-09-20,Necklace,Rose Gold,None,0.54,Handmade,Chicago,Non-binary,0,1448.0,Silver
+TXN-2082,2024-01-01,Earrings,Rose Gold,Ruby,2.15,Machine-made,Chicago,Male,0,8040.0,None
+TXN-2083,2024-12-02,Watch,18k Gold,Sapphire,4.41,Handmade,Miami,Female,5,13993.5,Silver
+TXN-2084,2024-10-04,Bracelet,18k Gold,None,4.73,Custom-ordered,Miami,Non-binary,0,6276.0,None
+TXN-2085,2024-08-24,Ring,Rose Gold,Sapphire,2.39,Handmade,Los Angeles,Non-binary,5,7286.5,Silver
+TXN-2086,2024-07-30,Necklace,18k Gold,None,3.11,Machine-made,Miami,Male,20,3625.6,Gold
+TXN-2087,2024-01-28,Watch,Platinum,None,0.92,Handmade,Los Angeles,Female,0,2604.0,Silver
+TXN-2088,2024-04-06,Bracelet,Rose Gold,Ruby,4.96,Handmade,Online,Male,20,14764.8,Silver
+TXN-2089,2024-09-22,Ring,Platinum,None,1.24,Custom-ordered,Los Angeles,Male,10,1789.2,Silver
+TXN-2090,2024-07-04,Watch,Sterling Silver,Ruby,4.72,Handmade,Chicago,Non-binary,0,18492.0,Gold
+TXN-2091,2024-11-14,Bracelet,Platinum,None,3.28,Machine-made,Los Angeles,Non-binary,10,4082.4,Gold
+TXN-2092,2024-09-12,Ring,Sterling Silver,None,3.08,Machine-made,Miami,Male,20,3356.8,None
+TXN-2093,2024-11-16,Bracelet,Sterling Silver,Emerald,2.61,Machine-made,Los Angeles,Female,0,11562.0,Silver
+TXN-2094,2024-08-14,Necklace,Rose Gold,Emerald,1.23,Handmade,Miami,Male,20,4772.8,None
+TXN-2095,2024-01-27,Watch,Rose Gold,Ruby,0.96,Custom-ordered,Los Angeles,Non-binary,20,3964.8,Silver
+TXN-2096,2024-04-14,Bracelet,Sterling Silver,None,1.18,Machine-made,New York,Non-binary,15,1713.6,Gold
+TXN-2097,2024-05-16,Bracelet,18k Gold,Sapphire,1.01,Custom-ordered,Chicago,Non-binary,15,3085.5,Silver
+TXN-2098,2024-10-08,Watch,14k Gold,Diamond,3.92,Custom-ordered,Chicago,Female,0,25020.0,Gold
+TXN-2099,2024-03-08,Ring,Platinum,Ruby,1.82,Handmade,Los Angeles,Non-binary,0,7052.0,Silver
+TXN-2100,2024-05-27,Watch,Sterling Silver,Emerald,0.38,Handmade,Online,Female,15,2631.6,Gold
+TXN-2101,2024-08-12,Bracelet,14k Gold,Emerald,4.85,Custom-ordered,Miami,Female,20,16776.0,None
+TXN-2102,2024-12-23,Earrings,Rose Gold,Ruby,4.43,Custom-ordered,Los Angeles,Male,20,12998.4,Silver
+TXN-2103,2024-09-05,Ring,Rose Gold,Emerald,4.65,Machine-made,Chicago,Female,0,20030.0,None
+TXN-2104,2024-03-03,Bracelet,Sterling Silver,Sapphire,4.98,Handmade,Online,Male,0,15540.0,None
+TXN-2105,2024-01-15,Earrings,18k Gold,Emerald,0.95,Custom-ordered,Miami,Female,0,4290.0,Silver
+TXN-2106,2024-11-18,Ring,Sterling Silver,Diamond,2.04,Machine-made,New York,Non-binary,0,12740.0,None
+TXN-2107,2024-11-07,Necklace,Platinum,Diamond,3.82,Handmade,New York,Female,10,21348.0,Silver
+TXN-2108,2024-05-02,Watch,14k Gold,None,3.51,Handmade,Miami,Male,0,5712.0,Gold
+TXN-2109,2024-12-29,Ring,18k Gold,Sapphire,0.85,Handmade,Los Angeles,Female,5,2897.5,None
+TXN-2110,2024-03-22,Ring,Sterling Silver,Emerald,4.1,Machine-made,Chicago,Female,0,17720.0,Gold
+TXN-2111,2024-06-08,Bracelet,Platinum,Emerald,1.2,Machine-made,Miami,Non-binary,0,5640.0,None
+TXN-2112,2024-10-09,Earrings,Platinum,Ruby,1.2,Machine-made,Los Angeles,Male,10,4158.0,Gold
+TXN-2113,2024-01-08,Ring,18k Gold,None,2.73,Machine-made,Miami,Female,0,3776.0,Gold
+TXN-2114,2024-10-09,Watch,Platinum,Diamond,3.01,Machine-made,Miami,Male,15,16626.0,Gold
+TXN-2115,2024-07-27,Ring,Platinum,Ruby,2.94,Custom-ordered,Online,Non-binary,0,11084.0,Gold
+TXN-2116,2024-02-17,Ring,Platinum,Ruby,0.55,Custom-ordered,Chicago,Male,0,2480.0,Gold
+TXN-2117,2024-04-25,Bracelet,Platinum,Emerald,4.4,Handmade,New York,Female,0,19080.0,Gold
+TXN-2118,2024-02-28,Ring,Sterling Silver,Diamond,1.4,Machine-made,New York,Non-binary,10,8010.0,None
+TXN-2119,2024-08-24,Earrings,18k Gold,Ruby,0.73,Custom-ordered,Online,Male,10,2635.2,Silver
+TXN-2120,2024-03-01,Bracelet,14k Gold,Emerald,4.45,Custom-ordered,New York,Female,15,16396.5,Gold
+TXN-2121,2024-11-27,Necklace,14k Gold,None,4.78,Machine-made,New York,Non-binary,5,6209.2,Gold
+TXN-2122,2024-03-19,Necklace,Platinum,Sapphire,4.32,Machine-made,Chicago,Female,20,11008.0,None
+TXN-2123,2024-09-12,Bracelet,Sterling Silver,Diamond,4.07,Machine-made,Los Angeles,Female,20,20016.0,Gold
+TXN-2124,2024-05-29,Earrings,Platinum,None,3.31,Handmade,Miami,Male,0,4272.0,Silver
+TXN-2125,2024-09-17,Bracelet,Platinum,Emerald,2.8,Custom-ordered,Chicago,Female,0,12360.0,Gold
+TXN-2126,2024-12-27,Bracelet,Sterling Silver,Sapphire,0.53,Machine-made,Online,Female,5,2080.5,None
+TXN-2127,2024-05-19,Bracelet,Rose Gold,Ruby,2.1,Handmade,Online,Non-binary,10,7344.0,None
+TXN-2128,2024-07-31,Bracelet,18k Gold,None,1.93,Machine-made,New York,Female,10,2624.4,None
+TXN-2129,2024-09-04,Ring,14k Gold,Ruby,1.37,Machine-made,New York,Non-binary,0,5432.0,Silver
+TXN-2130,2024-08-29,Watch,Sterling Silver,Ruby,3.64,Machine-made,Chicago,Non-binary,15,12413.4,Silver
+TXN-2131,2024-05-04,Necklace,14k Gold,Sapphire,2.53,Custom-ordered,Online,Female,10,7551.0,Silver
+TXN-2132,2024-08-21,Earrings,Sterling Silver,Sapphire,0.5,Machine-made,Online,Female,20,1440.0,Gold
+TXN-2133,2024-10-09,Ring,Sterling Silver,Ruby,1.18,Custom-ordered,Miami,Non-binary,0,4748.0,Gold
+TXN-2134,2024-03-15,Necklace,Rose Gold,Ruby,3.45,Custom-ordered,Chicago,Male,5,12559.0,None
+TXN-2135,2024-07-15,Watch,Platinum,Sapphire,0.47,Handmade,Miami,Non-binary,0,2910.0,None
+TXN-2136,2024-04-07,Bracelet,18k Gold,Emerald,4.27,Handmade,Chicago,Male,5,17607.3,Silver
+TXN-2137,2024-11-02,Watch,Rose Gold,Diamond,2.53,Custom-ordered,Los Angeles,Male,5,15846.0,Silver
+TXN-2138,2024-09-17,Necklace,14k Gold,Ruby,2.45,Custom-ordered,Online,Male,5,9139.0,Gold
+TXN-2139,2024-03-10,Necklace,18k Gold,Sapphire,3.0,Machine-made,New York,Female,5,9310.0,Gold
+TXN-2140,2024-02-05,Ring,Platinum,None,4.14,Machine-made,Online,Non-binary,20,4374.4,Gold
+TXN-2141,2024-05-21,Ring,Rose Gold,None,1.8,Custom-ordered,Los Angeles,Non-binary,10,2394.0,Silver
+TXN-2142,2024-07-31,Earrings,Sterling Silver,Emerald,3.42,Custom-ordered,Chicago,Non-binary,0,14664.0,None
+TXN-2143,2024-06-23,Bracelet,14k Gold,Emerald,2.87,Machine-made,Los Angeles,Non-binary,5,12021.3,Silver
+TXN-2144,2024-09-16,Watch,Rose Gold,None,1.41,Machine-made,Online,Non-binary,0,3192.0,None
+TXN-2145,2024-05-16,Bracelet,Rose Gold,Emerald,4.41,Machine-made,Miami,Female,0,19122.0,None
+TXN-2146,2024-01-02,Watch,18k Gold,Ruby,4.01,Machine-made,Chicago,Female,0,15936.0,Silver
+TXN-2147,2024-05-24,Bracelet,14k Gold,Sapphire,3.33,Handmade,Miami,Male,0,10590.0,None
+TXN-2148,2024-06-01,Necklace,14k Gold,Diamond,4.27,Machine-made,Los Angeles,Female,0,26420.0,Gold
+TXN-2149,2024-10-27,Necklace,14k Gold,Sapphire,4.35,Custom-ordered,New York,Male,20,11080.0,Gold
+TXN-2150,2024-10-23,Bracelet,18k Gold,Sapphire,3.57,Custom-ordered,Chicago,Non-binary,20,9048.0,Gold
+TXN-2151,2024-12-03,Earrings,14k Gold,Emerald,4.2,Machine-made,Online,Female,5,17043.0,None
+TXN-2152,2024-09-07,Necklace,18k Gold,Diamond,3.52,Machine-made,Miami,Male,0,21920.0,None
+TXN-2153,2024-03-17,Earrings,Sterling Silver,Ruby,3.43,Custom-ordered,Los Angeles,Female,5,12015.6,None
+TXN-2154,2024-08-16,Necklace,18k Gold,None,3.13,Custom-ordered,Chicago,Male,10,4100.4,Silver
+TXN-2155,2024-10-02,Ring,Platinum,Ruby,3.79,Handmade,New York,Female,5,13436.8,None
+TXN-2156,2024-09-04,Ring,14k Gold,Emerald,0.88,Custom-ordered,Chicago,Non-binary,15,3566.6,Silver
+TXN-2157,2024-06-25,Bracelet,Platinum,None,4.42,Custom-ordered,New York,Female,0,5904.0,None
+TXN-2158,2024-06-19,Watch,Platinum,Ruby,4.37,Custom-ordered,Los Angeles,Non-binary,10,15508.8,Gold
+TXN-2159,2024-10-09,Ring,Sterling Silver,Sapphire,0.24,Handmade,Miami,Female,0,1220.0,Gold
+TXN-2160,2024-10-05,Necklace,Rose Gold,Emerald,4.15,Custom-ordered,Chicago,Male,5,17318.5,Silver
+TXN-2161,2024-07-12,Necklace,Sterling Silver,Diamond,0.73,Machine-made,Chicago,Male,10,4662.0,None
+TXN-2162,2024-08-21,Ring,18k Gold,Sapphire,1.74,Custom-ordered,Miami,Male,5,5434.0,Gold
+TXN-2163,2024-06-13,Ring,18k Gold,Diamond,3.74,Custom-ordered,Chicago,Non-binary,5,21793.0,Gold
+TXN-2164,2024-04-06,Watch,14k Gold,None,0.89,Handmade,Chicago,Non-binary,5,2439.6,Gold
+TXN-2165,2024-12-23,Ring,Platinum,Diamond,4.11,Machine-made,Online,Male,0,25160.0,Silver
+TXN-2166,2024-05-02,Bracelet,Sterling Silver,Sapphire,4.18,Custom-ordered,Chicago,Male,0,13140.0,Silver
+TXN-2167,2024-10-19,Watch,Rose Gold,Diamond,2.59,Handmade,Online,Non-binary,20,13632.0,Gold
+TXN-2168,2024-07-15,Ring,Sterling Silver,Emerald,0.13,Custom-ordered,Chicago,Non-binary,0,1046.0,Gold
+TXN-2169,2024-04-29,Necklace,14k Gold,Emerald,1.51,Handmade,Miami,Female,20,5713.6,None
+TXN-2170,2024-07-29,Ring,Sterling Silver,Sapphire,3.12,Handmade,Los Angeles,Male,15,8381.0,Silver
+TXN-2171,2024-01-23,Bracelet,Rose Gold,Ruby,4.91,Handmade,Chicago,Male,0,18276.0,Silver
+TXN-2172,2024-06-11,Bracelet,Rose Gold,Diamond,3.2,Machine-made,Miami,Male,5,18810.0,Silver
+TXN-2173,2024-08-30,Necklace,Platinum,Sapphire,1.37,Handmade,Los Angeles,Male,5,4664.5,Gold
+TXN-2174,2024-12-27,Watch,Platinum,Diamond,3.21,Custom-ordered,Online,Female,20,16608.0,Gold
+TXN-2175,2024-07-14,Necklace,14k Gold,Sapphire,2.75,Handmade,Miami,Female,5,8597.5,Silver
+TXN-2176,2024-07-16,Ring,Platinum,Diamond,3.92,Custom-ordered,New York,Male,20,19216.0,Gold
+TXN-2177,2024-12-05,Necklace,18k Gold,Ruby,0.62,Machine-made,Los Angeles,Male,15,2577.2,Gold
+TXN-2178,2024-11-29,Watch,Platinum,Sapphire,3.83,Machine-made,Los Angeles,Female,15,11041.5,None
+TXN-2179,2024-03-18,Earrings,18k Gold,Emerald,2.75,Handmade,New York,Non-binary,15,10072.5,Gold
+TXN-2180,2024-09-10,Necklace,Sterling Silver,Ruby,4.82,Custom-ordered,Los Angeles,Non-binary,5,17244.4,None
+TXN-2181,2024-01-19,Watch,18k Gold,Emerald,1.78,Machine-made,Los Angeles,Male,0,8976.0,Silver
+TXN-2182,2024-03-05,Earrings,14k Gold,Ruby,3.2,Machine-made,New York,Female,20,9456.0,Silver
+TXN-2183,2024-09-14,Watch,Rose Gold,Emerald,4.67,Handmade,Miami,Male,5,20058.3,None
+TXN-2184,2024-10-29,Watch,14k Gold,Ruby,0.6,Handmade,Chicago,Female,0,3660.0,Gold
+TXN-2185,2024-06-18,Earrings,14k Gold,Diamond,4.69,Handmade,Los Angeles,Non-binary,15,24174.0,Silver
+TXN-2186,2024-02-21,Necklace,14k Gold,Emerald,3.47,Custom-ordered,Miami,Male,10,13836.6,Gold
+TXN-2187,2024-08-13,Earrings,14k Gold,Diamond,0.43,Handmade,Miami,Male,0,2880.0,Silver
+TXN-2188,2024-02-21,Necklace,Platinum,Sapphire,1.57,Handmade,New York,Female,0,5510.0,Gold
+TXN-2189,2024-09-26,Watch,Sterling Silver,Diamond,3.57,Custom-ordered,Miami,Female,0,22920.0,Gold
+TXN-2190,2024-08-21,Necklace,Rose Gold,Emerald,0.43,Custom-ordered,New York,Female,20,2084.8,Gold
+TXN-2191,2024-01-08,Bracelet,18k Gold,Ruby,2.95,Handmade,Miami,Male,20,8976.0,None
+TXN-2192,2024-03-14,Earrings,18k Gold,Diamond,1.79,Custom-ordered,Chicago,Male,15,9384.0,None
+TXN-2193,2024-07-28,Earrings,Sterling Silver,None,3.14,Custom-ordered,Online,Male,0,4068.0,Silver
+TXN-2194,2024-12-01,Ring,14k Gold,Ruby,0.32,Handmade,Miami,Non-binary,0,1652.0,Gold
+TXN-2195,2024-03-20,Watch,14k Gold,Sapphire,4.37,Custom-ordered,Miami,Female,15,12418.5,None
+TXN-2196,2024-02-08,Watch,Rose Gold,Sapphire,4.87,Handmade,Miami,Female,20,12888.0,None
+TXN-2197,2024-08-28,Necklace,18k Gold,Emerald,4.85,Handmade,New York,Non-binary,0,21170.0,Gold
+TXN-2198,2024-05-15,Bracelet,14k Gold,Ruby,3.77,Custom-ordered,Los Angeles,Male,0,14172.0,Gold
+TXN-2199,2024-06-22,Watch,Platinum,Diamond,0.74,Handmade,New York,Female,20,4752.0,Gold
+TXN-2200,2024-11-15,Bracelet,Rose Gold,Diamond,3.82,Machine-made,Chicago,Male,10,21168.0,Gold
+TXN-2201,2024-12-20,Ring,Platinum,Sapphire,0.22,Custom-ordered,New York,Male,0,1160.0,Silver
+TXN-2202,2024-07-22,Earrings,Platinum,Ruby,0.21,Custom-ordered,Los Angeles,Male,0,1056.0,None
+TXN-2203,2024-11-28,Bracelet,Sterling Silver,Ruby,1.69,Custom-ordered,Chicago,Female,15,5681.4,Silver
+TXN-2204,2024-02-11,Watch,Sterling Silver,Sapphire,2.49,Handmade,Los Angeles,Female,15,7624.5,Silver
+TXN-2205,2024-06-17,Earrings,Platinum,Diamond,3.87,Handmade,Los Angeles,Non-binary,5,22344.0,Silver
+TXN-2206,2024-12-11,Bracelet,Sterling Silver,Sapphire,3.45,Custom-ordered,Online,Non-binary,5,10402.5,None
+TXN-2207,2024-09-30,Bracelet,Platinum,Ruby,2.28,Handmade,Chicago,Female,20,7046.4,Silver
+TXN-2208,2024-07-13,Necklace,14k Gold,Diamond,1.44,Machine-made,Online,Male,10,8496.0,None
+TXN-2209,2024-06-11,Earrings,Sterling Silver,None,4.99,Machine-made,Online,Non-binary,0,6288.0,Silver
+TXN-2210,2024-11-16,Bracelet,Platinum,Sapphire,2.19,Machine-made,Los Angeles,Non-binary,15,6094.5,None
+TXN-2211,2024-09-06,Necklace,Rose Gold,Ruby,2.31,Custom-ordered,Online,Female,20,7292.8,Silver
+TXN-2212,2024-10-04,Watch,Rose Gold,Ruby,0.9,Handmade,New York,Non-binary,0,4740.0,Silver
+TXN-2213,2024-01-19,Bracelet,Sterling Silver,Emerald,3.99,Custom-ordered,Online,Male,0,17358.0,Silver
+TXN-2214,2024-11-12,Necklace,Rose Gold,Emerald,3.5,Machine-made,Online,Non-binary,0,15500.0,Silver
+TXN-2215,2024-02-05,Necklace,18k Gold,Sapphire,1.18,Machine-made,Los Angeles,Non-binary,0,4340.0,Gold
+TXN-2216,2024-04-30,Earrings,18k Gold,Diamond,0.5,Machine-made,Miami,Non-binary,10,2970.0,Silver
+TXN-2217,2024-11-19,Necklace,Rose Gold,None,3.43,Custom-ordered,New York,Female,15,4178.6,Silver
+TXN-2218,2024-12-16,Bracelet,Platinum,None,3.31,Custom-ordered,Los Angeles,Female,20,3657.6,None
+TXN-2219,2024-05-27,Ring,Rose Gold,Diamond,1.44,Machine-made,Miami,Male,5,8683.0,Silver
+TXN-2220,2024-04-26,Watch,Rose Gold,Emerald,4.76,Machine-made,New York,Male,15,18268.2,None
+TXN-2221,2024-02-16,Bracelet,Rose Gold,Ruby,0.84,Handmade,Chicago,Male,5,3442.8,None
+TXN-2222,2024-08-10,Bracelet,Platinum,Emerald,2.22,Handmade,New York,Female,5,9427.8,None
+TXN-2223,2024-02-20,Watch,Platinum,Sapphire,4.72,Machine-made,Chicago,Male,10,14094.0,Silver
+TXN-2224,2024-11-20,Watch,18k Gold,Emerald,2.16,Handmade,New York,Female,20,8457.6,Gold
+TXN-2225,2024-12-26,Necklace,Sterling Silver,Diamond,3.23,Machine-made,Miami,Non-binary,20,16144.0,Silver
+TXN-2226,2024-02-21,Bracelet,18k Gold,Sapphire,2.05,Machine-made,Chicago,Male,0,6750.0,None
+TXN-2227,2024-08-15,Necklace,Platinum,Diamond,1.44,Machine-made,Online,Non-binary,10,8496.0,None
+TXN-2228,2024-03-26,Earrings,Platinum,Sapphire,4.92,Handmade,New York,Female,0,15060.0,None
+TXN-2229,2024-12-21,Necklace,Platinum,Ruby,2.11,Machine-made,Chicago,Non-binary,10,7556.4,None
+TXN-2230,2024-06-02,Earrings,Platinum,Emerald,4.48,Machine-made,Los Angeles,Female,10,17204.4,Gold
+TXN-2231,2024-01-15,Ring,Platinum,Diamond,1.23,Handmade,New York,Female,15,6698.0,Gold
+TXN-2232,2024-01-24,Bracelet,Platinum,Sapphire,1.14,Machine-made,New York,Female,15,3417.0,Silver
+TXN-2233,2024-06-15,Earrings,14k Gold,Emerald,0.25,Handmade,Miami,Non-binary,0,1350.0,Gold
+TXN-2234,2024-01-29,Ring,14k Gold,None,3.29,Machine-made,Miami,Male,0,4448.0,None
+TXN-2235,2024-05-30,Watch,Rose Gold,Diamond,1.91,Handmade,Miami,Non-binary,15,11016.0,Gold
+TXN-2236,2024-07-02,Necklace,14k Gold,Ruby,4.34,Custom-ordered,Chicago,Male,5,15602.8,Silver
+TXN-2237,2024-07-10,Ring,18k Gold,Sapphire,2.42,Machine-made,Online,Female,20,6208.0,Silver
+TXN-2238,2024-08-08,Earrings,Rose Gold,Diamond,4.84,Handmade,New York,Non-binary,0,29340.0,Gold
+TXN-2239,2024-03-15,Bracelet,Sterling Silver,Diamond,1.01,Custom-ordered,Chicago,Female,5,6327.0,Gold
+TXN-2240,2024-05-05,Watch,Platinum,None,4.36,Machine-made,New York,Female,0,6732.0,None
+TXN-2241,2024-09-28,Watch,14k Gold,Ruby,3.91,Handmade,Online,Non-binary,15,13239.6,None
+TXN-2242,2024-07-29,Ring,18k Gold,None,3.88,Handmade,Miami,Non-binary,0,5156.0,None
+TXN-2243,2024-10-16,Ring,Sterling Silver,Sapphire,4.24,Custom-ordered,Chicago,Female,20,10576.0,Silver
+TXN-2244,2024-12-15,Necklace,Platinum,Emerald,3.83,Machine-made,Online,Female,0,16886.0,Silver
+TXN-2245,2024-04-02,Watch,Platinum,Diamond,3.17,Handmade,Los Angeles,Non-binary,20,16416.0,Gold
+TXN-2246,2024-03-28,Watch,Sterling Silver,Sapphire,0.74,Custom-ordered,Los Angeles,Male,10,3348.0,None
+TXN-2247,2024-03-30,Necklace,Sterling Silver,Sapphire,0.26,Custom-ordered,New York,Female,10,1422.0,Gold
+TXN-2248,2024-02-10,Bracelet,Sterling Silver,Ruby,4.61,Handmade,Chicago,Male,20,13756.8,Gold
+TXN-2249,2024-11-08,Necklace,18k Gold,Diamond,3.12,Machine-made,Chicago,Male,15,16592.0,Silver
+TXN-2250,2024-07-14,Earrings,Rose Gold,None,4.0,Custom-ordered,New York,Non-binary,15,4335.0,None
+TXN-2251,2024-11-13,Earrings,Rose Gold,Emerald,2.46,Machine-made,New York,Non-binary,0,10632.0,Gold
+TXN-2252,2024-12-15,Ring,14k Gold,Diamond,0.67,Handmade,Online,Female,0,4520.0,Silver
+TXN-2253,2024-05-03,Necklace,Platinum,Diamond,0.71,Handmade,Online,Female,10,4554.0,None
+TXN-2254,2024-09-11,Necklace,14k Gold,Emerald,3.46,Handmade,Miami,Female,15,13032.2,None
+TXN-2255,2024-10-25,Ring,Rose Gold,Sapphire,2.21,Handmade,New York,Non-binary,10,6417.0,None
+TXN-2256,2024-03-14,Bracelet,Sterling Silver,None,1.08,Custom-ordered,Miami,Male,15,1611.6,Silver
+TXN-2257,2024-04-28,Necklace,Platinum,Diamond,2.51,Custom-ordered,Chicago,Non-binary,10,14274.0,None
+TXN-2258,2024-08-24,Watch,Rose Gold,Sapphire,0.41,Machine-made,Los Angeles,Non-binary,10,2457.0,Gold
+TXN-2259,2024-11-22,Necklace,Platinum,Ruby,2.95,Machine-made,Los Angeles,Male,15,9707.0,Silver
+TXN-2260,2024-05-10,Bracelet,14k Gold,Sapphire,1.42,Handmade,Miami,Female,5,4617.0,None
+TXN-2261,2024-08-23,Necklace,Rose Gold,Emerald,4.01,Machine-made,New York,Non-binary,0,17642.0,Silver
+TXN-2262,2024-05-10,Watch,14k Gold,None,1.62,Handmade,New York,Male,0,3444.0,Silver
+TXN-2263,2024-12-07,Earrings,Platinum,Emerald,2.33,Custom-ordered,Los Angeles,Male,0,10086.0,Silver
+TXN-2264,2024-01-05,Earrings,18k Gold,Ruby,0.16,Custom-ordered,Los Angeles,Male,0,876.0,None
+TXN-2265,2024-08-26,Bracelet,Sterling Silver,Sapphire,0.45,Handmade,Miami,Female,15,1657.5,Silver
+TXN-2266,2024-05-27,Bracelet,14k Gold,Diamond,2.02,Handmade,Miami,Non-binary,0,12720.0,Silver
+TXN-2267,2024-12-12,Watch,Platinum,Ruby,2.45,Custom-ordered,Chicago,Non-binary,15,8772.0,Silver
+TXN-2268,2024-10-06,Earrings,Rose Gold,Emerald,3.04,Machine-made,Los Angeles,Female,20,10454.4,Gold
+TXN-2269,2024-03-21,Earrings,14k Gold,Sapphire,1.53,Machine-made,New York,Non-binary,0,4890.0,Gold
+TXN-2270,2024-02-07,Earrings,Platinum,Emerald,3.51,Handmade,Chicago,Male,15,12785.7,None
+TXN-2271,2024-08-14,Earrings,18k Gold,Diamond,4.31,Custom-ordered,Miami,Non-binary,10,23544.0,None
+TXN-2272,2024-06-25,Watch,14k Gold,Ruby,3.92,Machine-made,Miami,Non-binary,15,13270.2,None
+TXN-2273,2024-10-27,Bracelet,Platinum,Ruby,0.29,Machine-made,Chicago,Non-binary,20,1315.2,Silver
+TXN-2274,2024-06-02,Bracelet,14k Gold,None,2.45,Custom-ordered,Online,Male,20,2832.0,None
+TXN-2275,2024-11-23,Ring,Platinum,Emerald,0.61,Handmade,Los Angeles,Female,15,2602.7,Gold
+TXN-2276,2024-08-05,Bracelet,Sterling Silver,None,1.29,Custom-ordered,Chicago,Female,5,2040.6,Silver
+TXN-2277,2024-12-19,Earrings,Platinum,Ruby,4.93,Custom-ordered,New York,Non-binary,5,17145.6,Silver
+TXN-2278,2024-05-08,Necklace,Platinum,Sapphire,0.8,Machine-made,Chicago,Male,0,3200.0,None
+TXN-2279,2024-08-21,Earrings,Platinum,None,2.54,Machine-made,Online,Female,5,3180.6,Silver
+TXN-2280,2024-06-03,Earrings,Rose Gold,Sapphire,3.13,Machine-made,Los Angeles,Male,20,7752.0,Silver
+TXN-2281,2024-04-11,Bracelet,Platinum,None,3.54,Machine-made,Miami,Male,5,4605.6,Gold
+TXN-2282,2024-07-15,Ring,Sterling Silver,Emerald,2.84,Custom-ordered,Miami,Non-binary,15,10563.8,Gold
+TXN-2283,2024-09-04,Watch,18k Gold,Emerald,0.15,Handmade,Miami,Female,0,2130.0,Silver
+TXN-2284,2024-02-24,Necklace,Sterling Silver,Ruby,1.7,Custom-ordered,Miami,Female,0,6920.0,None
+TXN-2285,2024-05-01,Necklace,18k Gold,Emerald,2.64,Handmade,Chicago,Female,0,11888.0,Gold
+TXN-2286,2024-07-14,Ring,Rose Gold,None,0.53,Handmade,Online,Male,0,1136.0,Silver
+TXN-2287,2024-10-19,Earrings,Rose Gold,None,1.82,Machine-made,Online,Female,15,2111.4,None
+TXN-2288,2024-07-02,Watch,Rose Gold,Sapphire,0.26,Custom-ordered,Miami,Male,0,2280.0,Gold
+TXN-2289,2024-10-21,Watch,18k Gold,Diamond,0.49,Machine-made,New York,Non-binary,5,4218.0,None
+TXN-2290,2024-05-31,Watch,Sterling Silver,None,2.04,Handmade,Miami,Male,0,3948.0,Silver
+TXN-2291,2024-12-24,Bracelet,14k Gold,Sapphire,0.75,Custom-ordered,Chicago,Female,20,2280.0,None
+TXN-2292,2024-05-31,Earrings,Rose Gold,Ruby,2.88,Custom-ordered,Online,Male,0,10668.0,None
+TXN-2293,2024-01-12,Necklace,18k Gold,Emerald,3.48,Machine-made,Los Angeles,Male,5,14645.2,None
+TXN-2294,2024-12-03,Necklace,Sterling Silver,Emerald,4.02,Machine-made,Miami,Non-binary,0,17684.0,Gold
+TXN-2295,2024-07-21,Earrings,Rose Gold,None,1.08,Custom-ordered,Miami,Non-binary,5,1516.2,Silver
+TXN-2296,2024-05-20,Necklace,Platinum,Emerald,0.92,Machine-made,New York,Non-binary,0,4664.0,Silver
+TXN-2297,2024-01-05,Bracelet,Sterling Silver,Ruby,0.61,Machine-made,New York,Non-binary,20,2236.8,Silver
+TXN-2298,2024-10-16,Watch,18k Gold,Diamond,3.22,Handmade,Online,Female,0,20820.0,Gold
+TXN-2299,2024-12-17,Necklace,14k Gold,None,3.56,Custom-ordered,Chicago,Female,0,5072.0,Silver
+TXN-2300,2024-01-26,Bracelet,14k Gold,Ruby,0.25,Custom-ordered,Miami,Female,15,1275.0,Gold
+TXN-2301,2024-11-06,Watch,14k Gold,Sapphire,4.69,Handmade,Los Angeles,Non-binary,0,15570.0,Silver
+TXN-2302,2024-09-11,Earrings,Platinum,Diamond,0.35,Machine-made,Los Angeles,Female,0,2400.0,Gold
+TXN-2303,2024-05-26,Earrings,Sterling Silver,None,2.75,Custom-ordered,Miami,Male,20,2880.0,Gold
+TXN-2304,2024-04-27,Bracelet,Rose Gold,Emerald,3.57,Machine-made,Online,Female,5,14814.3,Silver
+TXN-2305,2024-11-06,Bracelet,Sterling Silver,None,4.37,Handmade,Online,Male,20,4675.2,None
+TXN-2306,2024-06-29,Bracelet,14k Gold,Sapphire,3.6,Machine-made,New York,Male,15,9690.0,Gold
+TXN-2307,2024-04-22,Necklace,Platinum,Emerald,4.03,Machine-made,Chicago,Female,5,16839.7,Gold
+TXN-2308,2024-11-21,Earrings,14k Gold,Diamond,1.76,Custom-ordered,Miami,Male,5,10317.0,Silver
+TXN-2309,2024-04-07,Necklace,18k Gold,None,4.09,Handmade,Miami,Non-binary,0,5708.0,Silver
+TXN-2310,2024-11-13,Necklace,Sterling Silver,Ruby,0.49,Handmade,New York,Male,20,2051.2,Gold
+TXN-2311,2024-05-08,Watch,Platinum,Sapphire,4.48,Custom-ordered,Miami,Female,15,12699.0,Silver
+TXN-2312,2024-12-13,Bracelet,14k Gold,None,2.78,Handmade,Chicago,Non-binary,5,3739.2,Silver
+TXN-2313,2024-12-03,Necklace,Platinum,Ruby,4.1,Machine-made,Los Angeles,Non-binary,20,12448.0,None
+TXN-2314,2024-12-14,Watch,18k Gold,None,2.32,Custom-ordered,Los Angeles,Female,0,4284.0,Gold
+TXN-2315,2024-03-11,Ring,18k Gold,Sapphire,3.25,Handmade,Chicago,Female,10,9225.0,Gold
+TXN-2316,2024-11-17,Watch,Sterling Silver,None,2.68,Machine-made,Los Angeles,Female,15,4008.6,Silver
+TXN-2317,2024-02-19,Ring,Platinum,Emerald,3.68,Custom-ordered,Online,Male,5,15158.2,Gold
+TXN-2318,2024-11-17,Ring,14k Gold,Emerald,0.5,Machine-made,Miami,Male,5,2470.0,Silver
+TXN-2319,2024-11-26,Ring,14k Gold,Ruby,0.4,Handmade,Chicago,Non-binary,0,1940.0,Silver
+TXN-2320,2024-01-21,Ring,Rose Gold,Emerald,1.31,Custom-ordered,Online,Non-binary,20,4801.6,None
+TXN-2321,2024-06-07,Bracelet,14k Gold,Diamond,0.88,Custom-ordered,New York,Male,0,5880.0,None
+TXN-2322,2024-08-13,Necklace,Sterling Silver,Diamond,4.37,Machine-made,Online,Non-binary,5,25669.0,None
+TXN-2323,2024-01-18,Necklace,18k Gold,None,1.17,Machine-made,New York,Female,0,2204.0,Gold
+TXN-2324,2024-10-23,Ring,14k Gold,Diamond,4.88,Handmade,New York,Male,20,23824.0,Gold
+TXN-2325,2024-07-05,Necklace,Rose Gold,Diamond,1.75,Custom-ordered,Online,Female,5,10735.0,None
+TXN-2326,2024-03-08,Ring,Sterling Silver,Sapphire,0.99,Machine-made,New York,Female,0,3470.0,Silver
+TXN-2327,2024-02-16,Necklace,Sterling Silver,Sapphire,3.97,Custom-ordered,Online,Male,5,12074.5,Gold
+TXN-2328,2024-05-31,Watch,Sterling Silver,Diamond,3.33,Handmade,Miami,Male,0,21480.0,None
+TXN-2329,2024-06-16,Bracelet,Sterling Silver,Sapphire,2.54,Handmade,Miami,Male,15,6987.0,Gold
+TXN-2330,2024-07-31,Earrings,Sterling Silver,Diamond,2.82,Handmade,New York,Non-binary,20,13776.0,Silver
+TXN-2331,2024-03-30,Ring,Sterling Silver,Ruby,3.62,Handmade,Miami,Male,15,11502.2,None
+TXN-2332,2024-04-12,Watch,18k Gold,Sapphire,1.22,Handmade,Online,Male,0,5160.0,Gold
+TXN-2333,2024-03-08,Watch,18k Gold,Diamond,4.98,Custom-ordered,Chicago,Female,20,25104.0,Silver
+TXN-2334,2024-10-03,Bracelet,Rose Gold,Diamond,4.88,Custom-ordered,Chicago,Male,20,23904.0,Gold
+TXN-2335,2024-07-06,Bracelet,14k Gold,None,3.29,Handmade,Chicago,Non-binary,20,3638.4,Gold
+TXN-2336,2024-09-28,Ring,Platinum,Ruby,1.08,Machine-made,Online,Non-binary,10,3949.2,Silver
+TXN-2337,2024-09-13,Ring,18k Gold,Ruby,3.43,Machine-made,New York,Female,20,10278.4,Silver
+TXN-2338,2024-05-19,Watch,Platinum,None,0.45,Handmade,Online,Male,5,1938.0,Gold
+TXN-2339,2024-03-25,Watch,Rose Gold,None,0.25,Custom-ordered,New York,Male,20,1440.0,None
+TXN-2340,2024-05-11,Bracelet,14k Gold,None,1.36,Custom-ordered,New York,Non-binary,20,1785.6,None
+TXN-2341,2024-09-03,Ring,18k Gold,Emerald,2.37,Machine-made,Miami,Male,15,8885.9,Silver
+TXN-2342,2024-05-31,Ring,18k Gold,Diamond,4.35,Machine-made,Los Angeles,Non-binary,15,22610.0,Silver
+TXN-2343,2024-06-22,Watch,14k Gold,Emerald,3.66,Custom-ordered,Los Angeles,Female,0,16872.0,Silver
+TXN-2344,2024-02-28,Earrings,14k Gold,Sapphire,3.74,Machine-made,Miami,Male,10,10368.0,Gold
+TXN-2345,2024-08-27,Watch,Platinum,None,2.18,Handmade,New York,Female,0,4116.0,Silver
+TXN-2346,2024-02-08,Earrings,Platinum,Diamond,1.8,Handmade,New York,Female,5,10545.0,Silver
+TXN-2347,2024-03-13,Ring,14k Gold,Diamond,1.92,Machine-made,Miami,Male,5,11419.0,None
+TXN-2348,2024-04-25,Watch,18k Gold,Sapphire,4.94,Handmade,Chicago,Male,0,16320.0,Silver
+TXN-2349,2024-12-12,Bracelet,Sterling Silver,Ruby,0.3,Machine-made,Chicago,Non-binary,15,1428.0,Gold
+TXN-2350,2024-12-11,Necklace,Rose Gold,Diamond,4.35,Custom-ordered,Online,Male,20,21520.0,None
+TXN-2351,2024-07-22,Ring,Rose Gold,Ruby,2.94,Handmade,Miami,Non-binary,10,9975.6,Silver
+TXN-2352,2024-10-12,Ring,Platinum,Diamond,2.25,Machine-made,Miami,Non-binary,0,14000.0,None
+TXN-2353,2024-07-06,Watch,14k Gold,Emerald,3.65,Handmade,Online,Male,10,15147.0,Silver
+TXN-2354,2024-02-16,Necklace,18k Gold,None,2.48,Handmade,Chicago,Female,0,3776.0,None
+TXN-2355,2024-07-21,Necklace,18k Gold,Ruby,4.38,Custom-ordered,Chicago,Non-binary,20,13254.4,Gold
+TXN-2356,2024-01-08,Necklace,Platinum,Emerald,4.51,Custom-ordered,Los Angeles,Male,20,15793.6,None
+TXN-2357,2024-05-15,Watch,Platinum,Diamond,2.17,Custom-ordered,Los Angeles,Non-binary,10,13068.0,Gold
+TXN-2358,2024-10-01,Watch,Sterling Silver,None,1.46,Machine-made,Los Angeles,Non-binary,5,3089.4,Silver
+TXN-2359,2024-03-04,Earrings,Rose Gold,Emerald,3.0,Custom-ordered,New York,Non-binary,0,12900.0,Gold
+TXN-2360,2024-08-20,Earrings,Rose Gold,None,4.57,Custom-ordered,Online,Non-binary,10,5205.6,Silver
+TXN-2361,2024-07-07,Earrings,Rose Gold,Diamond,1.13,Handmade,Chicago,Non-binary,0,7080.0,None
+TXN-2362,2024-12-10,Bracelet,Platinum,Diamond,3.15,Custom-ordered,New York,Non-binary,10,17550.0,Gold
+TXN-2363,2024-12-10,Ring,Sterling Silver,Emerald,3.19,Custom-ordered,Miami,Male,0,13898.0,Silver
+TXN-2364,2024-05-14,Earrings,14k Gold,Diamond,3.69,Handmade,Online,Female,10,20196.0,Silver
+TXN-2365,2024-10-26,Bracelet,Platinum,Sapphire,0.74,Handmade,New York,Non-binary,0,2820.0,Gold
+TXN-2366,2024-07-14,Bracelet,Sterling Silver,None,3.61,Handmade,New York,Female,0,4932.0,Silver
+TXN-2367,2024-11-22,Watch,Platinum,Diamond,4.55,Custom-ordered,Miami,Female,0,28800.0,None
+TXN-2368,2024-07-09,Necklace,14k Gold,Diamond,0.98,Handmade,New York,Male,15,5678.0,None
+TXN-2369,2024-02-25,Necklace,14k Gold,Sapphire,1.26,Machine-made,New York,Non-binary,10,4122.0,Silver
+TXN-2370,2024-12-11,Earrings,Sterling Silver,None,4.86,Custom-ordered,Los Angeles,Male,20,4905.6,None
+TXN-2371,2024-04-29,Ring,18k Gold,Ruby,0.99,Handmade,Miami,Male,0,4064.0,Gold
+TXN-2372,2024-08-29,Ring,14k Gold,Sapphire,4.29,Machine-made,Miami,Female,20,10696.0,Silver
+TXN-2373,2024-01-13,Ring,14k Gold,Sapphire,2.51,Custom-ordered,Miami,Male,5,7628.5,Silver
+TXN-2374,2024-11-13,Bracelet,14k Gold,None,1.31,Handmade,Online,Male,0,2172.0,Gold
+TXN-2375,2024-10-14,Bracelet,14k Gold,Sapphire,4.37,Handmade,Miami,Female,5,13024.5,Gold
+TXN-2376,2024-06-16,Bracelet,18k Gold,None,2.28,Custom-ordered,Chicago,Male,0,3336.0,None
+TXN-2377,2024-11-08,Watch,Rose Gold,Sapphire,2.62,Custom-ordered,Online,Male,0,9360.0,Silver
+TXN-2378,2024-04-23,Bracelet,Rose Gold,None,1.86,Handmade,Online,Male,10,2548.8,None
+TXN-2379,2024-11-27,Ring,14k Gold,None,3.01,Handmade,Chicago,Male,20,3289.6,Silver
+TXN-2380,2024-02-02,Ring,18k Gold,Ruby,0.9,Handmade,Miami,Female,15,3179.0,None
+TXN-2381,2024-11-21,Necklace,Platinum,Diamond,2.02,Custom-ordered,Chicago,Male,0,12920.0,None
+TXN-2382,2024-08-25,Ring,18k Gold,None,4.85,Handmade,New York,Male,0,6320.0,None
+TXN-2383,2024-12-24,Bracelet,Sterling Silver,Emerald,1.36,Machine-made,Los Angeles,Female,0,6312.0,Silver
+TXN-2384,2024-06-03,Bracelet,Platinum,Ruby,3.32,Handmade,Los Angeles,Male,0,12552.0,Silver
+TXN-2385,2024-11-28,Earrings,Rose Gold,Ruby,1.69,Machine-made,New York,Non-binary,10,5745.6,Silver
+TXN-2386,2024-07-28,Watch,Rose Gold,Diamond,3.89,Custom-ordered,Los Angeles,Non-binary,0,24840.0,Silver
+TXN-2387,2024-02-29,Ring,18k Gold,Sapphire,0.74,Handmade,New York,Male,10,2448.0,Silver
+TXN-2388,2024-03-12,Watch,Rose Gold,Sapphire,4.85,Custom-ordered,New York,Male,20,12840.0,Silver
+TXN-2389,2024-01-24,Ring,18k Gold,None,2.32,Handmade,Los Angeles,Male,10,2955.6,Silver
+TXN-2390,2024-01-20,Necklace,18k Gold,Ruby,1.26,Handmade,New York,Non-binary,0,5336.0,Silver
+TXN-2391,2024-06-04,Necklace,18k Gold,None,0.46,Handmade,Los Angeles,Male,20,1081.6,Gold
+TXN-2392,2024-09-09,Watch,18k Gold,Emerald,0.93,Machine-made,Miami,Non-binary,15,4595.1,None
+TXN-2393,2024-02-29,Bracelet,18k Gold,Sapphire,2.65,Custom-ordered,Los Angeles,Male,0,8550.0,Gold
+TXN-2394,2024-02-19,Earrings,Sterling Silver,None,1.75,Custom-ordered,Los Angeles,Male,20,1920.0,Silver
+TXN-2395,2024-04-30,Ring,Sterling Silver,None,4.16,Handmade,Miami,Female,0,5492.0,Gold
+TXN-2396,2024-10-02,Ring,Sterling Silver,Ruby,2.21,Handmade,Online,Non-binary,15,7187.6,Gold
+TXN-2397,2024-03-10,Earrings,18k Gold,Emerald,1.32,Handmade,Los Angeles,Male,0,5844.0,None
+TXN-2398,2024-07-17,Watch,Rose Gold,Emerald,3.12,Machine-made,New York,Female,10,13143.6,Silver
+TXN-2399,2024-08-20,Watch,Platinum,None,3.56,Machine-made,Chicago,Female,10,5194.8,Gold
+TXN-2400,2024-07-08,Ring,Sterling Silver,Emerald,0.92,Custom-ordered,Miami,Non-binary,0,4364.0,None
+TXN-2401,2024-12-09,Necklace,14k Gold,Emerald,0.92,Custom-ordered,Los Angeles,Non-binary,0,4664.0,None
+TXN-2402,2024-12-22,Earrings,14k Gold,Ruby,0.28,Machine-made,Miami,Male,0,1308.0,Silver
+TXN-2403,2024-10-03,Ring,18k Gold,Ruby,3.71,Machine-made,Miami,Non-binary,20,11084.8,Gold
+TXN-2404,2024-08-02,Necklace,Platinum,Emerald,3.35,Handmade,New York,Male,0,14870.0,None
+TXN-2405,2024-10-27,Watch,Sterling Silver,None,2.43,Custom-ordered,New York,Non-binary,0,4416.0,None
+TXN-2406,2024-03-20,Necklace,18k Gold,Sapphire,4.24,Custom-ordered,Los Angeles,Female,0,13520.0,None
+TXN-2407,2024-07-31,Bracelet,Rose Gold,None,4.05,Custom-ordered,Los Angeles,Female,0,5460.0,Silver
+TXN-2408,2024-12-01,Ring,Platinum,None,2.97,Handmade,Miami,Male,5,3860.8,Gold
+TXN-2409,2024-02-20,Earrings,Rose Gold,Sapphire,4.35,Machine-made,Miami,Male,0,13350.0,Silver
+TXN-2410,2024-09-07,Necklace,Rose Gold,Ruby,1.11,Handmade,Miami,Male,20,3836.8,Gold
+TXN-2411,2024-11-11,Watch,14k Gold,None,0.65,Handmade,New York,Male,15,1938.0,Silver
+TXN-2412,2024-07-27,Necklace,Sterling Silver,Emerald,1.42,Custom-ordered,Miami,Female,0,6764.0,None
+TXN-2413,2024-05-23,Watch,18k Gold,Emerald,0.38,Handmade,Online,Female,0,3096.0,Gold
+TXN-2414,2024-01-17,Bracelet,Rose Gold,Ruby,2.7,Machine-made,Los Angeles,Male,0,10320.0,Silver
+TXN-2415,2024-12-19,Watch,Rose Gold,Ruby,4.69,Handmade,Los Angeles,Male,15,15626.4,None
+TXN-2416,2024-07-08,Earrings,18k Gold,Ruby,0.29,Handmade,Chicago,Female,20,1075.2,Silver
+TXN-2417,2024-04-21,Bracelet,Platinum,Diamond,0.7,Machine-made,Online,Non-binary,5,4560.0,Gold
+TXN-2418,2024-08-15,Necklace,18k Gold,Diamond,2.32,Handmade,Miami,Female,20,11776.0,Gold
+TXN-2419,2024-08-15,Ring,18k Gold,Emerald,4.68,Machine-made,New York,Male,0,20156.0,Gold
+TXN-2420,2024-04-30,Watch,Sterling Silver,None,1.65,Handmade,Chicago,Female,0,3480.0,Silver
+TXN-2421,2024-07-04,Earrings,14k Gold,Diamond,2.59,Custom-ordered,New York,Male,0,15840.0,None
+TXN-2422,2024-02-20,Ring,Rose Gold,None,0.3,Machine-made,New York,Female,10,774.0,Gold
+TXN-2423,2024-12-17,Ring,14k Gold,Sapphire,0.83,Custom-ordered,Miami,Male,15,2541.5,Silver
+TXN-2424,2024-07-07,Bracelet,Platinum,Emerald,4.93,Handmade,Miami,Male,10,19175.4,None
+TXN-2425,2024-10-05,Necklace,Rose Gold,Diamond,4.83,Machine-made,Miami,Non-binary,0,29780.0,Gold
+TXN-2426,2024-11-26,Ring,14k Gold,Emerald,0.12,Handmade,Online,Female,5,953.8,Silver
+TXN-2427,2024-07-02,Earrings,Platinum,Sapphire,4.76,Custom-ordered,Online,Non-binary,5,13851.0,None
+TXN-2428,2024-02-01,Watch,Sterling Silver,Sapphire,3.23,Handmade,Online,Non-binary,10,10071.0,Silver
+TXN-2429,2024-07-22,Watch,Platinum,Emerald,4.35,Handmade,Chicago,Female,0,19770.0,None
+TXN-2430,2024-05-21,Watch,14k Gold,Diamond,2.33,Handmade,New York,Male,0,15480.0,Silver
+TXN-2431,2024-04-07,Bracelet,18k Gold,Emerald,2.63,Custom-ordered,Miami,Male,0,11646.0,Gold
+TXN-2432,2024-03-03,Earrings,Rose Gold,None,2.5,Custom-ordered,Miami,Male,15,2805.0,Gold
+TXN-2433,2024-08-20,Ring,Sterling Silver,None,3.37,Machine-made,Miami,Female,20,3635.2,None
+TXN-2434,2024-02-16,Earrings,14k Gold,None,0.78,Handmade,Online,Female,5,1174.2,None
+TXN-2435,2024-12-05,Bracelet,Sterling Silver,None,0.25,Handmade,Online,Non-binary,20,720.0,None
+TXN-2436,2024-04-18,Bracelet,Platinum,None,1.61,Machine-made,Online,Female,15,2152.2,None
+TXN-2437,2024-11-24,Necklace,14k Gold,Sapphire,3.55,Handmade,Miami,Male,0,11450.0,None
+TXN-2438,2024-11-23,Earrings,18k Gold,Diamond,1.09,Handmade,Los Angeles,Non-binary,0,6840.0,None
+TXN-2439,2024-11-01,Watch,18k Gold,Diamond,3.4,Handmade,New York,Non-binary,0,21900.0,Gold
+TXN-2440,2024-01-11,Bracelet,18k Gold,Ruby,4.85,Handmade,Online,Non-binary,0,18060.0,None
+TXN-2441,2024-01-26,Bracelet,18k Gold,Emerald,0.56,Handmade,New York,Male,15,2509.2,Gold
+TXN-2442,2024-06-19,Necklace,Rose Gold,Sapphire,3.4,Custom-ordered,Miami,Female,5,10450.0,None
+TXN-2443,2024-05-04,Watch,Sterling Silver,Sapphire,2.27,Custom-ordered,Online,Male,0,8310.0,Gold
+TXN-2444,2024-03-05,Bracelet,14k Gold,Emerald,4.35,Custom-ordered,Chicago,Non-binary,15,16039.5,None
+TXN-2445,2024-10-16,Ring,18k Gold,Emerald,0.97,Machine-made,Online,Female,10,4116.6,None
+TXN-2446,2024-04-15,Watch,Rose Gold,None,3.49,Machine-made,New York,Non-binary,0,5688.0,Silver
+TXN-2447,2024-02-05,Earrings,18k Gold,Sapphire,4.21,Custom-ordered,Chicago,Non-binary,0,12930.0,Gold
+TXN-2448,2024-10-10,Necklace,18k Gold,Sapphire,4.73,Machine-made,Miami,Female,0,14990.0,Gold
+TXN-2449,2024-04-16,Ring,Platinum,Emerald,3.45,Custom-ordered,Miami,Non-binary,0,14990.0,None
+TXN-2450,2024-10-27,Ring,14k Gold,Emerald,2.54,Handmade,New York,Non-binary,0,11168.0,None
+TXN-2451,2024-04-20,Earrings,Sterling Silver,Diamond,3.13,Handmade,Miami,Male,10,17172.0,Gold
+TXN-2452,2024-04-29,Necklace,Platinum,None,4.36,Handmade,Online,Female,10,5428.8,Silver
+TXN-2453,2024-06-17,Bracelet,Platinum,Ruby,2.9,Custom-ordered,Chicago,Male,0,11040.0,None
+TXN-2454,2024-03-16,Necklace,Sterling Silver,None,0.25,Machine-made,Miami,Non-binary,5,1045.0,Silver
+TXN-2455,2024-11-01,Bracelet,18k Gold,Sapphire,4.66,Custom-ordered,Miami,Non-binary,20,11664.0,None
+TXN-2456,2024-01-02,Earrings,18k Gold,Diamond,3.48,Machine-made,New York,Female,5,20121.0,Gold
+TXN-2457,2024-05-21,Earrings,14k Gold,Emerald,3.41,Machine-made,Los Angeles,Non-binary,0,14622.0,Silver
+TXN-2458,2024-03-15,Ring,18k Gold,Ruby,1.16,Handmade,Chicago,Female,20,3740.8,None
+TXN-2459,2024-03-07,Ring,Platinum,Sapphire,3.33,Handmade,Los Angeles,Male,10,9441.0,None
+TXN-2460,2024-10-03,Ring,Platinum,Ruby,2.03,Custom-ordered,Miami,Female,20,6246.4,Gold
+TXN-2461,2024-05-08,Earrings,Platinum,None,3.29,Custom-ordered,Chicago,Male,20,3398.4,Gold
+TXN-2462,2024-03-30,Bracelet,Sterling Silver,Diamond,0.62,Handmade,Miami,Non-binary,0,4320.0,Gold
+TXN-2463,2024-02-26,Earrings,18k Gold,None,3.32,Custom-ordered,Los Angeles,Non-binary,10,3855.6,Gold
+TXN-2464,2024-12-04,Earrings,18k Gold,Emerald,5.0,Handmade,Online,Female,0,21300.0,Gold
+TXN-2465,2024-01-14,Ring,18k Gold,Diamond,0.34,Custom-ordered,Los Angeles,Female,0,2540.0,None
+TXN-2466,2024-03-08,Necklace,18k Gold,None,4.89,Machine-made,Online,Non-binary,0,6668.0,Gold
+TXN-2467,2024-01-08,Ring,14k Gold,Ruby,2.09,Custom-ordered,Chicago,Non-binary,0,8024.0,None
+TXN-2468,2024-07-02,Necklace,14k Gold,Diamond,4.37,Handmade,Online,Non-binary,5,25669.0,Gold
+TXN-2469,2024-05-01,Bracelet,Platinum,Diamond,3.93,Custom-ordered,Miami,Male,5,22971.0,Gold
+TXN-2470,2024-10-28,Bracelet,Platinum,Emerald,2.88,Machine-made,Los Angeles,Non-binary,0,12696.0,Gold
+TXN-2471,2024-06-14,Watch,Sterling Silver,Emerald,3.72,Machine-made,Chicago,Non-binary,15,14555.4,Gold
+TXN-2472,2024-01-09,Watch,Rose Gold,Ruby,4.4,Machine-made,Miami,Non-binary,5,16473.0,Silver
+TXN-2473,2024-03-30,Watch,Platinum,Ruby,2.08,Handmade,Miami,Male,0,8988.0,Gold
+TXN-2474,2024-05-15,Bracelet,18k Gold,Diamond,1.7,Custom-ordered,Chicago,Male,5,10260.0,None
+TXN-2475,2024-01-27,Ring,Platinum,Sapphire,3.37,Handmade,Miami,Male,0,10610.0,Silver
+TXN-2476,2024-03-05,Ring,Platinum,None,4.06,Handmade,Los Angeles,Non-binary,0,5372.0,Silver
+TXN-2477,2024-08-03,Ring,14k Gold,Diamond,3.84,Handmade,Online,Male,15,20009.0,Gold
+TXN-2478,2024-09-26,Earrings,18k Gold,Ruby,4.01,Custom-ordered,Los Angeles,Female,0,14736.0,Gold
+TXN-2479,2024-02-28,Watch,Sterling Silver,Diamond,2.23,Handmade,Chicago,Male,0,14880.0,Silver
+TXN-2480,2024-02-02,Ring,Sterling Silver,Emerald,4.11,Custom-ordered,New York,Non-binary,10,15985.8,Silver
+TXN-2481,2024-08-31,Watch,Sterling Silver,None,0.69,Machine-made,Miami,Female,15,1978.8,Silver
+TXN-2482,2024-08-17,Watch,Platinum,Diamond,2.77,Custom-ordered,Los Angeles,Male,5,17214.0,Gold
+TXN-2483,2024-07-04,Earrings,Sterling Silver,Emerald,0.13,Custom-ordered,Los Angeles,Non-binary,15,719.1,Gold
+TXN-2484,2024-09-19,Bracelet,Sterling Silver,None,1.69,Handmade,Los Angeles,Male,0,2628.0,None
+TXN-2485,2024-10-30,Ring,Sterling Silver,None,1.9,Machine-made,Los Angeles,Male,20,2224.0,Silver
+TXN-2486,2024-02-25,Earrings,14k Gold,Sapphire,2.04,Custom-ordered,Online,Male,10,5778.0,None
+TXN-2487,2024-08-19,Bracelet,18k Gold,Emerald,3.51,Custom-ordered,Miami,Female,0,15342.0,None
+TXN-2488,2024-09-14,Bracelet,14k Gold,None,2.0,Handmade,New York,Female,20,2400.0,Silver
+TXN-2489,2024-04-23,Ring,18k Gold,Sapphire,2.3,Machine-made,Miami,Female,20,5920.0,None
+TXN-2490,2024-11-10,Watch,14k Gold,Sapphire,1.26,Handmade,Miami,Male,5,5016.0,None
+TXN-2491,2024-01-23,Necklace,18k Gold,Diamond,1.93,Handmade,Chicago,Male,15,10523.0,Gold
+TXN-2492,2024-12-03,Watch,Sterling Silver,Ruby,1.21,Handmade,Los Angeles,Female,5,5563.2,Silver
+TXN-2493,2024-09-23,Watch,Rose Gold,Ruby,0.46,Handmade,Los Angeles,Male,5,2998.2,Gold
+TXN-2494,2024-06-03,Necklace,Sterling Silver,None,3.06,Custom-ordered,Online,Non-binary,0,4472.0,None
+TXN-2495,2024-08-22,Bracelet,Rose Gold,None,3.37,Machine-made,New York,Male,5,4411.8,Gold
+TXN-2496,2024-11-25,Necklace,Sterling Silver,None,3.14,Machine-made,New York,Male,10,4111.2,Gold
+TXN-2497,2024-01-16,Necklace,14k Gold,Diamond,2.37,Handmade,Chicago,Non-binary,20,12016.0,Gold
+TXN-2498,2024-02-01,Earrings,Rose Gold,Sapphire,1.96,Handmade,Chicago,Non-binary,5,5871.0,None
+TXN-2499,2024-09-02,Earrings,Sterling Silver,Ruby,4.33,Custom-ordered,Chicago,Female,5,15093.6,None
